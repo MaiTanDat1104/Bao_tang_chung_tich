@@ -31,7 +31,7 @@ function veDongThoiGian(dsMoc) {
         <figure class="figure tl-figure">
           <img class="anh-nhom" src="${escapeHTML(moc.hinh)}" alt="${escapeHTML(moc.hinh_chu_thich || moc.tieu_de)}"
                loading="lazy" data-ten="${escapeHTML(moc.tieu_de)}" data-file="${escapeHTML(moc.hinh)}">
-          ${moc.hinh_chu_thich ? `<figcaption>${escapeHTML(moc.hinh_chu_thich)}</figcaption>` : ""}
+          ${taoHTMLChuThich(moc.hinh, moc.hinh_chu_thich)}
         </figure>` : ""}
         <span class="tag">${TEN_LOAI[moc.loai] || ""}</span>
         <p style="margin-top:.5rem">${escapeHTML(moc.mo_ta)}</p>
@@ -65,7 +65,7 @@ function ganBoLoc() {
 document.addEventListener("DOMContentLoaded", async () => {
   const ul = document.getElementById("timeline");
   try {
-    const dsMoc = await taiJSON("data/timeline.json");
+    const [dsMoc] = await Promise.all([taiJSON("data/timeline.json"), taiDanhSachAnhMang()]);
     dsMoc.sort((a, b) => khoaSapXep(a) - khoaSapXep(b));
     veDongThoiGian(dsMoc);
     ganBoLoc();

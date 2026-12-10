@@ -329,7 +329,7 @@ Website chỉ trả lời dựa trên các tài liệu đã được nhóm kiể
   async function khoiTao() {
     const log = $("chat-log");
     try {
-      const [dsQA, bangAnh] = await Promise.all([taiJSON("data/qa.json"), taiDanhMucAnh()]);
+      const [dsQA, bangAnh] = await Promise.all([taiJSON("data/qa.json"), taiDanhMucAnh(), taiDanhSachAnhMang()]);
       trangThai.dsQA = dsQA;
       trangThai.bangQA = new Map(dsQA.map((q) => [q.id, q]));
       trangThai.chiMuc = taoChiMuc(dsQA);

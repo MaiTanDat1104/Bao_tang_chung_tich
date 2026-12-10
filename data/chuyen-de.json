@@ -25,7 +25,7 @@
       "Chuyên đề nằm ở lầu 2, cùng tầng với các phòng \"Những sự thật lịch sử\" và \"Chất độc da cam trong chiến tranh ở Việt Nam\"."
     ],
     "anh_them": [
-      { "file": "assets/img/phong-vien-hy-sinh.jpg", "chu_thich": "Phòng trưng bày \"Hồi niệm\" (ảnh năm 2005)" }
+      { "file": "assets/img/phong-vien-hy-sinh.jpg", "chu_thich": "Phòng trưng bày \"Hồi niệm\"" }
     ],
     "cau_hoi": ["tb-02", "tb-01"]
   },
@@ -41,7 +41,7 @@
       "Đây là một trong các chuyên đề trưng bày thường xuyên của bảo tàng; nội dung \"Việt Nam – Chiến tranh và Hòa bình\" cũng từng được đưa đi trưng bày lưu động."
     ],
     "anh_them": [
-      { "file": "assets/img/chien-tranh-hoa-binh.jpg", "chu_thich": "Máy ảnh Nikon F của nhà nhiếp ảnh Ishikawa Bunyo trưng bày tại bảo tàng (ảnh năm 2011)" }
+      { "file": "assets/img/chien-tranh-hoa-binh.jpg", "chu_thich": "Máy ảnh Nikon F của nhà nhiếp ảnh Ishikawa Bunyo trưng bày tại bảo tàng" }
     ],
     "cau_hoi": ["tb-03", "tb-07"]
   },
@@ -88,8 +88,8 @@
       "Nhiều người bị giam giữ là cán bộ, chiến sĩ cách mạng và quần chúng yêu nước. Chuyên đề giúp người học thấy rõ sự khốc liệt của cuộc đấu tranh cách mạng ở miền Nam và tinh thần bất khuất của những người cộng sản."
     ],
     "anh_them": [
-      { "file": "assets/img/chuong-cop.jpg", "chu_thich": "Mô hình \"chuồng cọp\" (ảnh năm 2013)" },
-      { "file": "assets/img/may-chem.jpg", "chu_thich": "Máy chém trưng bày tại bảo tàng (ảnh năm 2011)" }
+      { "file": "assets/img/chuong-cop.jpg", "chu_thich": "Mô hình \"chuồng cọp\"" },
+      { "file": "assets/img/may-chem.jpg", "chu_thich": "Máy chém trưng bày tại bảo tàng" }
     ],
     "cau_hoi": ["nt-01", "nt-02", "nt-03", "nt-05"]
   },

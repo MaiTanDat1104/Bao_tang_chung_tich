@@ -115,8 +115,26 @@ function hienLoiTaiDuLieu(phanTu, loi) {
 
 /* ---------- Ảnh minh họa ----------
    Ảnh đặt trong assets/img/ theo tên ở data/anh.json.
-   Nguồn của ảnh lấy từ mạng chỉ ghi ở trang Nguồn (data/nguon-anh.json).
+   Ảnh lấy từ mạng (liệt kê trong data/nguon-anh.json) không hiện chú thích;
+   tác giả và giấy phép của chúng chỉ ghi ở trang Nguồn.
    Nếu file ảnh chưa có, ảnh tự được thay bằng khung trống có chú thích. */
+
+// Danh sách file ảnh lấy từ mạng → các ảnh này không hiện chú thích
+const ANH_MANG = new Set();
+let _boNhoAnhMang = null;
+function taiDanhSachAnhMang() {
+  if (!_boNhoAnhMang) {
+    _boNhoAnhMang = taiJSON("data/nguon-anh.json")
+      .then((ds) => { ds.forEach((a) => ANH_MANG.add(a.file)); return ANH_MANG; })
+      .catch((loi) => { console.warn(loi); return ANH_MANG; });
+  }
+  return _boNhoAnhMang;
+}
+
+// Chú thích hiển thị dưới ảnh (rỗng nếu là ảnh lấy từ mạng)
+function taoHTMLChuThich(file, chuThich) {
+  return chuThich && !ANH_MANG.has(file) ? `<figcaption>${escapeHTML(chuThich)}</figcaption>` : "";
+}
 
 // Tạo HTML cho một ảnh từ một mục trong anh.json
 function taoHTMLAnh(anh, chuThich) {
@@ -126,7 +144,7 @@ function taoHTMLAnh(anh, chuThich) {
     <figure class="figure">
       <img class="anh-nhom" src="${escapeHTML(anh.file)}" alt="${escapeHTML(moTa)}" loading="lazy"
            data-ten="${escapeHTML(anh.tieu_de)}" data-file="${escapeHTML(anh.file)}">
-      <figcaption>${escapeHTML(moTa)}</figcaption>
+      ${taoHTMLChuThich(anh.file, moTa)}
     </figure>`;
 }
 
@@ -231,7 +249,7 @@ function taoHTMLLuoiAnh(ds) {
     <figure class="figure">
       <img class="anh-nhom" src="${escapeHTML(a.file)}" alt="${escapeHTML(a.chu_thich)}" loading="lazy" tabindex="0"
            data-ten="${escapeHTML(a.chu_thich)}" data-file="${escapeHTML(a.file)}">
-      <figcaption>${escapeHTML(a.chu_thich)}</figcaption>
+      ${taoHTMLChuThich(a.file, a.chu_thich)}
     </figure>`).join("")}</div>`;
 }
 

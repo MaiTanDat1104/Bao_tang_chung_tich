@@ -40,7 +40,6 @@ function veChuyenDe(ds, cd, album, bangQA) {
           <figure class="figure topic-hero">
             <img class="anh-nhom" src="${escapeHTML(cd.anh_bia)}" alt="${escapeHTML(cd.ten)}" tabindex="0"
                  data-ten="${escapeHTML(cd.ten)}" data-file="${escapeHTML(cd.anh_bia)}">
-            <figcaption>${escapeHTML(cd.ten)}</figcaption>
           </figure>
         </div>
       </div>
@@ -72,7 +71,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   const khung = document.getElementById("chuyen-de");
   try {
     const [ds, album, dsQA] = await Promise.all([
-      taiJSON("data/chuyen-de.json"), taiJSON("data/album.json"), taiJSON("data/qa.json")
+      taiJSON("data/chuyen-de.json"), taiJSON("data/album.json"), taiJSON("data/qa.json"), taiDanhSachAnhMang()
     ]);
     const id = new URLSearchParams(location.search).get("id");
     const cd = ds.find((c) => c.id === id);
