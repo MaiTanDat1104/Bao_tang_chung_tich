@@ -7,7 +7,7 @@
    ========================================================= */
 
 const SO_CAU = 10;
-const KHOA_DIEM_CAO = "btct-diem-cao-nhat";
+const KHOA_DIEM_CAO = "btct-diem-cao-lsd"; // điểm cao nhất của bộ câu Lịch sử Đảng
 const KY_TU = ["A", "B", "C", "D"];
 
 const quiz = { kho: [], cauHoi: [], viTri: 0, diem: 0, cauSai: [] };
@@ -34,9 +34,9 @@ function manHinhBatDau() {
   const diemCao = docDiemCao();
   khung().innerHTML = `
     <div class="card" style="text-align:center">
-      <h2>Ôn tập kiến thức</h2>
+      <h2>Ôn tập Lịch sử Đảng</h2>
       <p>Mỗi lượt gồm <strong>${Math.min(SO_CAU, quiz.kho.length)} câu</strong> lấy ngẫu nhiên từ kho ${quiz.kho.length} câu,
-        về Bảo tàng Chứng tích chiến tranh và cuộc kháng chiến chống Mỹ, cứu nước.</p>
+        về Lịch sử Đảng Cộng sản Việt Nam và cuộc kháng chiến chống Mỹ, cứu nước.</p>
       <p class="muted">Điểm cao nhất của bạn: <strong>${diemCao}/${SO_CAU}</strong></p>
       <button type="button" class="btn" id="bat-dau">Bắt đầu làm bài</button>
     </div>`;
@@ -118,7 +118,7 @@ function ketThuc() {
   const nhanXet = quiz.diem === tong ? "Xuất sắc! Bạn trả lời đúng tất cả các câu."
     : quiz.diem >= tong * 0.8 ? "Rất tốt!"
     : quiz.diem >= tong * 0.5 ? "Khá tốt, hãy xem lại các câu sai nhé."
-    : "Hãy đọc thêm phần Giới thiệu và Dòng thời gian rồi thử lại.";
+    : "Hãy xem lại Dòng thời gian và chủ đề Lịch sử Đảng ở trang Hỏi đáp rồi thử lại.";
 
   khung().innerHTML = `
     <div class="card" style="text-align:center">

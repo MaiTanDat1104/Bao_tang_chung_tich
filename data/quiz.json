@@ -1,122 +1,302 @@
 [
-  { "id": "q01",
-    "cau_hoi": "Bảo tàng Chứng tích chiến tranh được thành lập vào ngày nào?",
-    "dap_an": ["30/4/1975", "4/9/1975", "2/9/1975", "4/9/1990"],
+  {
+    "id": "q01",
+    "cau_hoi": "Đảng Cộng sản Việt Nam được thành lập vào ngày nào?",
+    "dap_an": [
+      "19/5/1930",
+      "3/2/1930",
+      "2/9/1945",
+      "20/12/1960"
+    ],
     "dung": 1,
-    "giai_thich": "Bảo tàng được thành lập ngày 4/9/1975, hơn 4 tháng sau ngày giải phóng miền Nam.",
-    "nguon": ["nhandan-hoa-binh"] },
-  { "id": "q02",
-    "cau_hoi": "Khi mới thành lập, bảo tàng mang tên gì?",
-    "dap_an": ["Bảo tàng Cách mạng", "Nhà trưng bày tội ác chiến tranh xâm lược", "Nhà trưng bày tội ác Mỹ – ngụy", "Bảo tàng vì Hòa bình"],
-    "dung": 2,
-    "giai_thich": "Tên ban đầu là \"Nhà trưng bày tội ác Mỹ – ngụy\".",
-    "nguon": ["nhandan-hoa-binh"] },
-  { "id": "q03",
-    "cau_hoi": "Năm 1990, bảo tàng đổi tên thành gì?",
-    "dap_an": ["Nhà trưng bày tội ác chiến tranh xâm lược", "Bảo tàng Chứng tích chiến tranh", "Bảo tàng Chiến tranh Việt Nam", "Nhà trưng bày Chứng tích"],
-    "dung": 0,
-    "giai_thich": "Năm 1990, đơn vị đổi tên thành \"Nhà trưng bày tội ác chiến tranh xâm lược\".",
-    "nguon": ["nhandan-hoa-binh"] },
-  { "id": "q04",
-    "cau_hoi": "Bảo tàng chính thức mang tên \"Bảo tàng Chứng tích chiến tranh\" từ năm nào?",
-    "dap_an": ["1975", "1990", "1995", "2005"],
-    "dung": 2,
-    "giai_thich": "Năm 1995, đơn vị chính thức mang tên Bảo tàng Chứng tích chiến tranh.",
-    "nguon": ["sggp-50nam"] },
-  { "id": "q05",
-    "cau_hoi": "Năm 1998, bảo tàng trở thành thành viên của tổ chức nào?",
-    "dap_an": ["UNESCO", "Mạng lưới Bảo tàng vì Hòa bình thế giới (INMP)", "ASEAN", "Hội Chữ thập đỏ quốc tế"],
+    "giai_thich": "Đảng Cộng sản Việt Nam ra đời ngày 3/2/1930, chấm dứt thời kỳ khủng hoảng về đường lối cứu nước, mở ra bước ngoặt cho cách mạng Việt Nam.",
+    "nguon": [
+      "giao-trinh-lsd"
+    ]
+  },
+  {
+    "id": "q02",
+    "cau_hoi": "Chủ tịch Hồ Chí Minh đọc Tuyên ngôn độc lập, khai sinh nước Việt Nam Dân chủ Cộng hòa vào ngày nào?",
+    "dap_an": [
+      "19/8/1945",
+      "2/9/1945",
+      "7/5/1954",
+      "21/7/1954"
+    ],
     "dung": 1,
-    "giai_thich": "Từ năm 1998, bảo tàng là thành viên Mạng lưới Bảo tàng vì Hòa bình thế giới (INMP).",
-    "nguon": ["sggp-50nam"] },
-  { "id": "q06",
-    "cau_hoi": "Bảo tàng hiện lưu giữ khoảng bao nhiêu tài liệu, hiện vật, phim ảnh?",
-    "dap_an": ["Hơn 2.000", "Hơn 5.000", "Hơn 20.000", "Hơn 200.000"],
-    "dung": 2,
-    "giai_thich": "Bảo tàng lưu giữ hơn 20.000 tài liệu, hiện vật, phim ảnh.",
-    "nguon": ["sggp-50nam"] },
-  { "id": "q07",
-    "cau_hoi": "Thông điệp trong bộ nhận diện thương hiệu dịp kỷ niệm 50 năm của bảo tàng là gì?",
-    "dap_an": ["Không có gì quý hơn độc lập, tự do", "Vì yêu thương là chiến thắng", "Hòa bình cho muôn nơi", "Nhớ về quá khứ"],
+    "giai_thich": "Sau thắng lợi của Cách mạng Tháng Tám, ngày 2/9/1945 Chủ tịch Hồ Chí Minh đọc Tuyên ngôn độc lập, khai sinh nước Việt Nam Dân chủ Cộng hòa.",
+    "nguon": [
+      "giao-trinh-lsd"
+    ]
+  },
+  {
+    "id": "q03",
+    "cau_hoi": "Theo Hiệp định Giơnevơ (1954), ranh giới quân sự tạm thời chia cắt hai miền Việt Nam là vĩ tuyến nào?",
+    "dap_an": [
+      "Vĩ tuyến 16",
+      "Vĩ tuyến 17",
+      "Vĩ tuyến 18",
+      "Vĩ tuyến 20"
+    ],
     "dung": 1,
-    "giai_thich": "Bảo tàng ra mắt bộ nhận diện với thông điệp \"Vì yêu thương là chiến thắng\".",
-    "nguon": ["sggp-doi-thoai"] },
-  { "id": "q08",
-    "cau_hoi": "Năm 2025, bảo tàng đón khoảng bao nhiêu lượt khách?",
-    "dap_an": ["Hơn 140.000", "Hơn 500.000", "Hơn 1,4 triệu", "Hơn 14 triệu"],
-    "dung": 2,
-    "giai_thich": "Năm 2025, bảo tàng đón hơn 1,4 triệu lượt khách.",
-    "nguon": ["sggp-ve-online"] },
-  { "id": "q09",
-    "cau_hoi": "Bảo tàng Chứng tích chiến tranh nằm trên đường nào?",
-    "dap_an": ["Lê Duẩn", "Võ Văn Tần", "Nam Kỳ Khởi Nghĩa", "Nguyễn Thị Minh Khai"],
-    "dung": 1,
-    "giai_thich": "Địa chỉ bảo tàng là 28 Võ Văn Tần, phường Xuân Hòa, TP.HCM.",
-    "nguon": ["sggp-ve-online"] },
-  { "id": "q10",
-    "cau_hoi": "Mô hình \"chuồng cọp\" trưng bày tại bảo tàng tái hiện nhà tù nào?",
-    "dap_an": ["Hỏa Lò", "Côn Đảo", "Sơn La", "Chí Hòa"],
-    "dung": 1,
-    "giai_thich": "Chuyên đề chế độ nhà tù có mô hình \"chuồng cọp\" Côn Đảo.",
-    "nguon": ["wiki-wrm"] },
-  { "id": "q11",
-    "cau_hoi": "Bảo tàng bắt đầu bán vé trực tuyến từ ngày nào?",
-    "dap_an": ["1/1/2026", "10/2/2026", "30/4/2025", "4/9/2025"],
-    "dung": 1,
-    "giai_thich": "Từ ngày 10/2/2026, bảo tàng vận hành hệ thống bán vé trực tuyến.",
-    "nguon": ["sggp-ve-online"] },
-  { "id": "q12",
+    "giai_thich": "Hiệp định Giơnevơ (21/7/1954) tạm thời chia đất nước làm hai miền với ranh giới quân sự tạm thời ở vĩ tuyến 17.",
+    "nguon": [
+      "giao-trinh-lsd"
+    ]
+  },
+  {
+    "id": "q04",
     "cau_hoi": "Hội nghị Trung ương 15 (1959) xác định con đường cơ bản của cách mạng miền Nam là gì?",
-    "dap_an": ["Đấu tranh ngoại giao là chủ yếu", "Chờ tổng tuyển cử theo Hiệp định Giơnevơ", "Khởi nghĩa giành chính quyền về tay nhân dân bằng con đường bạo lực cách mạng", "Chỉ đấu tranh vũ trang"],
+    "dap_an": [
+      "Đấu tranh ngoại giao là chủ yếu",
+      "Chờ tổng tuyển cử theo Hiệp định Giơnevơ",
+      "Khởi nghĩa giành chính quyền về tay nhân dân bằng con đường bạo lực cách mạng",
+      "Chỉ đấu tranh vũ trang"
+    ],
     "dung": 2,
     "giai_thich": "Nghị quyết 15 xác định con đường khởi nghĩa giành chính quyền bằng bạo lực cách mạng, dựa vào lực lượng chính trị là chủ yếu, kết hợp lực lượng vũ trang.",
-    "nguon": ["giao-trinh-lsd"] },
-  { "id": "q13",
-    "cau_hoi": "Đại hội III của Đảng (9/1960) đề ra đường lối gì?",
-    "dap_an": ["Đổi mới toàn diện đất nước", "Tiến hành đồng thời hai chiến lược cách mạng ở hai miền", "Kháng chiến chống Pháp", "Công nghiệp hóa, hiện đại hóa"],
-    "dung": 1,
-    "giai_thich": "Đại hội III đề ra đường lối tiến hành đồng thời cách mạng XHCN ở miền Bắc và cách mạng dân tộc dân chủ nhân dân ở miền Nam.",
-    "nguon": ["giao-trinh-lsd"] },
-  { "id": "q14",
+    "nguon": [
+      "giao-trinh-lsd"
+    ]
+  },
+  {
+    "id": "q05",
     "cau_hoi": "Phong trào Đồng khởi (1960) tiêu biểu nhất ở tỉnh nào?",
-    "dap_an": ["Bến Tre", "Quảng Trị", "Tây Ninh", "Cà Mau"],
+    "dap_an": [
+      "Bến Tre",
+      "Quảng Trị",
+      "Tây Ninh",
+      "Cà Mau"
+    ],
     "dung": 0,
     "giai_thich": "Phong trào Đồng khởi tiêu biểu là Bến Tre.",
-    "nguon": ["giao-trinh-lsd"] },
-  { "id": "q15",
+    "nguon": [
+      "giao-trinh-lsd"
+    ]
+  },
+  {
+    "id": "q06",
+    "cau_hoi": "Mặt trận Dân tộc giải phóng miền Nam Việt Nam ra đời vào ngày nào?",
+    "dap_an": [
+      "2/9/1960",
+      "20/12/1960",
+      "3/2/1961",
+      "27/1/1973"
+    ],
+    "dung": 1,
+    "giai_thich": "Từ phong trào Đồng khởi, ngày 20/12/1960 Mặt trận Dân tộc giải phóng miền Nam Việt Nam ra đời.",
+    "nguon": [
+      "giao-trinh-lsd"
+    ]
+  },
+  {
+    "id": "q07",
+    "cau_hoi": "Đại hội III của Đảng (9/1960) đề ra đường lối gì?",
+    "dap_an": [
+      "Đổi mới toàn diện đất nước",
+      "Tiến hành đồng thời hai chiến lược cách mạng ở hai miền",
+      "Kháng chiến chống Pháp",
+      "Công nghiệp hóa, hiện đại hóa"
+    ],
+    "dung": 1,
+    "giai_thich": "Đại hội III đề ra đường lối tiến hành đồng thời cách mạng XHCN ở miền Bắc và cách mạng dân tộc dân chủ nhân dân ở miền Nam.",
+    "nguon": [
+      "giao-trinh-lsd"
+    ]
+  },
+  {
+    "id": "q08",
+    "cau_hoi": "Theo Đại hội III của Đảng (9/1960), cách mạng ở đâu giữ vai trò quyết định nhất đối với sự phát triển của cách mạng cả nước?",
+    "dap_an": [
+      "Cách mạng dân tộc dân chủ nhân dân ở miền Nam",
+      "Cách mạng xã hội chủ nghĩa ở miền Bắc",
+      "Phong trào đấu tranh ở các đô thị",
+      "Mặt trận ngoại giao"
+    ],
+    "dung": 1,
+    "giai_thich": "Đại hội III xác định cách mạng xã hội chủ nghĩa ở miền Bắc giữ vai trò quyết định nhất; cách mạng miền Nam giữ vai trò quyết định trực tiếp đối với sự nghiệp giải phóng miền Nam.",
+    "nguon": [
+      "giao-trinh-lsd"
+    ]
+  },
+  {
+    "id": "q09",
+    "cau_hoi": "Lực lượng chủ yếu tiến hành chiến lược \"Chiến tranh đặc biệt\" (1961–1965) của Mỹ là gì?",
+    "dap_an": [
+      "Quân viễn chinh Mỹ",
+      "Quân đội Sài Gòn, dưới sự chỉ huy của hệ thống cố vấn Mỹ",
+      "Quân đồng minh của Mỹ",
+      "Không quân và hải quân Mỹ"
+    ],
+    "dung": 1,
+    "giai_thich": "\"Chiến tranh đặc biệt\" được tiến hành bằng quân đội Sài Gòn là chủ yếu, dưới sự chỉ huy của hệ thống cố vấn Mỹ, dựa vào vũ khí, phương tiện chiến tranh của Mỹ.",
+    "nguon": [
+      "giao-trinh-lsd"
+    ]
+  },
+  {
+    "id": "q10",
     "cau_hoi": "Chiến lược chiến tranh nào của Mỹ lấy \"ấp chiến lược\" làm quốc sách?",
-    "dap_an": ["Chiến tranh cục bộ", "Việt Nam hóa chiến tranh", "Chiến tranh đặc biệt", "Chiến tranh phá hoại"],
+    "dap_an": [
+      "Chiến tranh cục bộ",
+      "Việt Nam hóa chiến tranh",
+      "Chiến tranh đặc biệt",
+      "Chiến tranh phá hoại"
+    ],
     "dung": 2,
     "giai_thich": "\"Ấp chiến lược\" là trọng tâm của chiến lược \"Chiến tranh đặc biệt\" (1961–1965).",
-    "nguon": ["giao-trinh-lsd"] },
-  { "id": "q16",
+    "nguon": [
+      "giao-trinh-lsd"
+    ]
+  },
+  {
+    "id": "q11",
+    "cau_hoi": "Điểm khác biệt nổi bật của chiến lược \"Chiến tranh cục bộ\" (1965–1968) so với \"Chiến tranh đặc biệt\" là gì?",
+    "dap_an": [
+      "Chỉ dùng quân đội Sài Gòn",
+      "Quân Mỹ và quân đồng minh trực tiếp tham chiến, quân Mỹ giữ vai trò quan trọng",
+      "Mỹ rút dần quân về nước",
+      "Mỹ chấm dứt ném bom miền Bắc"
+    ],
+    "dung": 1,
+    "giai_thich": "\"Chiến tranh cục bộ\" được tiến hành bằng quân Mỹ, quân đồng minh và quân đội Sài Gòn, trong đó quân Mỹ giữ vai trò quan trọng; đồng thời Mỹ mở rộng chiến tranh phá hoại miền Bắc.",
+    "nguon": [
+      "giao-trinh-lsd"
+    ]
+  },
+  {
+    "id": "q12",
     "cau_hoi": "Thực chất của chiến lược \"Việt Nam hóa chiến tranh\" là gì?",
-    "dap_an": ["Đưa quân Mỹ ồ ạt vào miền Nam", "Dùng người Việt đánh người Việt", "Đàm phán hòa bình", "Ném bom miền Bắc"],
+    "dap_an": [
+      "Đưa quân Mỹ ồ ạt vào miền Nam",
+      "Dùng người Việt đánh người Việt",
+      "Đàm phán hòa bình",
+      "Ném bom miền Bắc"
+    ],
     "dung": 1,
     "giai_thich": "\"Việt Nam hóa chiến tranh\" dùng quân đội Sài Gòn là chủ yếu, thực chất là \"dùng người Việt đánh người Việt\".",
-    "nguon": ["giao-trinh-lsd"] },
-  { "id": "q17",
-    "cau_hoi": "Hiệp định Paris về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam được ký ngày nào?",
-    "dap_an": ["21/7/1954", "27/1/1973", "30/4/1975", "29/12/1972"],
-    "dung": 1,
-    "giai_thich": "Hiệp định Paris được ký ngày 27/1/1973.",
-    "nguon": ["giao-trinh-lsd"] },
-  { "id": "q18",
+    "nguon": [
+      "giao-trinh-lsd"
+    ]
+  },
+  {
+    "id": "q13",
     "cau_hoi": "Thắng lợi nào buộc Mỹ chấm dứt ném bom miền Bắc và chấp nhận đàm phán tại Paris?",
-    "dap_an": ["Phong trào Đồng khởi 1960", "Tổng tiến công và nổi dậy Tết Mậu Thân 1968", "Chiến dịch Hồ Chí Minh 1975", "Chiến thắng Điện Biên Phủ 1954"],
+    "dap_an": [
+      "Phong trào Đồng khởi 1960",
+      "Tổng tiến công và nổi dậy Tết Mậu Thân 1968",
+      "Chiến dịch Hồ Chí Minh 1975",
+      "Chiến thắng Điện Biên Phủ 1954"
+    ],
     "dung": 1,
     "giai_thich": "Cuộc Tổng tiến công và nổi dậy Tết Mậu Thân 1968 buộc Mỹ chấm dứt ném bom miền Bắc và đàm phán tại Paris.",
-    "nguon": ["giao-trinh-lsd"] },
-  { "id": "q19",
+    "nguon": [
+      "giao-trinh-lsd"
+    ]
+  },
+  {
+    "id": "q14",
+    "cau_hoi": "Cuộc tập kích chiến lược bằng máy bay B-52 của Mỹ vào Hà Nội, Hải Phòng cuối năm 1972 kéo dài bao lâu?",
+    "dap_an": [
+      "7 ngày đêm",
+      "12 ngày đêm",
+      "21 ngày đêm",
+      "30 ngày đêm"
+    ],
+    "dung": 1,
+    "giai_thich": "Từ 18 đến 29/12/1972, quân và dân miền Bắc đánh bại cuộc tập kích 12 ngày đêm bằng B-52, làm nên trận \"Điện Biên Phủ trên không\", buộc Mỹ ký Hiệp định Paris.",
+    "nguon": [
+      "giao-trinh-lsd"
+    ]
+  },
+  {
+    "id": "q15",
+    "cau_hoi": "Hiệp định Paris về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam được ký ngày nào?",
+    "dap_an": [
+      "21/7/1954",
+      "27/1/1973",
+      "30/4/1975",
+      "29/12/1972"
+    ],
+    "dung": 1,
+    "giai_thich": "Hiệp định Paris được ký ngày 27/1/1973.",
+    "nguon": [
+      "giao-trinh-lsd"
+    ]
+  },
+  {
+    "id": "q16",
+    "cau_hoi": "Chiến dịch nào KHÔNG thuộc cuộc Tổng tiến công và nổi dậy mùa Xuân 1975?",
+    "dap_an": [
+      "Chiến dịch Tây Nguyên",
+      "Chiến dịch Huế – Đà Nẵng",
+      "Chiến dịch Hồ Chí Minh",
+      "Chiến dịch Điện Biên Phủ"
+    ],
+    "dung": 3,
+    "giai_thich": "Tổng tiến công và nổi dậy mùa Xuân 1975 gồm ba chiến dịch lớn: Tây Nguyên, Huế – Đà Nẵng và Chiến dịch Hồ Chí Minh. Chiến dịch Điện Biên Phủ diễn ra năm 1954.",
+    "nguon": [
+      "giao-trinh-lsd"
+    ]
+  },
+  {
+    "id": "q17",
     "cau_hoi": "Chiến dịch nào kết thúc cuộc kháng chiến chống Mỹ, cứu nước?",
-    "dap_an": ["Chiến dịch Tây Nguyên", "Chiến dịch Huế – Đà Nẵng", "Chiến dịch Hồ Chí Minh", "Chiến dịch Đường 9 – Nam Lào"],
+    "dap_an": [
+      "Chiến dịch Tây Nguyên",
+      "Chiến dịch Huế – Đà Nẵng",
+      "Chiến dịch Hồ Chí Minh",
+      "Chiến dịch Đường 9 – Nam Lào"
+    ],
     "dung": 2,
     "giai_thich": "Chiến dịch Hồ Chí Minh (26–30/4/1975) giải phóng Sài Gòn, kết thúc thắng lợi cuộc kháng chiến.",
-    "nguon": ["giao-trinh-lsd"] },
-  { "id": "q20",
-    "cau_hoi": "Việc đổi tên từ \"tội ác\" sang \"chứng tích\" thể hiện điều gì?",
-    "dap_an": ["Bảo tàng giảm bớt hiện vật", "Cách tiếp cận mới: để hiện vật, tư liệu tự nói lên sự thật", "Bảo tàng chuyển sang trưng bày nghệ thuật", "Bảo tàng chuyển trụ sở"],
+    "nguon": [
+      "giao-trinh-lsd"
+    ]
+  },
+  {
+    "id": "q18",
+    "cau_hoi": "Thắng lợi năm 1975 đã kết thúc bao nhiêu năm kháng chiến chống Mỹ, cứu nước?",
+    "dap_an": [
+      "9 năm",
+      "21 năm",
+      "30 năm",
+      "45 năm"
+    ],
     "dung": 1,
-    "giai_thich": "Sự chuyển đổi thể hiện một cách tiếp cận mới, phản ánh quá trình đổi mới tư duy và hội nhập.",
-    "nguon": ["nhandan-hoa-binh"] }
+    "giai_thich": "Thắng lợi kết thúc 21 năm kháng chiến chống Mỹ, cứu nước (1954–1975) và 30 năm chiến tranh giải phóng, bảo vệ Tổ quốc từ sau Cách mạng Tháng Tám 1945.",
+    "nguon": [
+      "giao-trinh-lsd"
+    ]
+  },
+  {
+    "id": "q19",
+    "cau_hoi": "Đối với thế giới, thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước có ý nghĩa gì?",
+    "dap_an": [
+      "Chấm dứt chiến tranh lạnh",
+      "Cổ vũ mạnh mẽ phong trào giải phóng dân tộc và phong trào vì hòa bình, tiến bộ xã hội",
+      "Mở ra thời kỳ Việt Nam gia nhập Liên hợp quốc",
+      "Làm tan rã hệ thống xã hội chủ nghĩa"
+    ],
+    "dung": 1,
+    "giai_thich": "Thắng lợi cổ vũ mạnh mẽ phong trào giải phóng dân tộc và phong trào vì hòa bình, tiến bộ xã hội trên thế giới.",
+    "nguon": [
+      "giao-trinh-lsd"
+    ]
+  },
+  {
+    "id": "q20",
+    "cau_hoi": "Một bài học kinh nghiệm của cuộc kháng chiến chống Mỹ, cứu nước là kiên định tư tưởng chiến lược nào?",
+    "dap_an": [
+      "Phòng ngự",
+      "Tiến công",
+      "Cầm cự",
+      "Chờ thời"
+    ],
+    "dung": 1,
+    "giai_thich": "Giáo trình nêu bài học: tin tưởng vào sức mạnh dân tộc, kiên định tư tưởng chiến lược tiến công.",
+    "nguon": [
+      "giao-trinh-lsd"
+    ]
+  }
 ]

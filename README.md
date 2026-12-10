@@ -57,7 +57,7 @@ bao-tang-chung-tich/
 ├── index.html            # Trang chủ + khung hỏi đáp (trang chính)
 ├── gioi-thieu.html       # Giới thiệu bảo tàng
 ├── dong-thoi-gian.html   # Dòng thời gian lịch sử
-├── trac-nghiem.html      # Trắc nghiệm ôn tập
+├── trac-nghiem.html      # Trắc nghiệm Lịch sử Đảng
 ├── tham-quan.html        # Bản đồ & thông tin tham quan
 ├── nguon.html            # Nguồn tham khảo
 ├── nhom.html             # Giới thiệu nhóm, phân công, lớp, trường
@@ -108,7 +108,8 @@ bao-tang-chung-tich/
 - Có bộ lọc: Tất cả / Lịch sử Đảng / Bảo tàng.
 - Bấm vào mốc → mở rộng ảnh minh họa và mô tả chi tiết.
 
-### 5.4. Trắc nghiệm ôn tập (`trac-nghiem.html`)
+### 5.4. Trắc nghiệm Lịch sử Đảng (`trac-nghiem.html`)
+- Chỉ hỏi về Lịch sử Đảng (trọng tâm giai đoạn 1954–1975), không hỏi về bảo tàng.
 - 15–20 câu, mỗi lượt lấy ngẫu nhiên 10 câu.
 - Mỗi câu 4 đáp án, chọn xong hiện đúng/sai + giải thích ngắn.
 - Cuối bài: điểm số, nút "Làm lại", xem lại các câu sai.
