@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dòng thời gian · Bảo tàng Chứng tích chiến tranh</title>
+  <meta name="description" content="Dòng thời gian lịch sử Đảng, cuộc kháng chiến chống Mỹ và lịch sử Bảo tàng Chứng tích chiến tranh.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Noto+Serif:wght@600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/common.js"></script>
+  <script src="js/timeline.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#noi-dung">Bỏ qua đến nội dung chính</a>
+  <header id="site-header"></header>
+
+  <main id="noi-dung" tabindex="-1">
+    <div class="container">
+      <div class="page-header">
+        <h1>Dòng thời gian</h1>
+        <p>Các mốc lịch sử Đảng, cuộc kháng chiến chống Mỹ, cứu nước và quá trình hình thành bảo tàng.
+          Bấm vào từng mốc để xem chi tiết và nguồn.</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="Lọc mốc thời gian">
+        <button type="button" class="chip" data-loc="tat-ca" aria-pressed="true">Tất cả</button>
+        <button type="button" class="chip" data-loc="dang" aria-pressed="false">Lịch sử Đảng &amp; kháng chiến</button>
+        <button type="button" class="chip" data-loc="bao-tang" aria-pressed="false">Bảo tàng</button>
+      </div>
+      <div class="legend">
+        <span class="lg-dang">Lịch sử Đảng &amp; kháng chiến</span>
+        <span class="lg-bt">Lịch sử bảo tàng</span>
+        <span id="tl-count" aria-live="polite"></span>
+      </div>
+
+      <ol class="timeline" id="timeline"></ol>
+
+      <p class="cite" style="margin-top:1.5rem">Các mốc Lịch sử Đảng theo Giáo trình Lịch sử Đảng Cộng sản Việt Nam
+        (Bộ GD&amp;ĐT, NXB Chính trị quốc gia Sự thật, 2021), chương 2. Các mốc bảo tàng theo báo Nhân Dân, SGGP và các nguồn tại trang
+        <a href="nguon.html">Nguồn tham khảo</a>.</p>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+</body>
+</html>

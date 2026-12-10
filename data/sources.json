@@ -1,0 +1,92 @@
+[
+  {
+    "id": "giao-trinh-lsd",
+    "loai": "Giáo trình",
+    "tac_gia": "Bộ Giáo dục và Đào tạo",
+    "ten": "Giáo trình Lịch sử Đảng Cộng sản Việt Nam (dành cho bậc đại học hệ không chuyên lý luận chính trị)",
+    "noi_dang": "Nhà xuất bản Chính trị quốc gia Sự thật",
+    "nam": "2021",
+    "url": "",
+    "ghi_chu": "Chương 2: Đảng lãnh đạo hai cuộc kháng chiến, hoàn thành giải phóng dân tộc, thống nhất đất nước (1945–1975)."
+  },
+  {
+    "id": "trang-chinh-thuc",
+    "loai": "Trang chính thức",
+    "tac_gia": "Bảo tàng Chứng tích chiến tranh",
+    "ten": "Website chính thức Bảo tàng Chứng tích chiến tranh",
+    "noi_dang": "baotangchungtichchientranh.vn",
+    "nam": "",
+    "url": "https://baotangchungtichchientranh.vn",
+    "ghi_chu": "TODO: nhóm truy cập, đối chiếu giờ mở cửa, giá vé, tên chuyên đề."
+  },
+  {
+    "id": "ve-truc-tuyen",
+    "loai": "Trang chính thức",
+    "tac_gia": "Bảo tàng Chứng tích chiến tranh",
+    "ten": "Hệ thống bán vé trực tuyến",
+    "noi_dang": "ticket.baotangchungtichchientranh.vn",
+    "nam": "2026",
+    "url": "https://ticket.baotangchungtichchientranh.vn",
+    "ghi_chu": "Địa chỉ được nêu trong bài báo SGGP ngày 10/02/2026."
+  },
+  {
+    "id": "sggp-50nam",
+    "loai": "Báo chí",
+    "tac_gia": "Báo Sài Gòn Giải Phóng",
+    "ten": "Bảo tàng Chứng tích Chiến tranh kỷ niệm 50 năm thành lập",
+    "noi_dang": "Báo Sài Gòn Giải Phóng (sggp.org.vn)",
+    "nam": "2025",
+    "ngay": "04/09/2025",
+    "url": "https://www.sggp.org.vn/bao-tang-chung-tich-chien-tranh-ky-niem-50-nam-thanh-lap-post811588.html"
+  },
+  {
+    "id": "sggp-doi-thoai",
+    "loai": "Báo chí",
+    "tac_gia": "Báo Sài Gòn Giải Phóng",
+    "ten": "Bảo tàng Chứng tích chiến tranh: Không gian đối thoại và hòa giải",
+    "noi_dang": "Báo Sài Gòn Giải Phóng (sggp.org.vn)",
+    "nam": "2025",
+    "ngay": "07/09/2025",
+    "url": "https://www.sggp.org.vn/bao-tang-chung-tich-chien-tranh-khong-gian-doi-thoai-va-hoa-giai-post811922.html"
+  },
+  {
+    "id": "sggp-ve-online",
+    "loai": "Báo chí",
+    "tac_gia": "Báo Sài Gòn Giải Phóng",
+    "ten": "Bảo tàng Chứng tích Chiến tranh vận hành hệ thống bán vé trực tuyến",
+    "noi_dang": "Báo Sài Gòn Giải Phóng (sggp.org.vn)",
+    "nam": "2026",
+    "ngay": "10/02/2026",
+    "url": "https://www.sggp.org.vn/bao-tang-chung-tich-chien-tranh-van-hanh-he-thong-ban-ve-truc-tuyen-post838106.html"
+  },
+  {
+    "id": "nhandan-hoa-binh",
+    "loai": "Báo chí",
+    "tac_gia": "Báo Nhân Dân",
+    "ten": "Bảo tàng vì hòa bình",
+    "noi_dang": "Báo Nhân Dân (nhandan.vn)",
+    "nam": "2025",
+    "ngay": "07/09/2025",
+    "url": "https://nhandan.vn/ocop/bao-tang-vi-hoa-binh-post906525.html"
+  },
+  {
+    "id": "vna-cam-nang",
+    "loai": "Khác",
+    "tac_gia": "Vietnam Airlines",
+    "ten": "Cẩm nang du lịch: Các bảo tàng ở TP. Hồ Chí Minh",
+    "noi_dang": "vietnamairlines.com",
+    "nam": "",
+    "url": "https://www.vietnamairlines.com/hk/vi/plan-book/travel/travel-guide/museum-in-ho-chi-minh",
+    "ghi_chu": "Một số thông tin (tên phường cũ, số lượt khách) đã cũ hơn các nguồn báo chí năm 2025–2026."
+  },
+  {
+    "id": "wiki-wrm",
+    "loai": "Khác",
+    "tac_gia": "Wikipedia",
+    "ten": "War Remnants Museum",
+    "noi_dang": "Wikipedia tiếng Anh",
+    "nam": "",
+    "url": "https://en.wikipedia.org/wiki/War_Remnants_Museum",
+    "ghi_chu": "Bách khoa mở, chỉ dùng để đối chiếu; ưu tiên nguồn báo chí và giáo trình."
+  }
+]

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Góp ý · Bảo tàng Chứng tích chiến tranh</title>
+  <meta name="description" content="Góp ý và gửi câu hỏi mới về Bảo tàng Chứng tích chiến tranh.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Noto+Serif:wght@600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    /* =========================================================
+       DÁN LINK GOOGLE FORM CỦA NHÓM VÀO ĐÂY
+       Cách lấy: mở Google Form → Gửi (Send) → biểu tượng < > (Nhúng HTML)
+       → copy phần trong src="...", có dạng:
+       https://docs.google.com/forms/d/e/XXXXXXXX/viewform?embedded=true
+       Để trống "" thì trang hiện thông báo "Form đang được cập nhật".
+       ========================================================= */
+    const GOOGLE_FORM_URL = "";
+  </script>
+  <script src="js/common.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#noi-dung">Bỏ qua đến nội dung chính</a>
+  <header id="site-header"></header>
+
+  <main id="noi-dung" tabindex="-1">
+    <div class="container">
+      <div class="page-header">
+        <h1>Góp ý &amp; gửi câu hỏi mới</h1>
+        <p>Chưa tìm thấy câu trả lời bạn cần, hoặc phát hiện thông tin chưa chính xác? Hãy gửi cho nhóm để được kiểm chứng và bổ sung vào kho dữ liệu.</p>
+      </div>
+
+      <div id="cau-vua-hoi"></div>
+      <div id="form-container"></div>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      // Nếu đến từ trang Hỏi đáp (gop-y.html?q=...), hiện lại câu vừa hỏi để người dùng sao chép vào form
+      const q = new URLSearchParams(location.search).get("q");
+      if (q) {
+        document.getElementById("cau-vua-hoi").innerHTML = `
+          <div class="card" style="margin-bottom:1.2rem">
+            <p style="margin-bottom:.5rem"><strong>Câu hỏi bạn vừa hỏi:</strong></p>
+            <p style="margin-bottom:.8rem" id="cau-q">${escapeHTML(q)}</p>
+            <button type="button" class="btn btn-outline btn-sm" id="sao-chep">Sao chép câu hỏi</button>
+            <span id="da-chep" class="muted" aria-live="polite"></span>
+          </div>`;
+        document.getElementById("sao-chep").addEventListener("click", async () => {
+          try {
+            await navigator.clipboard.writeText(q);
+            document.getElementById("da-chep").textContent = " Đã sao chép!";
+          } catch (e) {
+            document.getElementById("da-chep").textContent = " Không sao chép được, vui lòng bôi đen và sao chép thủ công.";
+          }
+        });
+      }
+
+      // Nhúng Google Form hoặc hiện thông báo khi chưa có link
+      const viTri = document.getElementById("form-container");
+      const nhungDuoc = /^https:\/\/docs\.google\.com\/forms\//.test(GOOGLE_FORM_URL);
+      const linkRutGon = /^https:\/\/forms\.gle\//.test(GOOGLE_FORM_URL);
+      if (linkRutGon) {
+        // Link rút gọn forms.gle không nhúng được vào iframe → hiện nút mở form ở tab mới
+        viTri.innerHTML = `
+          <div class="card" style="text-align:center">
+            <p>Mời bạn điền biểu mẫu góp ý của nhóm.</p>
+            <a class="btn" href="${escapeHTML(GOOGLE_FORM_URL)}" target="_blank" rel="noopener">Mở biểu mẫu góp ý ↗</a>
+            <p class="cite" style="margin-top:.8rem">Mẹo: dùng link dạng docs.google.com/forms/… để form hiện ngay trong trang.</p>
+          </div>`;
+      } else if (nhungDuoc) {
+        const url = GOOGLE_FORM_URL.includes("embedded=true")
+          ? GOOGLE_FORM_URL
+          : GOOGLE_FORM_URL + (GOOGLE_FORM_URL.includes("?") ? "&" : "?") + "embedded=true";
+        viTri.innerHTML = `
+          <iframe class="form-frame" src="${escapeHTML(url)}" title="Biểu mẫu góp ý và gửi câu hỏi" loading="lazy">Đang tải…</iframe>
+          <p class="cite">Không xem được biểu mẫu? <a href="${escapeHTML(GOOGLE_FORM_URL)}" target="_blank" rel="noopener">Mở trong tab mới ↗</a></p>`;
+      } else {
+        viTri.innerHTML = `
+          <div class="placeholder-box">
+            <h2 style="font-size:1.2rem">Form đang được cập nhật</h2>
+            <p style="margin:0">Biểu mẫu góp ý sẽ sớm có tại đây. Trong lúc chờ, bạn có thể liên hệ trực tiếp với nhóm thực hiện
+              (xem trang <a href="nhom.html">Nhóm</a>).</p>
+          </div>`;
+      }
+    });
+  </script>
+</body>
+</html>

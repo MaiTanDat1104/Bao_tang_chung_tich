@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nguồn tham khảo · Bảo tàng Chứng tích chiến tranh</title>
+  <meta name="description" content="Danh sách nguồn tham khảo của website.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Noto+Serif:wght@600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/common.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#noi-dung">Bỏ qua đến nội dung chính</a>
+  <header id="site-header"></header>
+
+  <main id="noi-dung" tabindex="-1">
+    <div class="container">
+      <div class="page-header">
+        <h1>Nguồn tham khảo</h1>
+        <p>Toàn bộ nội dung trên website được tổng hợp từ các nguồn dưới đây. Mỗi câu trả lời, mốc thời gian
+          và câu trắc nghiệm đều ghi rõ nguồn tương ứng.</p>
+      </div>
+      <div id="sources"></div>
+      <p class="todo">TODO: nhóm bổ sung ghi chép, ảnh tư liệu khi tham quan thực tế và các nguồn đã đối chiếu thêm.</p>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script>
+    /* Hiển thị danh sách nguồn từ data/sources.json, nhóm theo loại, trình bày kiểu trích dẫn:
+       Tác giả (năm). Tên tài liệu. Nơi đăng. Ngày. Link. */
+    const THU_TU_LOAI = ["Giáo trình", "Trang chính thức", "Báo chí", "Khác"];
+
+    document.addEventListener("DOMContentLoaded", async () => {
+      const viTri = document.getElementById("sources");
+      try {
+        const ds = await taiJSON("data/sources.json");
+        const cacLoai = [...THU_TU_LOAI, ...new Set(ds.map((n) => n.loai).filter((l) => !THU_TU_LOAI.includes(l)))];
+        viTri.innerHTML = cacLoai.map((loai) => {
+          const muc = ds.filter((n) => n.loai === loai);
+          if (!muc.length) return "";
+          return `
+            <section class="source-group" aria-labelledby="loai-${muc[0].id}">
+              <h2 id="loai-${muc[0].id}">${escapeHTML(loai)}</h2>
+              <ol class="source-list">
+                ${muc.map((n) => `
+                  <li id="${escapeHTML(n.id)}">
+                    ${escapeHTML(n.tac_gia || "")}${n.nam ? ` (${escapeHTML(n.nam)})` : ""}.
+                    <span class="src-title">${escapeHTML(n.ten)}</span>.
+                    ${escapeHTML(n.noi_dang || "")}${n.ngay ? `, ngày ${escapeHTML(n.ngay)}` : ""}.
+                    ${n.url ? `<div class="src-url"><a href="${escapeHTML(n.url)}" target="_blank" rel="noopener">${escapeHTML(n.url)}</a></div>` : ""}
+                    ${n.ghi_chu ? `<div class="cite">${escapeHTML(n.ghi_chu)}</div>` : ""}
+                  </li>`).join("")}
+              </ol>
+            </section>`;
+        }).join("");
+      } catch (loi) {
+        hienLoiTaiDuLieu(viTri, loi);
+      }
+    });
+  </script>
+</body>
+</html>

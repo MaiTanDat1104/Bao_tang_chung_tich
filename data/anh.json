@@ -1,0 +1,186 @@
+[
+  {
+    "id": "mat-tien",
+    "file": "assets/img/mat-tien.jpg",
+    "tieu_de": "Mặt tiền bảo tàng",
+    "can_chup": "Toàn cảnh mặt tiền tòa nhà chính, thấy rõ biển tên bảo tàng. Chụp ngang, đủ sáng.",
+    "vi_tri": "Đứng trên vỉa hè đường Võ Văn Tần, phía trước cổng chính.",
+    "uu_tien": "Cao"
+  },
+  {
+    "id": "bien-so-nha",
+    "file": "assets/img/bien-so-nha.jpg",
+    "tieu_de": "Cổng và biển số nhà 28 Võ Văn Tần",
+    "can_chup": "Cổng vào có thấy số nhà 28 hoặc biển địa chỉ.",
+    "vi_tri": "Cổng chính.",
+    "uu_tien": "Trung bình"
+  },
+  {
+    "id": "pano-lich-su",
+    "file": "assets/img/pano-lich-su.jpg",
+    "tieu_de": "Bảng giới thiệu lịch sử hình thành",
+    "can_chup": "Bảng/pano giới thiệu lịch sử bảo tàng, nhất là đoạn nêu các tên gọi qua các thời kỳ (1975, 1990, 1995). Chụp thẳng, đọc được chữ.",
+    "vi_tri": "Thường ở sảnh hoặc lối vào tầng trệt (nhóm tìm khi tham quan).",
+    "uu_tien": "Cao"
+  },
+  {
+    "id": "nhan-dien-50-nam",
+    "file": "assets/img/nhan-dien-50-nam.jpg",
+    "tieu_de": "Bộ nhận diện kỷ niệm 50 năm",
+    "can_chup": "Pano, logo hoặc băng rôn có thông điệp \"Vì yêu thương là chiến thắng\" / kỷ niệm 50 năm thành lập (nếu còn trưng bày).",
+    "vi_tri": "Sảnh, cổng hoặc khu vực sự kiện. Nếu không còn thì bỏ qua.",
+    "uu_tien": "Thấp"
+  },
+  {
+    "id": "so-do-tang",
+    "file": "assets/img/so-do-tang.jpg",
+    "tieu_de": "Sơ đồ các tầng trưng bày",
+    "can_chup": "Bảng sơ đồ/chỉ dẫn các tầng và tên các chuyên đề. Rất quan trọng để nhóm đối chiếu tên chuyên đề.",
+    "vi_tri": "Sảnh tầng trệt, gần thang máy hoặc cầu thang.",
+    "uu_tien": "Cao"
+  },
+  {
+    "id": "phong-vien-hy-sinh",
+    "file": "assets/img/phong-vien-hy-sinh.jpg",
+    "tieu_de": "Chuyên đề ảnh của các phóng viên đã hy sinh",
+    "can_chup": "Bảng tên chuyên đề và một góc phòng trưng bày (không chụp cận từng bức ảnh). Ghi lại TÊN CHÍNH XÁC của chuyên đề (\"Tưởng niệm\" hay \"Hồi niệm\").",
+    "vi_tri": "Nhóm xem sơ đồ tầng.",
+    "uu_tien": "Cao"
+  },
+  {
+    "id": "chien-tranh-hoa-binh",
+    "file": "assets/img/chien-tranh-hoa-binh.jpg",
+    "tieu_de": "Chuyên đề \"Việt Nam: Chiến tranh và Hòa bình\"",
+    "can_chup": "Bảng tên chuyên đề và toàn cảnh phòng trưng bày.",
+    "vi_tri": "Nhóm xem sơ đồ tầng.",
+    "uu_tien": "Cao"
+  },
+  {
+    "id": "su-kien-khang-chien",
+    "file": "assets/img/su-kien-khang-chien.jpg",
+    "tieu_de": "Tư liệu về các sự kiện của cuộc kháng chiến",
+    "can_chup": "Bảng tư liệu/ảnh có ghi chú về các mốc như Đồng khởi, Mậu Thân 1968, Hiệp định Paris, 30/4/1975 (chụp được mốc nào thì ghi rõ mốc đó trong tên file). Dùng minh họa phần Lịch sử Đảng.",
+    "vi_tri": "Thường trong chuyên đề \"Việt Nam: Chiến tranh và Hòa bình\" hoặc các chuyên đề tạm thời.",
+    "uu_tien": "Cao"
+  },
+  {
+    "id": "hiep-dinh-paris",
+    "file": "assets/img/hiep-dinh-paris.jpg",
+    "tieu_de": "Tư liệu về Hiệp định Paris 1973",
+    "can_chup": "Ảnh/tư liệu/hiện vật liên quan Hiệp định Paris (nếu có trưng bày).",
+    "vi_tri": "Nhóm tìm khi tham quan; nếu không có thì dùng ảnh \"su-kien-khang-chien\".",
+    "uu_tien": "Trung bình"
+  },
+  {
+    "id": "the-gioi-ung-ho",
+    "file": "assets/img/the-gioi-ung-ho.jpg",
+    "tieu_de": "Phong trào thế giới ủng hộ Việt Nam kháng chiến",
+    "can_chup": "Bảng tên chuyên đề và một góc trưng bày (áp phích, ảnh biểu tình phản chiến...).",
+    "vi_tri": "Nhóm xem sơ đồ tầng.",
+    "uu_tien": "Trung bình"
+  },
+  {
+    "id": "chung-tich-toi-ac",
+    "file": "assets/img/chung-tich-toi-ac.jpg",
+    "tieu_de": "Chuyên đề chứng tích tội ác chiến tranh",
+    "can_chup": "Bảng tên chuyên đề, toàn cảnh phòng. Tránh chụp cận hình ảnh thương vong.",
+    "vi_tri": "Các tầng trên (theo cẩm nang Vietnam Airlines là tầng 2 và 3).",
+    "uu_tien": "Trung bình"
+  },
+  {
+    "id": "da-cam",
+    "file": "assets/img/da-cam.jpg",
+    "tieu_de": "Chuyên đề hậu quả chất độc da cam",
+    "can_chup": "CHỈ chụp bảng tên chuyên đề hoặc lối vào/bảng cảnh báo. KHÔNG chụp cận nạn nhân, mẫu vật để tôn trọng nạn nhân.",
+    "vi_tri": "Nhóm xem sơ đồ tầng.",
+    "uu_tien": "Cao"
+  },
+  {
+    "id": "chuong-cop",
+    "file": "assets/img/chuong-cop.jpg",
+    "tieu_de": "Mô hình \"chuồng cọp\" Côn Đảo",
+    "can_chup": "Toàn cảnh mô hình chuồng cọp và bảng chú thích.",
+    "vi_tri": "Khu chuyên đề \"Chế độ nhà tù\" (nhóm ghi lại vị trí chính xác: trong nhà hay ngoài sân).",
+    "uu_tien": "Cao"
+  },
+  {
+    "id": "may-chem",
+    "file": "assets/img/may-chem.jpg",
+    "tieu_de": "Máy chém",
+    "can_chup": "Hiện vật máy chém và bảng chú thích (chụp cả chú thích để đối chiếu thông tin).",
+    "vi_tri": "Khu chuyên đề \"Chế độ nhà tù\".",
+    "uu_tien": "Trung bình"
+  },
+  {
+    "id": "nha-tu-tong-the",
+    "file": "assets/img/nha-tu-tong-the.jpg",
+    "tieu_de": "Khu trưng bày chế độ nhà tù",
+    "can_chup": "Bảng tên chuyên đề và toàn cảnh khu trưng bày.",
+    "vi_tri": "Khu chuyên đề \"Chế độ nhà tù\".",
+    "uu_tien": "Trung bình"
+  },
+  {
+    "id": "ngoai-troi-may-bay",
+    "file": "assets/img/ngoai-troi-may-bay.jpg",
+    "tieu_de": "Máy bay trưng bày ngoài trời",
+    "can_chup": "Máy bay/trực thăng trong sân, kèm bảng tên hiện vật.",
+    "vi_tri": "Sân trưng bày ngoài trời.",
+    "uu_tien": "Cao"
+  },
+  {
+    "id": "ngoai-troi-xe-tang",
+    "file": "assets/img/ngoai-troi-xe-tang.jpg",
+    "tieu_de": "Xe tăng, pháo trưng bày ngoài trời",
+    "can_chup": "Xe tăng, pháo, bom trong sân, kèm bảng tên hiện vật.",
+    "vi_tri": "Sân trưng bày ngoài trời.",
+    "uu_tien": "Cao"
+  },
+  {
+    "id": "quay-ve",
+    "file": "assets/img/quay-ve.jpg",
+    "tieu_de": "Quầy vé và bảng giá vé",
+    "can_chup": "Bảng giá vé và giờ mở cửa ĐANG NIÊM YẾT (dùng để cập nhật giá vé hiện hành).",
+    "vi_tri": "Quầy vé cạnh cổng.",
+    "uu_tien": "Cao"
+  },
+  {
+    "id": "ve-online",
+    "file": "assets/img/ve-online.jpg",
+    "tieu_de": "Hướng dẫn mua vé trực tuyến / mã QR",
+    "can_chup": "Bảng hướng dẫn mua vé trực tuyến hoặc vé điện tử có mã QR (che mã QR thật của nhóm).",
+    "vi_tri": "Quầy vé / cổng soát vé.",
+    "uu_tien": "Thấp"
+  },
+  {
+    "id": "thuyet-minh",
+    "file": "assets/img/thuyet-minh.jpg",
+    "tieu_de": "Chú thích song ngữ / thiết bị thuyết minh",
+    "can_chup": "Một bảng chú thích hiện vật có tiếng Việt và tiếng Anh, hoặc thiết bị/mã thuyết minh tự động.",
+    "vi_tri": "Bất kỳ phòng trưng bày nào.",
+    "uu_tien": "Thấp"
+  },
+  {
+    "id": "khong-gian-giao-duc",
+    "file": "assets/img/khong-gian-giao-duc.jpg",
+    "tieu_de": "Không gian giáo dục, chuyên đề tạm thời",
+    "can_chup": "Phòng \"Bồ câu trắng\" hoặc một chuyên đề tạm thời đang trưng bày (ghi lại tên chuyên đề).",
+    "vi_tri": "Nhóm xem sơ đồ tầng.",
+    "uu_tien": "Thấp"
+  },
+  {
+    "id": "khach-tham-quan",
+    "file": "assets/img/khach-tham-quan.jpg",
+    "tieu_de": "Khách tham quan",
+    "can_chup": "Dòng khách tham quan (chụp từ phía sau hoặc xa, không lộ rõ mặt người lạ).",
+    "vi_tri": "Sân hoặc sảnh.",
+    "uu_tien": "Thấp"
+  },
+  {
+    "id": "nhom-tham-quan",
+    "file": "assets/img/nhom-tham-quan.jpg",
+    "tieu_de": "Nhóm tham quan thực tế",
+    "can_chup": "Ảnh cả nhóm trước bảo tàng (dùng cho trang Nhóm, làm minh chứng tham quan thực tế).",
+    "vi_tri": "Trước mặt tiền hoặc trong sân.",
+    "uu_tien": "Cao"
+  }
+]

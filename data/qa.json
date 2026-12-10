@@ -1,0 +1,1420 @@
+[
+  {
+    "id": "ls-01",
+    "chu_de": "Lịch sử hình thành",
+    "cau_hoi": "Bảo tàng Chứng tích chiến tranh được thành lập khi nào?",
+    "cau_hoi_khac": [
+      "Bảo tàng ra đời năm nào?",
+      "Ngày thành lập bảo tàng",
+      "Bảo tàng có từ bao giờ?"
+    ],
+    "tu_khoa": [
+      "thành lập",
+      "ra đời",
+      "năm",
+      "1975",
+      "4/9",
+      "bao giờ"
+    ],
+    "tra_loi": "Bảo tàng được thành lập ngày 4/9/1975, chỉ vài tháng sau ngày giải phóng miền Nam, thống nhất đất nước (30/4/1975). Khi mới thành lập, đơn vị mang tên \"Nhà trưng bày tội ác Mỹ – ngụy\".",
+    "nguon": [
+      "nhandan-hoa-binh",
+      "sggp-50nam",
+      "wiki-wrm"
+    ],
+    "lien_quan": [
+      "ls-02",
+      "ls-03",
+      "ls-06"
+    ],
+    "anh": "mat-tien"
+  },
+  {
+    "id": "ls-02",
+    "chu_de": "Lịch sử hình thành",
+    "cau_hoi": "Bảo tàng đã trải qua những tên gọi nào?",
+    "cau_hoi_khac": [
+      "Bảo tàng đổi tên mấy lần?",
+      "Các lần đổi tên của bảo tàng",
+      "Tên cũ của bảo tàng là gì?",
+      "Tên ban đầu của bảo tàng"
+    ],
+    "tu_khoa": [
+      "đổi tên",
+      "tên gọi",
+      "tên cũ",
+      "tên ban đầu",
+      "mỹ ngụy",
+      "tội ác"
+    ],
+    "tra_loi": "Bảo tàng đã mang ba tên gọi:\n• 1975: \"Nhà trưng bày tội ác Mỹ – ngụy\";\n• 1990: \"Nhà trưng bày tội ác chiến tranh xâm lược\";\n• 1995: chính thức mang tên \"Bảo tàng Chứng tích chiến tranh\".",
+    "nguon": [
+      "nhandan-hoa-binh",
+      "wiki-wrm"
+    ],
+    "lien_quan": [
+      "ls-03",
+      "ls-04",
+      "ls-05"
+    ],
+    "anh": "pano-lich-su"
+  },
+  {
+    "id": "ls-03",
+    "chu_de": "Lịch sử hình thành",
+    "cau_hoi": "Năm 1990 bảo tàng đổi tên thành gì?",
+    "cau_hoi_khac": [
+      "Tên bảo tàng năm 1990",
+      "Nhà trưng bày tội ác chiến tranh xâm lược là gì?"
+    ],
+    "tu_khoa": [
+      "1990",
+      "đổi tên",
+      "xâm lược",
+      "nhà trưng bày"
+    ],
+    "tra_loi": "Năm 1990, \"Nhà trưng bày tội ác Mỹ – ngụy\" được đổi tên thành \"Nhà trưng bày tội ác chiến tranh xâm lược\".",
+    "nguon": [
+      "nhandan-hoa-binh",
+      "wiki-wrm"
+    ],
+    "lien_quan": [
+      "ls-02",
+      "ls-04"
+    ],
+    "anh": "pano-lich-su"
+  },
+  {
+    "id": "ls-04",
+    "chu_de": "Lịch sử hình thành",
+    "cau_hoi": "Từ năm nào bảo tàng mang tên Bảo tàng Chứng tích chiến tranh?",
+    "cau_hoi_khac": [
+      "Bảo tàng có tên hiện nay từ khi nào?",
+      "Năm 1995 bảo tàng có thay đổi gì?"
+    ],
+    "tu_khoa": [
+      "1995",
+      "chứng tích",
+      "tên hiện nay",
+      "chính thức"
+    ],
+    "tra_loi": "Từ năm 1995, đơn vị chính thức mang tên \"Bảo tàng Chứng tích chiến tranh\". Theo Wikipedia, việc đổi tên diễn ra sau khi Việt Nam và Hoa Kỳ bình thường hóa quan hệ (năm 1995).",
+    "nguon": [
+      "sggp-50nam",
+      "nhandan-hoa-binh",
+      "wiki-wrm"
+    ],
+    "lien_quan": [
+      "ls-05",
+      "ls-02"
+    ],
+    "anh": "mat-tien"
+  },
+  {
+    "id": "ls-05",
+    "chu_de": "Lịch sử hình thành",
+    "cau_hoi": "Việc đổi tên từ \"tội ác\" sang \"chứng tích\" có ý nghĩa gì?",
+    "cau_hoi_khac": [
+      "Ý nghĩa của việc đổi tên bảo tàng",
+      "Vì sao bảo tàng đổi tên thành chứng tích?"
+    ],
+    "tu_khoa": [
+      "ý nghĩa",
+      "đổi tên",
+      "tội ác",
+      "chứng tích",
+      "vì sao"
+    ],
+    "tra_loi": "Báo Nhân Dân nhận định sự chuyển đổi từ \"tội ác\" sang \"chứng tích\" thể hiện một cách tiếp cận mới: thay vì tố cáo trực diện, bảo tàng để hiện vật, tư liệu tự nói lên sự thật về chiến tranh. Sự thay đổi này cũng phản ánh quá trình đổi mới tư duy và hội nhập quốc tế của Việt Nam; bảo tàng dần trở thành không gian đối thoại, hòa giải và giáo dục về khát vọng hòa bình.",
+    "nguon": [
+      "nhandan-hoa-binh",
+      "sggp-doi-thoai"
+    ],
+    "lien_quan": [
+      "ls-02",
+      "ls-10",
+      "dg-12"
+    ],
+    "anh": "pano-lich-su"
+  },
+  {
+    "id": "ls-06",
+    "chu_de": "Lịch sử hình thành",
+    "cau_hoi": "Bảo tàng là thành viên của những tổ chức quốc tế nào?",
+    "cau_hoi_khac": [
+      "Bảo tàng gia nhập INMP năm nào?",
+      "INMP là gì?",
+      "Bảo tàng có phải thành viên ICOM không?"
+    ],
+    "tu_khoa": [
+      "inmp",
+      "icom",
+      "quốc tế",
+      "thành viên",
+      "mạng lưới",
+      "1998"
+    ],
+    "tra_loi": "Năm 1998, bảo tàng trở thành thành viên của Mạng lưới Bảo tàng vì Hòa bình thế giới (INMP). Bảo tàng cũng là thành viên của Hội đồng Bảo tàng Quốc tế (ICOM).",
+    "nguon": [
+      "sggp-50nam",
+      "sggp-doi-thoai",
+      "vna-cam-nang"
+    ],
+    "lien_quan": [
+      "ls-07",
+      "ls-10"
+    ],
+    "anh": "pano-lich-su"
+  },
+  {
+    "id": "ls-07",
+    "chu_de": "Lịch sử hình thành",
+    "cau_hoi": "Bảo tàng kỷ niệm 50 năm thành lập khi nào?",
+    "cau_hoi_khac": [
+      "50 năm thành lập bảo tàng",
+      "Định hướng phát triển của bảo tàng",
+      "Bảo tàng vì hòa bình là gì?"
+    ],
+    "tu_khoa": [
+      "50 năm",
+      "kỷ niệm",
+      "2025",
+      "hòa bình",
+      "định hướng"
+    ],
+    "tra_loi": "Bảo tàng kỷ niệm 50 năm thành lập vào ngày 4/9/2025 (4/9/1975 – 4/9/2025). Nhân dịp này, bảo tàng xác định định hướng trở thành một \"Bảo tàng vì Hòa bình\".",
+    "nguon": [
+      "sggp-50nam",
+      "nhandan-hoa-binh"
+    ],
+    "lien_quan": [
+      "ls-08",
+      "ls-10",
+      "ls-01"
+    ],
+    "anh": "nhan-dien-50-nam"
+  },
+  {
+    "id": "ls-08",
+    "chu_de": "Lịch sử hình thành",
+    "cau_hoi": "Thông điệp \"Vì yêu thương là chiến thắng\" của bảo tàng là gì?",
+    "cau_hoi_khac": [
+      "Bộ nhận diện thương hiệu của bảo tàng",
+      "Slogan của bảo tàng"
+    ],
+    "tu_khoa": [
+      "thông điệp",
+      "yêu thương",
+      "chiến thắng",
+      "nhận diện",
+      "thương hiệu",
+      "slogan"
+    ],
+    "tra_loi": "Trong dịp kỷ niệm 50 năm (năm 2025), bảo tàng ra mắt bộ nhận diện thương hiệu với thông điệp \"Vì yêu thương là chiến thắng\" và màu chủ đạo \"Xanh khát vọng hòa bình\".",
+    "nguon": [
+      "sggp-doi-thoai"
+    ],
+    "lien_quan": [
+      "ls-07",
+      "ls-10"
+    ],
+    "anh": "nhan-dien-50-nam",
+    "ghi_chu": "TODO: nhóm kiểm tra thông điệp gắn với dịp 50 năm thành lập bảo tàng hay 50 năm Giải phóng miền Nam."
+  },
+  {
+    "id": "ls-09",
+    "chu_de": "Lịch sử hình thành",
+    "cau_hoi": "Bảo tàng trực thuộc cơ quan nào? Tên tiếng Anh là gì?",
+    "cau_hoi_khac": [
+      "Tên tiếng Anh của bảo tàng",
+      "War Remnants Museum là gì?",
+      "Cơ quan quản lý bảo tàng"
+    ],
+    "tu_khoa": [
+      "tiếng anh",
+      "war remnants museum",
+      "trực thuộc",
+      "sở văn hóa",
+      "quản lý"
+    ],
+    "tra_loi": "Bảo tàng Chứng tích chiến tranh có tên tiếng Anh là War Remnants Museum, trực thuộc Sở Văn hóa và Thể thao Thành phố Hồ Chí Minh.",
+    "nguon": [
+      "vna-cam-nang",
+      "wiki-wrm"
+    ],
+    "lien_quan": [
+      "tq-01",
+      "ls-01"
+    ],
+    "anh": "mat-tien"
+  },
+  {
+    "id": "ls-10",
+    "chu_de": "Lịch sử hình thành",
+    "cau_hoi": "Vì sao bảo tàng được gọi là \"không gian đối thoại và hòa giải\"?",
+    "cau_hoi_khac": [
+      "Bảo tàng có vai trò gì trong hòa giải?",
+      "Đối thoại và hòa giải ở bảo tàng"
+    ],
+    "tu_khoa": [
+      "đối thoại",
+      "hòa giải",
+      "vai trò",
+      "khách quốc tế"
+    ],
+    "tra_loi": "Bảo tàng đón đông đảo khách trong nước và quốc tế, trong đó có những ngày hơn 10.000 lượt khách, phần lớn là khách quốc tế. Qua hiện vật và tư liệu, người xem từ nhiều quốc gia — kể cả những nước từng tham chiến — cùng nhìn lại chiến tranh; vì vậy báo chí gọi bảo tàng là \"không gian đối thoại và hòa giải\", gắn với định hướng trở thành \"bảo tàng vì hòa bình\".",
+    "nguon": [
+      "sggp-doi-thoai",
+      "nhandan-hoa-binh"
+    ],
+    "lien_quan": [
+      "ls-05",
+      "ls-07"
+    ],
+    "anh": "khach-tham-quan"
+  },
+  {
+    "id": "ls-11",
+    "chu_de": "Lịch sử hình thành",
+    "cau_hoi": "Bảo tàng đón bao nhiêu lượt khách?",
+    "cau_hoi_khac": [
+      "Số lượng khách tham quan bảo tàng",
+      "Năm 2025 bảo tàng đón bao nhiêu khách?",
+      "Bảo tàng có đông khách không?"
+    ],
+    "tu_khoa": [
+      "lượt khách",
+      "khách",
+      "bao nhiêu",
+      "1,4 triệu",
+      "25 triệu",
+      "đông"
+    ],
+    "tra_loi": "Năm 2025, bảo tàng đón hơn 1,4 triệu lượt khách. Tính từ khi thành lập đến dịp kỷ niệm 50 năm, bảo tàng đã đón hơn 25 triệu lượt khách.",
+    "nguon": [
+      "sggp-ve-online",
+      "sggp-50nam"
+    ],
+    "lien_quan": [
+      "ls-12",
+      "ls-10"
+    ],
+    "anh": "khach-tham-quan"
+  },
+  {
+    "id": "ls-12",
+    "chu_de": "Lịch sử hình thành",
+    "cau_hoi": "Bảo tàng nhận được những giải thưởng, đánh giá quốc tế nào?",
+    "cau_hoi_khac": [
+      "Bảo tàng có giải thưởng gì?",
+      "Tripadvisor đánh giá bảo tàng thế nào?"
+    ],
+    "tu_khoa": [
+      "giải thưởng",
+      "tripadvisor",
+      "đánh giá",
+      "travellers choice",
+      "best of the best"
+    ],
+    "tra_loi": "Theo Báo SGGP, bảo tàng được Tripadvisor trao danh hiệu \"Travellers' Choice Best of the Best\" năm 2024, thuộc nhóm 1% điểm đến tốt nhất toàn cầu và là đại diện duy nhất của Việt Nam.",
+    "nguon": [
+      "sggp-50nam"
+    ],
+    "lien_quan": [
+      "ls-11"
+    ],
+    "anh": "khach-tham-quan",
+    "ghi_chu": "TODO: hai bài SGGP ghi năm khác nhau (2023/2024) cho danh hiệu top 1%; nhóm kiểm tra lại."
+  },
+  {
+    "id": "tb-01",
+    "chu_de": "Trưng bày",
+    "cau_hoi": "Bảo tàng có những chuyên đề trưng bày nào?",
+    "cau_hoi_khac": [
+      "Bảo tàng trưng bày những gì?",
+      "Các phòng trưng bày của bảo tàng",
+      "Nội dung trưng bày"
+    ],
+    "tu_khoa": [
+      "chuyên đề",
+      "trưng bày",
+      "phòng",
+      "nội dung",
+      "những gì",
+      "tầng"
+    ],
+    "tra_loi": "Các chuyên đề trưng bày thường xuyên gồm:\n• Ảnh của các phóng viên đã hy sinh trong chiến tranh;\n• \"Việt Nam: Chiến tranh và Hòa bình\";\n• Hậu quả chất độc da cam trong chiến tranh Việt Nam;\n• Chế độ nhà tù (có mô hình \"chuồng cọp\" Côn Đảo);\n• Phong trào thế giới ủng hộ Việt Nam kháng chiến;\n• Chứng tích tội ác chiến tranh xâm lược.\nNgoài ra còn khu trưng bày khí tài quân sự ngoài trời và các chuyên đề tạm thời.",
+    "nguon": [
+      "vna-cam-nang",
+      "nhandan-hoa-binh"
+    ],
+    "lien_quan": [
+      "tb-02",
+      "tb-06",
+      "dc-01"
+    ],
+    "anh": "so-do-tang",
+    "ghi_chu": "TODO: nhóm đối chiếu tên chính xác của từng chuyên đề khi tham quan."
+  },
+  {
+    "id": "tb-02",
+    "chu_de": "Trưng bày",
+    "cau_hoi": "Chuyên đề về các phóng viên chiến trường hy sinh trưng bày gì?",
+    "cau_hoi_khac": [
+      "Chuyên đề Hồi niệm",
+      "Chuyên đề Tưởng niệm",
+      "Ảnh của phóng viên chiến tranh"
+    ],
+    "tu_khoa": [
+      "phóng viên",
+      "hồi niệm",
+      "tưởng niệm",
+      "nhiếp ảnh",
+      "hy sinh",
+      "ảnh"
+    ],
+    "tra_loi": "Đây là chuyên đề trưng bày những bức ảnh do các phóng viên, nhà nhiếp ảnh đã hy sinh trong chiến tranh chụp lại. Cẩm nang của Vietnam Airlines gọi chuyên đề này là \"Tưởng niệm\".",
+    "nguon": [
+      "vna-cam-nang"
+    ],
+    "lien_quan": [
+      "tb-01",
+      "tb-03"
+    ],
+    "anh": "phong-vien-hy-sinh",
+    "ghi_chu": "TODO: đặc tả ghi \"Hồi niệm\", nguồn VNA ghi \"Tưởng niệm\"; nhóm ghi lại tên đúng khi tham quan."
+  },
+  {
+    "id": "tb-03",
+    "chu_de": "Trưng bày",
+    "cau_hoi": "Chuyên đề \"Việt Nam: Chiến tranh và Hòa bình\" là gì?",
+    "cau_hoi_khac": [
+      "Chiến tranh và Hòa bình",
+      "Việt Nam chiến tranh và hòa bình"
+    ],
+    "tu_khoa": [
+      "chiến tranh và hòa bình",
+      "việt nam",
+      "chuyên đề"
+    ],
+    "tra_loi": "\"Việt Nam: Chiến tranh và Hòa bình\" là một trong các chuyên đề trưng bày thường xuyên của bảo tàng. Bảo tàng cũng từng đưa nội dung \"Việt Nam – Chiến tranh và Hòa bình\" đi trưng bày lưu động.",
+    "nguon": [
+      "vna-cam-nang"
+    ],
+    "lien_quan": [
+      "tb-01",
+      "dg-12"
+    ],
+    "anh": "chien-tranh-hoa-binh",
+    "ghi_chu": "TODO: nhóm bổ sung mô tả nội dung chi tiết sau khi tham quan."
+  },
+  {
+    "id": "tb-04",
+    "chu_de": "Trưng bày",
+    "cau_hoi": "Chuyên đề về phong trào thế giới ủng hộ Việt Nam trưng bày gì?",
+    "cau_hoi_khac": [
+      "Thế giới ủng hộ Việt Nam kháng chiến",
+      "Phong trào phản chiến"
+    ],
+    "tu_khoa": [
+      "thế giới",
+      "ủng hộ",
+      "phản chiến",
+      "quốc tế",
+      "năm châu"
+    ],
+    "tra_loi": "Chuyên đề giới thiệu phong trào của nhân dân tiến bộ khắp năm châu ủng hộ cuộc kháng chiến của nhân dân Việt Nam và phản đối chiến tranh trong giai đoạn 1954–1975.",
+    "nguon": [
+      "vna-cam-nang",
+      "nhandan-hoa-binh"
+    ],
+    "lien_quan": [
+      "tb-01",
+      "dg-10"
+    ],
+    "anh": "the-gioi-ung-ho"
+  },
+  {
+    "id": "tb-05",
+    "chu_de": "Trưng bày",
+    "cau_hoi": "Chuyên đề chứng tích tội ác chiến tranh trưng bày gì?",
+    "cau_hoi_khac": [
+      "Tội ác chiến tranh",
+      "Chứng tích tội ác chiến tranh xâm lược"
+    ],
+    "tu_khoa": [
+      "tội ác",
+      "chứng tích",
+      "mỹ lai",
+      "bom napan",
+      "thảm sát"
+    ],
+    "tra_loi": "Chuyên đề trưng bày hình ảnh, tư liệu, hiện vật về tội ác chiến tranh xâm lược và những mất mát của người dân Việt Nam, trong đó có tư liệu về vụ thảm sát Mỹ Lai và việc sử dụng bom napan. Theo cẩm nang Vietnam Airlines, các nội dung này nằm ở tầng 2 và tầng 3.",
+    "nguon": [
+      "vna-cam-nang",
+      "wiki-wrm",
+      "nhandan-hoa-binh"
+    ],
+    "lien_quan": [
+      "tb-01",
+      "dc-02"
+    ],
+    "anh": "chung-tich-toi-ac"
+  },
+  {
+    "id": "tb-06",
+    "chu_de": "Trưng bày",
+    "cau_hoi": "Khu trưng bày ngoài trời có những hiện vật gì?",
+    "cau_hoi_khac": [
+      "Máy bay, xe tăng ở bảo tàng",
+      "Trưng bày ngoài trời",
+      "Khí tài quân sự ở sân bảo tàng"
+    ],
+    "tu_khoa": [
+      "ngoài trời",
+      "máy bay",
+      "xe tăng",
+      "pháo",
+      "trực thăng",
+      "khí tài",
+      "sân"
+    ],
+    "tra_loi": "Sân bảo tàng trưng bày khí tài quân sự thời chiến, theo Wikipedia gồm: trực thăng UH-1 \"Huey\", máy bay F-5A, A-1 Skyraider, A-37, xe tăng M48 Patton và bom BLU-82, cùng một số loại pháo.",
+    "nguon": [
+      "wiki-wrm",
+      "nhandan-hoa-binh"
+    ],
+    "lien_quan": [
+      "tb-01",
+      "tb-07"
+    ],
+    "anh": "ngoai-troi-may-bay",
+    "ghi_chu": "TODO: nhóm đối chiếu danh sách hiện vật ngoài trời khi tham quan."
+  },
+  {
+    "id": "tb-07",
+    "chu_de": "Trưng bày",
+    "cau_hoi": "Bảo tàng lưu giữ bao nhiêu hiện vật?",
+    "cau_hoi_khac": [
+      "Số lượng hiện vật của bảo tàng",
+      "Bảo tàng có bao nhiêu tài liệu?"
+    ],
+    "tu_khoa": [
+      "hiện vật",
+      "bao nhiêu",
+      "20.000",
+      "tài liệu",
+      "phim ảnh",
+      "số lượng"
+    ],
+    "tra_loi": "Bảo tàng đang lưu giữ hơn 20.000 tài liệu, hiện vật, phim ảnh. Theo cẩm nang Vietnam Airlines, khoảng 1.500 hiện vật được trưng bày thường xuyên.",
+    "nguon": [
+      "sggp-50nam",
+      "nhandan-hoa-binh",
+      "vna-cam-nang"
+    ],
+    "lien_quan": [
+      "tb-01",
+      "tb-06"
+    ],
+    "anh": "chien-tranh-hoa-binh"
+  },
+  {
+    "id": "tb-08",
+    "chu_de": "Trưng bày",
+    "cau_hoi": "Bảo tàng có những chuyên đề trưng bày tạm thời nào?",
+    "cau_hoi_khac": [
+      "Triển lãm chuyên đề của bảo tàng",
+      "Chuyên đề mới của bảo tàng"
+    ],
+    "tu_khoa": [
+      "tạm thời",
+      "triển lãm",
+      "chuyên đề mới",
+      "trẻ em thời chiến",
+      "ẩm thực",
+      "lưu động"
+    ],
+    "tra_loi": "Ngoài trưng bày thường xuyên, bảo tàng tổ chức nhiều chuyên đề như: \"Trẻ em thời chiến\", \"Biển đảo Việt Nam đẹp và thanh bình\", \"Nhân đạo\", \"Ẩm thực Nam bộ thời kháng chiến\", \"Điện Biên Phủ trên không – Nhìn lại 50 năm\", \"Hiệp định Paris về Việt Nam – Cánh cửa dẫn đến hòa bình\".",
+    "nguon": [
+      "nhandan-hoa-binh",
+      "sggp-50nam",
+      "vna-cam-nang"
+    ],
+    "lien_quan": [
+      "dg-08",
+      "dg-13",
+      "tb-10"
+    ],
+    "anh": "khong-gian-giao-duc"
+  },
+  {
+    "id": "tb-09",
+    "chu_de": "Trưng bày",
+    "cau_hoi": "Bảo tàng có thuyết minh tiếng Anh hay thuyết minh tự động không?",
+    "cau_hoi_khac": [
+      "Có audio guide không?",
+      "Chú thích tiếng Anh",
+      "Thuyết minh đa ngôn ngữ",
+      "Bảo tàng số hóa"
+    ],
+    "tu_khoa": [
+      "thuyết minh",
+      "tiếng anh",
+      "audio",
+      "song ngữ",
+      "số hóa",
+      "3d",
+      "trực tuyến"
+    ],
+    "tra_loi": "Các hiện vật có chú thích song ngữ Việt – Anh và có thuyết minh tự động. Bảo tàng cũng đẩy mạnh chuyển đổi số: thuyết minh đa ngôn ngữ, số hóa hiện vật 3D và nền tảng tham quan trực tuyến.",
+    "nguon": [
+      "vna-cam-nang",
+      "sggp-50nam"
+    ],
+    "lien_quan": [
+      "tq-05",
+      "tq-02"
+    ],
+    "anh": "thuyet-minh"
+  },
+  {
+    "id": "tb-10",
+    "chu_de": "Trưng bày",
+    "cau_hoi": "Bảo tàng có hoạt động giáo dục nào cho học sinh?",
+    "cau_hoi_khac": [
+      "Hướng dẫn viên nhí",
+      "Phòng Bồ câu trắng",
+      "Chương trình cho trẻ em"
+    ],
+    "tu_khoa": [
+      "giáo dục",
+      "học sinh",
+      "trẻ em",
+      "bồ câu trắng",
+      "hướng dẫn viên nhí",
+      "em sẽ không quên"
+    ],
+    "tra_loi": "Bảo tàng có phòng \"Bồ câu trắng\" và các chương trình giáo dục như \"Em sẽ không quên\", \"Hướng dẫn viên nhí\", góp phần giáo dục truyền thống và tình yêu hòa bình cho thế hệ trẻ.",
+    "nguon": [
+      "nhandan-hoa-binh"
+    ],
+    "lien_quan": [
+      "tb-08",
+      "dg-12"
+    ],
+    "anh": "khong-gian-giao-duc"
+  },
+  {
+    "id": "dc-01",
+    "chu_de": "Chất độc da cam",
+    "cau_hoi": "Bảo tàng có chuyên đề về chất độc da cam không?",
+    "cau_hoi_khac": [
+      "Chất độc da cam ở bảo tàng",
+      "Agent Orange",
+      "Chuyên đề da cam"
+    ],
+    "tu_khoa": [
+      "da cam",
+      "chất độc",
+      "dioxin",
+      "agent orange",
+      "hóa học"
+    ],
+    "tra_loi": "Có. Bảo tàng có chuyên đề \"Hậu quả chất độc da cam trong chiến tranh Việt Nam\", trưng bày hình ảnh, tư liệu về những hậu quả lâu dài mà chất độc da cam/dioxin để lại cho con người.",
+    "nguon": [
+      "vna-cam-nang",
+      "nhandan-hoa-binh"
+    ],
+    "lien_quan": [
+      "dc-02",
+      "dc-03",
+      "dc-04"
+    ],
+    "anh": "da-cam"
+  },
+  {
+    "id": "dc-02",
+    "chu_de": "Chất độc da cam",
+    "cau_hoi": "Khu trưng bày chất độc da cam có phù hợp với trẻ nhỏ không?",
+    "cau_hoi_khac": [
+      "Trẻ em có nên xem khu da cam?",
+      "Cảnh báo nội dung nhạy cảm",
+      "Nội dung nhạy cảm ở bảo tàng"
+    ],
+    "tu_khoa": [
+      "trẻ em",
+      "trẻ nhỏ",
+      "nhạy cảm",
+      "cảnh báo",
+      "phù hợp",
+      "da cam"
+    ],
+    "tra_loi": "Khu này có hình ảnh thương tật nặng nề và mẫu vật (trong đó có thai nhi dị dạng do phơi nhiễm dioxin được bảo quản), nên phụ huynh cần cân nhắc và đi cùng, giải thích cho trẻ nhỏ. Cẩm nang Vietnam Airlines cũng lưu ý điều này với khách có trẻ em.",
+    "nguon": [
+      "vna-cam-nang",
+      "wiki-wrm"
+    ],
+    "lien_quan": [
+      "dc-01",
+      "dc-04",
+      "tq-07"
+    ],
+    "anh": "da-cam"
+  },
+  {
+    "id": "dc-03",
+    "chu_de": "Chất độc da cam",
+    "cau_hoi": "Cách trưng bày về chất độc da cam đã thay đổi như thế nào?",
+    "cau_hoi_khac": [
+      "Triển lãm Agent Orange in Vietnam",
+      "Chuyên đề da cam theo hướng hòa giải"
+    ],
+    "tu_khoa": [
+      "thay đổi",
+      "hòa giải",
+      "triển lãm",
+      "agent orange in vietnam",
+      "da cam"
+    ],
+    "tra_loi": "Theo Wikipedia, bảo tàng từng tổ chức triển lãm \"Agent Orange in Vietnam\" và trưng bày về chất độc da cam giai đoạn 2014–2015 đã chuyển sang giọng điệu hướng tới hòa giải hơn — phù hợp với xu hướng chung của bảo tàng từ \"tố cáo tội ác\" sang \"chứng tích\" và \"vì hòa bình\".",
+    "nguon": [
+      "wiki-wrm",
+      "nhandan-hoa-binh"
+    ],
+    "lien_quan": [
+      "ls-05",
+      "dc-01"
+    ],
+    "anh": "da-cam"
+  },
+  {
+    "id": "dc-04",
+    "chu_de": "Chất độc da cam",
+    "cau_hoi": "Cần lưu ý gì khi tham quan khu chất độc da cam?",
+    "cau_hoi_khac": [
+      "Ứng xử khi xem khu da cam",
+      "Có được chụp ảnh khu da cam không?"
+    ],
+    "tu_khoa": [
+      "lưu ý",
+      "ứng xử",
+      "tôn trọng",
+      "chụp ảnh",
+      "da cam"
+    ],
+    "tra_loi": "Đây là không gian về nỗi đau của các nạn nhân, nên người xem cần giữ trật tự, thái độ tôn trọng; hạn chế chụp cận hình ảnh nạn nhân và mẫu vật. Nên chuẩn bị tâm lý vì nội dung có thể gây xúc động mạnh, nhất là với trẻ em.",
+    "nguon": [
+      "vna-cam-nang"
+    ],
+    "lien_quan": [
+      "dc-02",
+      "tq-07"
+    ],
+    "anh": "da-cam",
+    "ghi_chu": "TODO: nhóm hỏi quy định chụp ảnh của bảo tàng khi tham quan."
+  },
+  {
+    "id": "dc-05",
+    "chu_de": "Chất độc da cam",
+    "cau_hoi": "Vì sao bảo tàng trưng bày về hậu quả chất độc da cam?",
+    "cau_hoi_khac": [
+      "Ý nghĩa chuyên đề chất độc da cam"
+    ],
+    "tu_khoa": [
+      "ý nghĩa",
+      "vì sao",
+      "hậu quả",
+      "da cam",
+      "cái giá chiến tranh"
+    ],
+    "tra_loi": "Chuyên đề giúp người xem hiểu cái giá của chiến tranh không dừng lại khi tiếng súng kết thúc: hậu quả chất độc da cam vẫn kéo dài với nhiều thế hệ. Qua đó, bảo tàng giáo dục về giá trị của hòa bình, khơi dậy sự cảm thông với nạn nhân, đúng với định hướng \"Bảo tàng vì hòa bình\".",
+    "nguon": [
+      "nhandan-hoa-binh"
+    ],
+    "lien_quan": [
+      "dc-01",
+      "dg-12",
+      "ls-07"
+    ],
+    "anh": "da-cam"
+  },
+  {
+    "id": "nt-01",
+    "chu_de": "Nhà tù",
+    "cau_hoi": "Chuyên đề \"Chế độ nhà tù\" trưng bày những gì?",
+    "cau_hoi_khac": [
+      "Khu nhà tù ở bảo tàng",
+      "Chế độ lao tù",
+      "Nhà tù trong chiến tranh"
+    ],
+    "tu_khoa": [
+      "nhà tù",
+      "lao tù",
+      "tù chính trị",
+      "giam giữ",
+      "côn đảo",
+      "phú quốc"
+    ],
+    "tra_loi": "Chuyên đề tái hiện chế độ lao tù đối với tù chính trị trong chiến tranh, với mô hình \"chuồng cọp\" Côn Đảo, máy chém và nhiều hiện vật, tư liệu về điều kiện giam giữ, tra tấn.",
+    "nguon": [
+      "nhandan-hoa-binh",
+      "wiki-wrm"
+    ],
+    "lien_quan": [
+      "nt-02",
+      "nt-03",
+      "nt-04"
+    ],
+    "anh": "nha-tu-tong-the"
+  },
+  {
+    "id": "nt-02",
+    "chu_de": "Nhà tù",
+    "cau_hoi": "Mô hình \"chuồng cọp\" ở bảo tàng là gì?",
+    "cau_hoi_khac": [
+      "Chuồng cọp Côn Đảo",
+      "Tiger cage"
+    ],
+    "tu_khoa": [
+      "chuồng cọp",
+      "côn đảo",
+      "mô hình",
+      "tiger cage"
+    ],
+    "tra_loi": "Bảo tàng có mô hình tái hiện \"chuồng cọp\" — loại phòng giam dùng để giam giữ tù chính trị tại nhà tù Côn Đảo trong chiến tranh — giúp người xem hình dung điều kiện giam cầm khắc nghiệt mà các chiến sĩ cách mạng đã phải chịu đựng.",
+    "nguon": [
+      "wiki-wrm",
+      "nhandan-hoa-binh"
+    ],
+    "lien_quan": [
+      "nt-01",
+      "nt-04",
+      "nt-05"
+    ],
+    "anh": "chuong-cop"
+  },
+  {
+    "id": "nt-03",
+    "chu_de": "Nhà tù",
+    "cau_hoi": "Máy chém ở bảo tàng có nguồn gốc thế nào?",
+    "cau_hoi_khac": [
+      "Máy chém",
+      "Guillotine ở bảo tàng"
+    ],
+    "tu_khoa": [
+      "máy chém",
+      "guillotine",
+      "hành quyết"
+    ],
+    "tra_loi": "Theo Wikipedia, chiếc máy chém trưng bày tại bảo tàng từng được chính quyền thực dân Pháp và sau đó là chính quyền Sài Gòn sử dụng; lần sử dụng cuối cùng là năm 1960.",
+    "nguon": [
+      "wiki-wrm"
+    ],
+    "lien_quan": [
+      "nt-01",
+      "dg-03"
+    ],
+    "anh": "may-chem",
+    "ghi_chu": "TODO: nhóm chụp bảng chú thích tại bảo tàng để đối chiếu."
+  },
+  {
+    "id": "nt-04",
+    "chu_de": "Nhà tù",
+    "cau_hoi": "Khu trưng bày nhà tù nằm ở đâu trong bảo tàng?",
+    "cau_hoi_khac": [
+      "Chuồng cọp ở tầng mấy?",
+      "Vị trí khu nhà tù"
+    ],
+    "tu_khoa": [
+      "vị trí khu nhà tù",
+      "tầng mấy",
+      "tầng 1",
+      "nhà tù nằm"
+    ],
+    "tra_loi": "Theo cẩm nang Vietnam Airlines, mô hình nhà tù được trưng bày ở tầng 1 của bảo tàng.",
+    "nguon": [
+      "vna-cam-nang"
+    ],
+    "lien_quan": [
+      "nt-01",
+      "tb-01"
+    ],
+    "anh": "so-do-tang",
+    "ghi_chu": "TODO: nhóm xác nhận vị trí thực tế khi tham quan."
+  },
+  {
+    "id": "nt-05",
+    "chu_de": "Nhà tù",
+    "cau_hoi": "Chuyên đề nhà tù liên hệ thế nào với môn Lịch sử Đảng?",
+    "cau_hoi_khac": [
+      "Ý nghĩa chuyên đề nhà tù",
+      "Tù chính trị và cách mạng"
+    ],
+    "tu_khoa": [
+      "ý nghĩa",
+      "liên hệ",
+      "chiến sĩ",
+      "cách mạng",
+      "nhà tù",
+      "lịch sử đảng"
+    ],
+    "tra_loi": "Nhiều người bị giam giữ trong các nhà tù như Côn Đảo là cán bộ, chiến sĩ cách mạng và quần chúng yêu nước. Chuyên đề giúp người học thấy rõ sự khốc liệt của cuộc đấu tranh cách mạng ở miền Nam — nơi Đảng lãnh đạo nhân dân đấu tranh trong điều kiện bị đàn áp nặng nề (xem Nghị quyết 15 và phong trào Đồng khởi) — và tinh thần bất khuất của những người cộng sản.",
+    "nguon": [
+      "giao-trinh-lsd",
+      "nhandan-hoa-binh"
+    ],
+    "lien_quan": [
+      "dg-02",
+      "dg-03",
+      "nt-02"
+    ],
+    "anh": "chuong-cop",
+    "ghi_chu": "TODO: nhóm đối chiếu với giáo trình trước khi nộp."
+  },
+  {
+    "id": "tq-01",
+    "chu_de": "Tham quan",
+    "cau_hoi": "Bảo tàng Chứng tích chiến tranh ở đâu?",
+    "cau_hoi_khac": [
+      "Bảo tàng ở đâu?",
+      "Địa chỉ bảo tàng",
+      "Bảo tàng nằm ở quận nào?",
+      "Đường đến bảo tàng"
+    ],
+    "tu_khoa": [
+      "địa chỉ",
+      "ở đâu",
+      "võ văn tần",
+      "xuân hòa",
+      "quận 3",
+      "đường"
+    ],
+    "tra_loi": "Bảo tàng ở số 28 Võ Văn Tần, phường Xuân Hòa, TP. Hồ Chí Minh (trước khi sắp xếp đơn vị hành chính năm 2025, khu vực này thuộc Quận 3). Xem bản đồ tại trang Tham quan.",
+    "nguon": [
+      "sggp-ve-online",
+      "wiki-wrm",
+      "vna-cam-nang"
+    ],
+    "lien_quan": [
+      "tq-02",
+      "tq-06"
+    ],
+    "anh": "bien-so-nha"
+  },
+  {
+    "id": "tq-02",
+    "chu_de": "Tham quan",
+    "cau_hoi": "Giờ mở cửa của bảo tàng?",
+    "cau_hoi_khac": [
+      "Bảo tàng mở cửa mấy giờ?",
+      "Mấy giờ bảo tàng đóng cửa?",
+      "Bảo tàng có mở cửa cuối tuần không?"
+    ],
+    "tu_khoa": [
+      "giờ",
+      "mở cửa",
+      "đóng cửa",
+      "mấy giờ",
+      "cuối tuần",
+      "hằng ngày"
+    ],
+    "tra_loi": "Bảo tàng mở cửa từ 7:30 đến 17:30 hằng ngày; quầy vé đóng lúc 17:00. Thông tin giờ mở cửa có thể thay đổi, vui lòng kiểm tra trang chính thức của bảo tàng.",
+    "nguon": [
+      "sggp-ve-online",
+      "vna-cam-nang",
+      "trang-chinh-thuc"
+    ],
+    "lien_quan": [
+      "tq-03",
+      "tq-05"
+    ],
+    "anh": "quay-ve",
+    "ghi_chu": "TODO: nhóm kiểm tra giờ mở cửa hiện hành."
+  },
+  {
+    "id": "tq-03",
+    "chu_de": "Tham quan",
+    "cau_hoi": "Giá vé vào bảo tàng là bao nhiêu?",
+    "cau_hoi_khac": [
+      "Vé vào cửa bao nhiêu tiền?",
+      "Giá vé bảo tàng",
+      "Vào bảo tàng có mất tiền không?"
+    ],
+    "tu_khoa": [
+      "giá vé",
+      "vé",
+      "bao nhiêu tiền",
+      "phí",
+      "40.000"
+    ],
+    "tra_loi": "Theo các nguồn đầu năm 2026, giá vé là 40.000 đồng/người/lượt. Tháng 8/2026 TP.HCM ban hành nghị quyết phí mới nên giá vé có thể đã thay đổi — vui lòng kiểm tra trang chính thức của bảo tàng.",
+    "nguon": [
+      "sggp-ve-online",
+      "vna-cam-nang",
+      "trang-chinh-thuc"
+    ],
+    "lien_quan": [
+      "tq-04",
+      "tq-05"
+    ],
+    "anh": "quay-ve",
+    "ghi_chu": "TODO: nhóm kiểm tra giá vé hiện hành."
+  },
+  {
+    "id": "tq-04",
+    "chu_de": "Tham quan",
+    "cau_hoi": "Ai được miễn hoặc giảm giá vé?",
+    "cau_hoi_khac": [
+      "Sinh viên có được giảm vé không?",
+      "Trẻ em có mất vé không?",
+      "Miễn vé bảo tàng"
+    ],
+    "tu_khoa": [
+      "miễn",
+      "giảm",
+      "sinh viên",
+      "học sinh",
+      "trẻ em",
+      "khuyết tật",
+      "ưu đãi"
+    ],
+    "tra_loi": "Theo các nguồn đầu năm 2026: miễn vé cho trẻ em dưới 6 tuổi, người khuyết tật, người có hoàn cảnh khó khăn; giảm 50% cho học sinh, sinh viên và một số đối tượng ưu tiên khác. Chính sách có thể thay đổi, vui lòng kiểm tra trang chính thức.",
+    "nguon": [
+      "sggp-ve-online",
+      "vna-cam-nang"
+    ],
+    "lien_quan": [
+      "tq-03",
+      "tq-05"
+    ],
+    "anh": "quay-ve",
+    "ghi_chu": "TODO: nhóm kiểm tra chính sách miễn giảm hiện hành."
+  },
+  {
+    "id": "tq-05",
+    "chu_de": "Tham quan",
+    "cau_hoi": "Có mua vé trực tuyến được không?",
+    "cau_hoi_khac": [
+      "Mua vé online",
+      "Đặt vé bảo tàng qua mạng",
+      "Vé điện tử"
+    ],
+    "tu_khoa": [
+      "online",
+      "trực tuyến",
+      "mua vé",
+      "đặt vé",
+      "qr",
+      "điện tử"
+    ],
+    "tra_loi": "Có. Từ ngày 10/2/2026, bảo tàng vận hành hệ thống bán vé trực tuyến tại ticket.baotangchungtichchientranh.vn. Sau khi mua, khách nhận mã QR qua email và vào cửa không cần xếp hàng.",
+    "nguon": [
+      "sggp-ve-online",
+      "ve-truc-tuyen"
+    ],
+    "lien_quan": [
+      "tq-03",
+      "tq-02"
+    ],
+    "anh": "ve-online"
+  },
+  {
+    "id": "tq-06",
+    "chu_de": "Tham quan",
+    "cau_hoi": "Gần bảo tàng có điểm tham quan nào?",
+    "cau_hoi_khac": [
+      "Bảo tàng có gần Dinh Độc Lập không?",
+      "Điểm tham quan lân cận"
+    ],
+    "tu_khoa": [
+      "gần",
+      "lân cận",
+      "dinh độc lập",
+      "đi bộ",
+      "điểm tham quan"
+    ],
+    "tra_loi": "Bảo tàng nằm gần Dinh Độc Lập, có thể kết hợp tham quan trong cùng một buổi.",
+    "nguon": [
+      "vna-cam-nang"
+    ],
+    "lien_quan": [
+      "tq-01"
+    ],
+    "anh": "mat-tien",
+    "ghi_chu": "TODO: nhóm bổ sung thời gian đi bộ và các điểm lân cận khác (có nguồn)."
+  },
+  {
+    "id": "tq-07",
+    "chu_de": "Tham quan",
+    "cau_hoi": "Cần lưu ý gì khi tham quan bảo tàng?",
+    "cau_hoi_khac": [
+      "Trang phục khi đi bảo tàng",
+      "Quy định khi tham quan",
+      "Đi bảo tàng cần chuẩn bị gì?"
+    ],
+    "tu_khoa": [
+      "lưu ý",
+      "trang phục",
+      "quy định",
+      "chuẩn bị",
+      "nội quy"
+    ],
+    "tra_loi": "Khi tham quan nên: mặc trang phục lịch sự; giữ trật tự, nói nhỏ; tôn trọng các khu trưng bày về nạn nhân chiến tranh; lưu ý các khu có hình ảnh nhạy cảm (chất độc da cam, tội ác chiến tranh) nếu đi cùng trẻ nhỏ; nên mua vé trực tuyến để tránh xếp hàng.",
+    "nguon": [
+      "vna-cam-nang",
+      "sggp-ve-online"
+    ],
+    "lien_quan": [
+      "dc-02",
+      "tq-05"
+    ],
+    "anh": "khach-tham-quan",
+    "ghi_chu": "TODO: nhóm chụp nội quy bảo tàng để bổ sung."
+  },
+  {
+    "id": "dg-01",
+    "chu_de": "Lịch sử Đảng",
+    "cau_hoi": "Đại hội III của Đảng (9/1960) đề ra đường lối gì?",
+    "cau_hoi_khac": [
+      "Đường lối cách mạng hai miền",
+      "Đại hội III",
+      "Hai chiến lược cách mạng"
+    ],
+    "tu_khoa": [
+      "đại hội iii",
+      "đại hội 3",
+      "1960",
+      "đường lối",
+      "hai miền",
+      "hai chiến lược"
+    ],
+    "tra_loi": "Đại hội đại biểu toàn quốc lần thứ III của Đảng (9/1960, Hà Nội) đề ra đường lối tiến hành đồng thời hai chiến lược cách mạng: cách mạng xã hội chủ nghĩa ở miền Bắc và cách mạng dân tộc dân chủ nhân dân ở miền Nam, nhằm thống nhất nước nhà. Trong đó, cách mạng miền Bắc giữ vai trò quyết định nhất; cách mạng miền Nam giữ vai trò quyết định trực tiếp đối với sự nghiệp giải phóng miền Nam.",
+    "nguon": [
+      "giao-trinh-lsd"
+    ],
+    "lien_quan": [
+      "dg-02",
+      "dg-03"
+    ],
+    "anh": "su-kien-khang-chien"
+  },
+  {
+    "id": "dg-02",
+    "chu_de": "Lịch sử Đảng",
+    "cau_hoi": "Nghị quyết 15 (1959) có nội dung gì?",
+    "cau_hoi_khac": [
+      "Nghị quyết Trung ương 15",
+      "Nghị quyết 15 năm 1959",
+      "Con đường cách mạng miền Nam"
+    ],
+    "tu_khoa": [
+      "nghị quyết 15",
+      "nghị quyết",
+      "1959",
+      "bạo lực cách mạng",
+      "khởi nghĩa"
+    ],
+    "tra_loi": "Hội nghị Trung ương lần thứ 15 (họp tháng 1/1959) xác định con đường cơ bản của cách mạng miền Nam là khởi nghĩa giành chính quyền về tay nhân dân, bằng con đường bạo lực cách mạng, dựa vào lực lượng chính trị của quần chúng là chủ yếu, kết hợp với lực lượng vũ trang. Nghị quyết mở đường cho phong trào Đồng khởi.",
+    "nguon": [
+      "giao-trinh-lsd"
+    ],
+    "lien_quan": [
+      "dg-03",
+      "dg-01"
+    ],
+    "anh": "su-kien-khang-chien"
+  },
+  {
+    "id": "dg-03",
+    "chu_de": "Lịch sử Đảng",
+    "cau_hoi": "Phong trào Đồng khởi (1960) có ý nghĩa gì?",
+    "cau_hoi_khac": [
+      "Đồng khởi Bến Tre",
+      "Phong trào Đồng khởi"
+    ],
+    "tu_khoa": [
+      "đồng khởi",
+      "bến tre",
+      "1960",
+      "mặt trận dân tộc giải phóng"
+    ],
+    "tra_loi": "Thực hiện Nghị quyết 15, phong trào Đồng khởi bùng nổ ở nhiều địa phương miền Nam, tiêu biểu là Bến Tre (năm 1960). Phong trào đánh dấu bước chuyển cách mạng miền Nam từ thế giữ gìn lực lượng sang thế tiến công. Từ phong trào này, Mặt trận Dân tộc giải phóng miền Nam Việt Nam ra đời (20/12/1960).",
+    "nguon": [
+      "giao-trinh-lsd"
+    ],
+    "lien_quan": [
+      "dg-02",
+      "dg-04"
+    ],
+    "anh": "su-kien-khang-chien"
+  },
+  {
+    "id": "dg-04",
+    "chu_de": "Lịch sử Đảng",
+    "cau_hoi": "Chiến lược \"Chiến tranh đặc biệt\" của Mỹ là gì?",
+    "cau_hoi_khac": [
+      "Chiến tranh đặc biệt",
+      "Ấp chiến lược",
+      "Chiến lược chiến tranh 1961–1965"
+    ],
+    "tu_khoa": [
+      "chiến tranh đặc biệt",
+      "ấp chiến lược",
+      "1961",
+      "cố vấn mỹ"
+    ],
+    "tra_loi": "\"Chiến tranh đặc biệt\" (1961–1965) là chiến lược chiến tranh của Mỹ được tiến hành bằng quân đội Sài Gòn là chủ yếu, dưới sự chỉ huy của hệ thống cố vấn Mỹ, dựa vào vũ khí, trang bị và phương tiện chiến tranh của Mỹ; trọng tâm là lập \"ấp chiến lược\" để tách dân khỏi cách mạng.",
+    "nguon": [
+      "giao-trinh-lsd"
+    ],
+    "lien_quan": [
+      "dg-05",
+      "dg-06"
+    ],
+    "anh": "chung-tich-toi-ac"
+  },
+  {
+    "id": "dg-05",
+    "chu_de": "Lịch sử Đảng",
+    "cau_hoi": "Chiến lược \"Chiến tranh cục bộ\" của Mỹ là gì?",
+    "cau_hoi_khac": [
+      "Chiến tranh cục bộ",
+      "Mỹ đưa quân vào miền Nam",
+      "Chiến lược chiến tranh 1965–1968"
+    ],
+    "tu_khoa": [
+      "chiến tranh cục bộ",
+      "1965",
+      "quân mỹ",
+      "đổ quân",
+      "chiến tranh phá hoại"
+    ],
+    "tra_loi": "\"Chiến tranh cục bộ\" (1965–1968) là chiến lược chiến tranh xâm lược được tiến hành bằng quân Mỹ, quân đồng minh của Mỹ và quân đội Sài Gòn, trong đó quân Mỹ giữ vai trò quan trọng và số lượng không ngừng tăng lên. Song song, Mỹ tiến hành chiến tranh phá hoại bằng không quân và hải quân đối với miền Bắc.",
+    "nguon": [
+      "giao-trinh-lsd"
+    ],
+    "lien_quan": [
+      "dg-04",
+      "dg-07",
+      "dg-06"
+    ],
+    "anh": "ngoai-troi-xe-tang"
+  },
+  {
+    "id": "dg-06",
+    "chu_de": "Lịch sử Đảng",
+    "cau_hoi": "Chiến lược \"Việt Nam hóa chiến tranh\" là gì?",
+    "cau_hoi_khac": [
+      "Việt Nam hóa chiến tranh",
+      "Chiến lược chiến tranh 1969–1973",
+      "Dùng người Việt đánh người Việt"
+    ],
+    "tu_khoa": [
+      "việt nam hóa",
+      "1969",
+      "người việt đánh người việt",
+      "nixon"
+    ],
+    "tra_loi": "\"Việt Nam hóa chiến tranh\" (1969–1973) là chiến lược được tiến hành bằng quân đội Sài Gòn là chủ yếu, có sự phối hợp về hỏa lực, không quân của Mỹ và vẫn do Mỹ chỉ huy — thực chất là \"dùng người Việt đánh người Việt\", đồng thời rút dần quân Mỹ về nước.",
+    "nguon": [
+      "giao-trinh-lsd"
+    ],
+    "lien_quan": [
+      "dg-05",
+      "dg-13",
+      "dg-08"
+    ],
+    "anh": "ngoai-troi-may-bay"
+  },
+  {
+    "id": "dg-07",
+    "chu_de": "Lịch sử Đảng",
+    "cau_hoi": "Tổng tiến công và nổi dậy Tết Mậu Thân 1968 có ý nghĩa gì?",
+    "cau_hoi_khac": [
+      "Tết Mậu Thân",
+      "Mậu Thân 1968",
+      "Tổng tiến công 1968"
+    ],
+    "tu_khoa": [
+      "mậu thân",
+      "1968",
+      "tết",
+      "tổng tiến công",
+      "nổi dậy"
+    ],
+    "tra_loi": "Cuộc Tổng tiến công và nổi dậy Tết Mậu Thân 1968 mở đầu đêm giao thừa Tết (30 rạng 31/1/1968), đánh vào hầu hết các đô thị miền Nam. Đòn tiến công làm lung lay ý chí xâm lược của Mỹ, buộc Mỹ phải tuyên bố \"phi Mỹ hóa\" chiến tranh, chấm dứt không điều kiện việc ném bom miền Bắc và chấp nhận đàm phán với ta tại Hội nghị Paris.",
+    "nguon": [
+      "giao-trinh-lsd"
+    ],
+    "lien_quan": [
+      "dg-05",
+      "dg-08"
+    ],
+    "anh": "su-kien-khang-chien"
+  },
+  {
+    "id": "dg-08",
+    "chu_de": "Lịch sử Đảng",
+    "cau_hoi": "Hiệp định Paris được ký khi nào và có nội dung gì?",
+    "cau_hoi_khac": [
+      "Hiệp định Paris 1973",
+      "Hiệp định Pa-ri",
+      "Ngày ký Hiệp định Paris"
+    ],
+    "tu_khoa": [
+      "hiệp định paris",
+      "pa-ri",
+      "1973",
+      "27/1",
+      "rút quân"
+    ],
+    "tra_loi": "Hiệp định Paris về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam được ký ngày 27/1/1973. Mỹ cam kết tôn trọng độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ của Việt Nam, rút hết quân Mỹ và quân đồng minh khỏi miền Nam. Bảo tàng từng tổ chức chuyên đề \"Hiệp định Paris về Việt Nam – Cánh cửa dẫn đến hòa bình\".",
+    "nguon": [
+      "giao-trinh-lsd",
+      "vna-cam-nang"
+    ],
+    "lien_quan": [
+      "dg-13",
+      "dg-09",
+      "tb-08"
+    ],
+    "anh": "hiep-dinh-paris"
+  },
+  {
+    "id": "dg-09",
+    "chu_de": "Lịch sử Đảng",
+    "cau_hoi": "Chiến dịch Hồ Chí Minh và ngày 30/4/1975 diễn ra như thế nào?",
+    "cau_hoi_khac": [
+      "Giải phóng miền Nam",
+      "30 tháng 4 năm 1975",
+      "Tổng tiến công mùa Xuân 1975"
+    ],
+    "tu_khoa": [
+      "chiến dịch hồ chí minh",
+      "30/4",
+      "1975",
+      "giải phóng",
+      "mùa xuân",
+      "thống nhất"
+    ],
+    "tra_loi": "Cuộc Tổng tiến công và nổi dậy mùa Xuân 1975 trải qua ba chiến dịch lớn: Tây Nguyên, Huế – Đà Nẵng và Chiến dịch Hồ Chí Minh. Chiến dịch Hồ Chí Minh (26–30/4/1975) giải phóng Sài Gòn trưa ngày 30/4/1975, kết thúc thắng lợi cuộc kháng chiến chống Mỹ, cứu nước. Chỉ hơn 4 tháng sau (4/9/1975), Nhà trưng bày tội ác Mỹ – ngụy — tiền thân của bảo tàng — được thành lập.",
+    "nguon": [
+      "giao-trinh-lsd",
+      "nhandan-hoa-binh"
+    ],
+    "lien_quan": [
+      "dg-10",
+      "ls-01"
+    ],
+    "anh": "su-kien-khang-chien"
+  },
+  {
+    "id": "dg-10",
+    "chu_de": "Lịch sử Đảng",
+    "cau_hoi": "Ý nghĩa lịch sử của thắng lợi cuộc kháng chiến chống Mỹ, cứu nước?",
+    "cau_hoi_khac": [
+      "Ý nghĩa chiến thắng 1975",
+      "Ý nghĩa kháng chiến chống Mỹ"
+    ],
+    "tu_khoa": [
+      "ý nghĩa",
+      "thắng lợi",
+      "kháng chiến chống mỹ",
+      "1975",
+      "lịch sử"
+    ],
+    "tra_loi": "Đối với dân tộc: thắng lợi kết thúc 21 năm kháng chiến chống Mỹ và 30 năm chiến tranh giải phóng, bảo vệ Tổ quốc từ sau Cách mạng Tháng Tám 1945; hoàn thành cách mạng dân tộc dân chủ nhân dân trên cả nước, thống nhất đất nước, mở ra kỷ nguyên cả nước độc lập, thống nhất, đi lên chủ nghĩa xã hội. Đối với thế giới: thắng lợi cổ vũ mạnh mẽ phong trào giải phóng dân tộc và phong trào vì hòa bình, tiến bộ xã hội.",
+    "nguon": [
+      "giao-trinh-lsd"
+    ],
+    "lien_quan": [
+      "dg-11",
+      "dg-09",
+      "tb-04"
+    ],
+    "anh": "chien-tranh-hoa-binh",
+    "ghi_chu": "TODO: nhóm đối chiếu nguyên văn giáo trình."
+  },
+  {
+    "id": "dg-11",
+    "chu_de": "Lịch sử Đảng",
+    "cau_hoi": "Bài học kinh nghiệm của cuộc kháng chiến chống Mỹ, cứu nước là gì?",
+    "cau_hoi_khac": [
+      "Kinh nghiệm lãnh đạo của Đảng thời chống Mỹ",
+      "Bài học kháng chiến chống Mỹ"
+    ],
+    "tu_khoa": [
+      "bài học",
+      "kinh nghiệm",
+      "kháng chiến chống mỹ",
+      "lãnh đạo"
+    ],
+    "tra_loi": "Giáo trình nêu các bài học chính: (1) giương cao ngọn cờ độc lập dân tộc và chủ nghĩa xã hội, huy động sức mạnh toàn dân đánh Mỹ; (2) tin tưởng vào sức mạnh dân tộc, kiên định tư tưởng chiến lược tiến công; (3) thực hiện chiến tranh nhân dân, tìm ra phương pháp đấu tranh đúng đắn, sáng tạo; (4) công tác tổ chức thực hiện giỏi, phát huy vai trò của các cấp ủy và lực lượng; (5) coi trọng xây dựng Đảng vững mạnh, đoàn kết, tăng cường đoàn kết quốc tế.",
+    "nguon": [
+      "giao-trinh-lsd"
+    ],
+    "lien_quan": [
+      "dg-10",
+      "dg-12"
+    ],
+    "anh": "chien-tranh-hoa-binh",
+    "ghi_chu": "TODO: nhóm đối chiếu nguyên văn giáo trình (cách diễn đạt các bài học)."
+  },
+  {
+    "id": "dg-12",
+    "chu_de": "Lịch sử Đảng",
+    "cau_hoi": "Bảo tàng Chứng tích chiến tranh liên hệ thế nào với môn Lịch sử Đảng?",
+    "cau_hoi_khac": [
+      "Ý nghĩa của bảo tàng với môn Lịch sử Đảng",
+      "Vì sao nên tham quan bảo tàng khi học Lịch sử Đảng?"
+    ],
+    "tu_khoa": [
+      "liên hệ",
+      "lịch sử đảng",
+      "ý nghĩa",
+      "giáo dục",
+      "truyền thống"
+    ],
+    "tra_loi": "Bảo tàng lưu giữ chứng tích về cái giá mà dân tộc phải trả trong cuộc kháng chiến chống Mỹ, cứu nước (1954–1975) do Đảng lãnh đạo. Tham quan bảo tàng giúp người học hiểu sâu hơn bối cảnh các chủ trương, đường lối của Đảng (Nghị quyết 15, Đại hội III, đối phó các chiến lược chiến tranh của Mỹ), trân trọng sự hy sinh của các thế hệ đi trước và hiểu vì sao bảo tàng hướng tới thông điệp hòa bình, hòa giải.",
+    "nguon": [
+      "giao-trinh-lsd",
+      "nhandan-hoa-binh"
+    ],
+    "lien_quan": [
+      "dg-10",
+      "ls-05",
+      "dc-05"
+    ],
+    "anh": "chien-tranh-hoa-binh"
+  },
+  {
+    "id": "dg-13",
+    "chu_de": "Lịch sử Đảng",
+    "cau_hoi": "\"Điện Biên Phủ trên không\" năm 1972 là gì?",
+    "cau_hoi_khac": [
+      "Điện Biên Phủ trên không",
+      "Trận B-52 tháng 12/1972",
+      "12 ngày đêm 1972"
+    ],
+    "tu_khoa": [
+      "điện biên phủ trên không",
+      "b-52",
+      "b52",
+      "1972",
+      "12 ngày đêm",
+      "hà nội"
+    ],
+    "tra_loi": "Cuối tháng 12/1972, Mỹ dùng máy bay B-52 tập kích chiến lược vào Hà Nội, Hải Phòng trong 12 ngày đêm (18–29/12/1972). Quân và dân miền Bắc đánh trả, bắn rơi nhiều máy bay, làm nên trận \"Điện Biên Phủ trên không\", buộc Mỹ quay lại ký Hiệp định Paris (27/1/1973). Bảo tàng từng tổ chức chuyên đề \"Điện Biên Phủ trên không – Nhìn lại 50 năm\".",
+    "nguon": [
+      "giao-trinh-lsd",
+      "vna-cam-nang"
+    ],
+    "lien_quan": [
+      "dg-08",
+      "dg-06",
+      "tb-08"
+    ],
+    "anh": "ngoai-troi-may-bay"
+  }
+]

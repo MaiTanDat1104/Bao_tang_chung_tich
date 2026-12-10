@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hỏi đáp · Bảo tàng Chứng tích chiến tranh</title>
+  <meta name="description" content="Hỏi đáp về Bảo tàng Chứng tích chiến tranh TP.HCM: lịch sử hình thành, trưng bày, thông tin tham quan và bối cảnh lịch sử.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Noto+Serif:wght@600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- common.js nạp trong <head> để áp dụng chế độ sáng/tối trước khi trang hiển thị -->
+  <script src="js/common.js"></script>
+  <script src="js/qa.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#noi-dung">Bỏ qua đến nội dung chính</a>
+  <header id="site-header"></header>
+
+  <main id="noi-dung" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <h1 id="hero-title">Bảo tàng Chứng tích chiến tranh</h1>
+        <p>Đặt câu hỏi về lịch sử hình thành, các chuyên đề trưng bày, thông tin tham quan
+          và bối cảnh cuộc kháng chiến chống Mỹ, cứu nước. Mọi câu trả lời đều ghi rõ nguồn.</p>
+        <form class="ask-form" id="ask-form" role="search">
+          <label for="ask-input" class="visually-hidden">Nhập câu hỏi của bạn</label>
+          <input id="ask-input" type="text" autocomplete="off" maxlength="200"
+                 placeholder="Ví dụ: Bảo tàng được thành lập khi nào?" disabled>
+          <button class="btn" type="submit" disabled>Hỏi</button>
+        </form>
+        <div class="hero-topics" id="hero-topics" aria-label="Chủ đề gợi ý"></div>
+      </div>
+    </section>
+
+    <section class="section qa-section" aria-label="Khung hỏi đáp">
+      <div class="container qa-layout">
+        <div class="chat" id="chat">
+          <div class="chat-head">
+            <h2>Hỏi đáp</h2>
+            <button type="button" class="btn btn-outline btn-sm" id="clear-chat">Xóa cuộc trò chuyện</button>
+          </div>
+          <div class="chat-log" id="chat-log" role="log" aria-live="polite" aria-label="Nội dung hỏi đáp">
+            <noscript><p>Trang hỏi đáp cần bật JavaScript.</p></noscript>
+          </div>
+          <form class="chat-form" id="chat-form">
+            <label for="chat-input" class="visually-hidden">Nhập câu hỏi</label>
+            <input id="chat-input" type="text" autocomplete="off" maxlength="200"
+                   placeholder="Nhập câu hỏi (có dấu hoặc không dấu)…" disabled>
+            <button class="btn" type="submit" disabled>Gửi</button>
+          </form>
+        </div>
+
+        <aside class="side-panel" aria-label="Gợi ý và lịch sử">
+          <div class="card">
+            <h2>Câu hỏi gợi ý theo chủ đề</h2>
+            <div class="chip-row" id="topic-chips"></div>
+            <div class="topic-questions" id="topic-questions"></div>
+          </div>
+          <div class="card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:.5rem;margin-bottom:.6rem">
+              <h2 style="margin:0">Câu đã hỏi</h2>
+              <button type="button" class="btn btn-outline btn-sm" id="clear-history">Xóa lịch sử</button>
+            </div>
+            <ul class="history-list" id="history-list"></ul>
+          </div>
+          <div class="notice">
+            <strong>Lưu ý:</strong> Website chỉ trả lời từ kho dữ liệu nhóm soạn sẵn, không tự sinh nội dung.
+            Chưa có câu bạn cần? <a href="gop-y.html">Gửi câu hỏi cho nhóm</a>.
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+</body>
+</html>
