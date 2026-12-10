@@ -192,7 +192,7 @@
       "ls-10",
       "ls-01"
     ],
-    "anh": "nhan-dien-50-nam"
+    "anh": "mat-tien"
   },
   {
     "id": "ls-08",
@@ -218,7 +218,7 @@
       "ls-07",
       "ls-10"
     ],
-    "anh": "nhan-dien-50-nam",
+    "anh": "mat-tien",
     "ghi_chu": "TODO: nhóm kiểm tra thông điệp gắn với dịp 50 năm thành lập bảo tàng hay 50 năm Giải phóng miền Nam."
   },
   {
@@ -929,7 +929,7 @@
       "tq-03",
       "tq-05"
     ],
-    "anh": "quay-ve",
+    "anh": "bien-so-nha",
     "ghi_chu": "TODO: nhóm kiểm tra giờ mở cửa hiện hành."
   },
   {
@@ -958,7 +958,6 @@
       "tq-04",
       "tq-05"
     ],
-    "anh": "quay-ve",
     "ghi_chu": "TODO: nhóm kiểm tra giá vé hiện hành."
   },
   {
@@ -988,7 +987,6 @@
       "tq-03",
       "tq-05"
     ],
-    "anh": "quay-ve",
     "ghi_chu": "TODO: nhóm kiểm tra chính sách miễn giảm hiện hành."
   },
   {
@@ -1016,8 +1014,7 @@
     "lien_quan": [
       "tq-03",
       "tq-02"
-    ],
-    "anh": "ve-online"
+    ]
   },
   {
     "id": "tq-06",

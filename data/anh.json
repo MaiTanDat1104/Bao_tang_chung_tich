@@ -5,7 +5,8 @@
     "tieu_de": "Mặt tiền bảo tàng",
     "can_chup": "Toàn cảnh mặt tiền tòa nhà chính, thấy rõ biển tên bảo tàng. Chụp ngang, đủ sáng.",
     "vi_tri": "Đứng trên vỉa hè đường Võ Văn Tần, phía trước cổng chính.",
-    "uu_tien": "Cao"
+    "uu_tien": "Cao",
+    "chu_thich": "Nhóm trước mặt tiền Bảo tàng Chứng tích chiến tranh"
   },
   {
     "id": "bien-so-nha",
@@ -13,7 +14,14 @@
     "tieu_de": "Cổng và biển số nhà 28 Võ Văn Tần",
     "can_chup": "Cổng vào có thấy số nhà 28 hoặc biển địa chỉ.",
     "vi_tri": "Cổng chính.",
-    "uu_tien": "Trung bình"
+    "uu_tien": "Trung bình",
+    "chu_thich": "Lối vào bảo tàng trên đường Võ Văn Tần (ảnh năm 2011)",
+    "nguon_anh": {
+      "tac_gia": "Ngô Trung",
+      "giay_phep": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:B%E1%BA%A3o_t%C3%A0ng_CTCT.JPG",
+      "noi_dang": "Wikimedia Commons"
+    }
   },
   {
     "id": "pano-lich-su",
@@ -21,7 +29,14 @@
     "tieu_de": "Bảng giới thiệu lịch sử hình thành",
     "can_chup": "Bảng/pano giới thiệu lịch sử bảo tàng, nhất là đoạn nêu các tên gọi qua các thời kỳ (1975, 1990, 1995). Chụp thẳng, đọc được chữ.",
     "vi_tri": "Thường ở sảnh hoặc lối vào tầng trệt (nhóm tìm khi tham quan).",
-    "uu_tien": "Cao"
+    "uu_tien": "Cao",
+    "chu_thich": "Tòa nhà chính của bảo tàng năm 2012",
+    "nguon_anh": {
+      "tac_gia": "Smuconlaw",
+      "giay_phep": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Main_building_of_the_War_Remnants_Museum,_Ho_Chi_Minh_City,_Vietnam_-_20120810-01.jpg",
+      "noi_dang": "Wikimedia Commons"
+    }
   },
   {
     "id": "nhan-dien-50-nam",
@@ -37,7 +52,8 @@
     "tieu_de": "Sơ đồ các tầng trưng bày",
     "can_chup": "Bảng sơ đồ/chỉ dẫn các tầng và tên các chuyên đề. Rất quan trọng để nhóm đối chiếu tên chuyên đề.",
     "vi_tri": "Sảnh tầng trệt, gần thang máy hoặc cầu thang.",
-    "uu_tien": "Cao"
+    "uu_tien": "Cao",
+    "chu_thich": "Bảng lộ trình tham quan và sơ đồ các tầng"
   },
   {
     "id": "phong-vien-hy-sinh",
@@ -45,7 +61,14 @@
     "tieu_de": "Chuyên đề ảnh của các phóng viên đã hy sinh",
     "can_chup": "Bảng tên chuyên đề và một góc phòng trưng bày (không chụp cận từng bức ảnh). Ghi lại TÊN CHÍNH XÁC của chuyên đề (\"Tưởng niệm\" hay \"Hồi niệm\").",
     "vi_tri": "Nhóm xem sơ đồ tầng.",
-    "uu_tien": "Cao"
+    "uu_tien": "Cao",
+    "chu_thich": "Chuyên đề \"Hồi niệm\" (Requiem) – ảnh năm 2005",
+    "nguon_anh": {
+      "tac_gia": "Lerdsuwa",
+      "giay_phep": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:HCMC_War_Remnant_Museum-Photo_Exhibit.jpg",
+      "noi_dang": "Wikimedia Commons"
+    }
   },
   {
     "id": "chien-tranh-hoa-binh",
@@ -53,7 +76,14 @@
     "tieu_de": "Chuyên đề \"Việt Nam: Chiến tranh và Hòa bình\"",
     "can_chup": "Bảng tên chuyên đề và toàn cảnh phòng trưng bày.",
     "vi_tri": "Nhóm xem sơ đồ tầng.",
-    "uu_tien": "Cao"
+    "uu_tien": "Cao",
+    "chu_thich": "Máy ảnh Nikon F của nhà nhiếp ảnh Ishikawa Bunyo (ảnh năm 2011)",
+    "nguon_anh": {
+      "tac_gia": "松岡明芳",
+      "giay_phep": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Nikon_F_of_Bunyo_Ishikawa_WAR_REMNANTS_MUSEUM_Bao_Tang_Chung_Tich_Chien_Tranh_%E6%88%A6%E4%BA%89%E8%A8%BC%E8%B7%A1%E5%8D%9A%E7%89%A9%E9%A4%A8%EF%BC%88%E3%83%9B%E3%83%BC%E3%83%81%E3%83%9F%E3%83%B3%EF%BC%89_DSCF9947.JPG",
+      "noi_dang": "Wikimedia Commons"
+    }
   },
   {
     "id": "su-kien-khang-chien",
@@ -61,7 +91,8 @@
     "tieu_de": "Tư liệu về các sự kiện của cuộc kháng chiến",
     "can_chup": "Bảng tư liệu/ảnh có ghi chú về các mốc như Đồng khởi, Mậu Thân 1968, Hiệp định Paris, 30/4/1975 (chụp được mốc nào thì ghi rõ mốc đó trong tên file). Dùng minh họa phần Lịch sử Đảng.",
     "vi_tri": "Thường trong chuyên đề \"Việt Nam: Chiến tranh và Hòa bình\" hoặc các chuyên đề tạm thời.",
-    "uu_tien": "Cao"
+    "uu_tien": "Cao",
+    "chu_thich": "Tư liệu \"Trong vòng vây lửa đạn\" (Under Fire)"
   },
   {
     "id": "hiep-dinh-paris",
@@ -69,7 +100,8 @@
     "tieu_de": "Tư liệu về Hiệp định Paris 1973",
     "can_chup": "Ảnh/tư liệu/hiện vật liên quan Hiệp định Paris (nếu có trưng bày).",
     "vi_tri": "Nhóm tìm khi tham quan; nếu không có thì dùng ảnh \"su-kien-khang-chien\".",
-    "uu_tien": "Trung bình"
+    "uu_tien": "Trung bình",
+    "chu_thich": "Chuyên đề \"Madame Bình – Trí tuệ, bản lĩnh ngoại giao Việt Nam\""
   },
   {
     "id": "the-gioi-ung-ho",
@@ -77,7 +109,8 @@
     "tieu_de": "Phong trào thế giới ủng hộ Việt Nam kháng chiến",
     "can_chup": "Bảng tên chuyên đề và một góc trưng bày (áp phích, ảnh biểu tình phản chiến...).",
     "vi_tri": "Nhóm xem sơ đồ tầng.",
-    "uu_tien": "Trung bình"
+    "uu_tien": "Trung bình",
+    "chu_thich": "Khu trưng bày \"Thế giới ủng hộ Việt Nam kháng chiến chống Mỹ (1954–1975)\""
   },
   {
     "id": "chung-tich-toi-ac",
@@ -85,7 +118,8 @@
     "tieu_de": "Chuyên đề chứng tích tội ác chiến tranh",
     "can_chup": "Bảng tên chuyên đề, toàn cảnh phòng. Tránh chụp cận hình ảnh thương vong.",
     "vi_tri": "Các tầng trên (theo cẩm nang Vietnam Airlines là tầng 2 và 3).",
-    "uu_tien": "Trung bình"
+    "uu_tien": "Trung bình",
+    "chu_thich": "Lối vào chuyên đề \"Tội ác chiến tranh xâm lược\""
   },
   {
     "id": "da-cam",
@@ -93,7 +127,8 @@
     "tieu_de": "Chuyên đề hậu quả chất độc da cam",
     "can_chup": "CHỈ chụp bảng tên chuyên đề hoặc lối vào/bảng cảnh báo. KHÔNG chụp cận nạn nhân, mẫu vật để tôn trọng nạn nhân.",
     "vi_tri": "Nhóm xem sơ đồ tầng.",
-    "uu_tien": "Cao"
+    "uu_tien": "Cao",
+    "chu_thich": "Lối vào chuyên đề \"Hậu quả chất độc da cam\""
   },
   {
     "id": "chuong-cop",
@@ -101,7 +136,14 @@
     "tieu_de": "Mô hình \"chuồng cọp\" Côn Đảo",
     "can_chup": "Toàn cảnh mô hình chuồng cọp và bảng chú thích.",
     "vi_tri": "Khu chuyên đề \"Chế độ nhà tù\" (nhóm ghi lại vị trí chính xác: trong nhà hay ngoài sân).",
-    "uu_tien": "Cao"
+    "uu_tien": "Cao",
+    "chu_thich": "Mô hình \"chuồng cọp\" tại bảo tàng (ảnh năm 2013)",
+    "nguon_anh": {
+      "tac_gia": "Rudolph.A.Furtado",
+      "giay_phep": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:%27TIGER_CAGES%27,solitary_confinrment_for_prisoners..JPG",
+      "noi_dang": "Wikimedia Commons"
+    }
   },
   {
     "id": "may-chem",
@@ -109,7 +151,14 @@
     "tieu_de": "Máy chém",
     "can_chup": "Hiện vật máy chém và bảng chú thích (chụp cả chú thích để đối chiếu thông tin).",
     "vi_tri": "Khu chuyên đề \"Chế độ nhà tù\".",
-    "uu_tien": "Trung bình"
+    "uu_tien": "Trung bình",
+    "chu_thich": "Máy chém trưng bày tại bảo tàng (ảnh năm 2011)",
+    "nguon_anh": {
+      "tac_gia": "Jean-Pierre Dalbéra from Paris, France",
+      "giay_phep": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Guillotine_(mus%C3%A9e_des_Souvenirs_de_guerre,_H%C3%B4_Chi_Minh_Ville)_(6751760919).jpg",
+      "noi_dang": "Wikimedia Commons"
+    }
   },
   {
     "id": "nha-tu-tong-the",
@@ -117,7 +166,8 @@
     "tieu_de": "Khu trưng bày chế độ nhà tù",
     "can_chup": "Bảng tên chuyên đề và toàn cảnh khu trưng bày.",
     "vi_tri": "Khu chuyên đề \"Chế độ nhà tù\".",
-    "uu_tien": "Trung bình"
+    "uu_tien": "Trung bình",
+    "chu_thich": "Lối vào khu \"Chế độ lao tù trong chiến tranh xâm lược Việt Nam (1954–1975)\""
   },
   {
     "id": "ngoai-troi-may-bay",
@@ -125,7 +175,8 @@
     "tieu_de": "Máy bay trưng bày ngoài trời",
     "can_chup": "Máy bay/trực thăng trong sân, kèm bảng tên hiện vật.",
     "vi_tri": "Sân trưng bày ngoài trời.",
-    "uu_tien": "Cao"
+    "uu_tien": "Cao",
+    "chu_thich": "Máy bay chiến đấu F-5 trưng bày ở khu ngoài trời"
   },
   {
     "id": "ngoai-troi-xe-tang",
@@ -133,7 +184,8 @@
     "tieu_de": "Xe tăng, pháo trưng bày ngoài trời",
     "can_chup": "Xe tăng, pháo, bom trong sân, kèm bảng tên hiện vật.",
     "vi_tri": "Sân trưng bày ngoài trời.",
-    "uu_tien": "Cao"
+    "uu_tien": "Cao",
+    "chu_thich": "Pháo trưng bày ở khu ngoài trời"
   },
   {
     "id": "quay-ve",
@@ -157,7 +209,8 @@
     "tieu_de": "Chú thích song ngữ / thiết bị thuyết minh",
     "can_chup": "Một bảng chú thích hiện vật có tiếng Việt và tiếng Anh, hoặc thiết bị/mã thuyết minh tự động.",
     "vi_tri": "Bất kỳ phòng trưng bày nào.",
-    "uu_tien": "Thấp"
+    "uu_tien": "Thấp",
+    "chu_thich": "Bảng chú thích song ngữ Việt – Anh của bom BLU-82 ngoài sân"
   },
   {
     "id": "khong-gian-giao-duc",
@@ -165,7 +218,8 @@
     "tieu_de": "Không gian giáo dục, chuyên đề tạm thời",
     "can_chup": "Phòng \"Bồ câu trắng\" hoặc một chuyên đề tạm thời đang trưng bày (ghi lại tên chuyên đề).",
     "vi_tri": "Nhóm xem sơ đồ tầng.",
-    "uu_tien": "Thấp"
+    "uu_tien": "Thấp",
+    "chu_thich": "Không gian tái hiện cuộc sống thời chiến"
   },
   {
     "id": "khach-tham-quan",
@@ -173,7 +227,8 @@
     "tieu_de": "Khách tham quan",
     "can_chup": "Dòng khách tham quan (chụp từ phía sau hoặc xa, không lộ rõ mặt người lạ).",
     "vi_tri": "Sân hoặc sảnh.",
-    "uu_tien": "Thấp"
+    "uu_tien": "Thấp",
+    "chu_thich": "Khách tham quan tại khu trưng bày tầng trệt"
   },
   {
     "id": "nhom-tham-quan",
@@ -181,6 +236,7 @@
     "tieu_de": "Nhóm tham quan thực tế",
     "can_chup": "Ảnh cả nhóm trước bảo tàng (dùng cho trang Nhóm, làm minh chứng tham quan thực tế).",
     "vi_tri": "Trước mặt tiền hoặc trong sân.",
-    "uu_tien": "Cao"
+    "uu_tien": "Cao",
+    "chu_thich": "Nhóm tham quan thực tế tại bảo tàng"
   }
 ]

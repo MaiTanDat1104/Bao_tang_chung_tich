@@ -118,15 +118,23 @@ function hienLoiTaiDuLieu(phanTu, loi) {
    Ảnh do nhóm tự chụp, đặt trong assets/img/ theo tên ở data/anh.json.
    Nếu file ảnh chưa có, ảnh tự được thay bằng khung trống có chú thích. */
 
+// Dòng ghi nguồn ảnh: ảnh nhóm chụp, hoặc ảnh lấy từ mạng (ghi tác giả, giấy phép, link)
+function taoHTMLNguonAnh(anh) {
+  const n = anh && anh.nguon_anh;
+  if (!n) return "Ảnh nhóm chụp tại bảo tàng";
+  return `Ảnh: <a href="${escapeHTML(n.url)}" target="_blank" rel="noopener">${escapeHTML(n.tac_gia)}</a>` +
+    ` / ${escapeHTML(n.noi_dang || "")}, ${escapeHTML(n.giay_phep || "")}`;
+}
+
 // Tạo HTML cho một ảnh từ một mục trong anh.json
 function taoHTMLAnh(anh, chuThich) {
   if (!anh) return "";
-  const moTa = chuThich || anh.tieu_de;
+  const moTa = chuThich || anh.chu_thich || anh.tieu_de;
   return `
     <figure class="figure">
-      <img class="anh-nhom" src="${escapeHTML(anh.file)}" alt="${escapeHTML(anh.tieu_de)}" loading="lazy"
+      <img class="anh-nhom" src="${escapeHTML(anh.file)}" alt="${escapeHTML(moTa)}" loading="lazy"
            data-ten="${escapeHTML(anh.tieu_de)}" data-file="${escapeHTML(anh.file)}">
-      <figcaption>${escapeHTML(moTa)} · Ảnh nhóm chụp tại bảo tàng</figcaption>
+      <figcaption>${escapeHTML(moTa)} · ${taoHTMLNguonAnh(anh)}</figcaption>
     </figure>`;
 }
 

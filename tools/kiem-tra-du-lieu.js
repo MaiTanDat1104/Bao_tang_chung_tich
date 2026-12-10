@@ -71,7 +71,7 @@ const dungOTrang = {
   "chung-tich-toi-ac": ["Giới thiệu – thẻ chuyên đề"],
   "ngoai-troi-may-bay": ["Giới thiệu – Khu ngoài trời"],
   "ngoai-troi-xe-tang": ["Giới thiệu – Khu ngoài trời"],
-  "quay-ve": ["Tham quan"],
+  "bien-so-nha": ["Tham quan"],
   "nhom-tham-quan": ["Nhóm – Quá trình thực hiện"]
 };
 

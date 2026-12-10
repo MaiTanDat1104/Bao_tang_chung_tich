@@ -57,6 +57,24 @@
               </ol>
             </section>`;
         }).join("");
+
+        // Nguồn ảnh: ảnh không do nhóm chụp (lấy từ data/anh.json, trường nguon_anh)
+        const anhMang = (await taiJSON("data/anh.json")).filter((a) => a.nguon_anh);
+        if (anhMang.length) {
+          viTri.insertAdjacentHTML("beforeend", `
+            <section class="source-group" aria-labelledby="nguon-anh">
+              <h2 id="nguon-anh">Nguồn ảnh</h2>
+              <p class="muted">Phần lớn ảnh trên website do nhóm chụp khi tham quan. Các ảnh dưới đây lấy từ Wikimedia Commons, dùng theo giấy phép tự do ghi bên cạnh.</p>
+              <ol class="source-list">
+                ${anhMang.map((a) => `
+                  <li>
+                    <span class="src-title">${escapeHTML(a.chu_thich || a.tieu_de)}</span>.
+                    Tác giả: ${escapeHTML(a.nguon_anh.tac_gia)}. ${escapeHTML(a.nguon_anh.noi_dang || "")}, giấy phép ${escapeHTML(a.nguon_anh.giay_phep)}.
+                    <div class="src-url"><a href="${escapeHTML(a.nguon_anh.url)}" target="_blank" rel="noopener">${escapeHTML(a.nguon_anh.url)}</a></div>
+                  </li>`).join("")}
+              </ol>
+            </section>`);
+        }
       } catch (loi) {
         hienLoiTaiDuLieu(viTri, loi);
       }
