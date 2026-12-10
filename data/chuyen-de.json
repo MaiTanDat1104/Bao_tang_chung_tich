@@ -1,0 +1,124 @@
+[
+  {
+    "id": "the-gioi-ung-ho",
+    "ten": "Thế giới ủng hộ Việt Nam kháng chiến chống Mỹ (1954–1975)",
+    "ten_en": "The World Supports Vietnam in Its Resistance to U.S. Aggression",
+    "vi_tri": "Tầng trệt · khu số 9",
+    "tom_tat": "Phong trào của nhân dân tiến bộ khắp năm châu ủng hộ Việt Nam, phản đối chiến tranh.",
+    "anh_bia": "assets/img/the-gioi-ung-ho.jpg",
+    "noi_dung": [
+      "Chuyên đề giới thiệu phong trào của nhân dân tiến bộ khắp năm châu ủng hộ cuộc kháng chiến của nhân dân Việt Nam và phản đối chiến tranh trong giai đoạn 1954–1975. Chuyên đề nằm ở tầng trệt của tòa nhà chính.",
+      "Không gian được chia theo từng khu vực: châu Âu (Liên Xô, Ba Lan, Tiệp Khắc, Hungary, Romania, Bulgaria, Đức, Pháp, Ý, Anh, Thụy Điển, Na Uy, Phần Lan…), châu Á (Trung Quốc, Lào, Campuchia, Indonesia, Malaysia, Pakistan…), châu Đại Dương (Australia, New Zealand) và các tổ chức quốc tế. Mỗi khu có ảnh tư liệu về các cuộc mít tinh, biểu tình phản chiến cùng nhiều áp phích, như \"Руки прочь от Вьетнама!\" (Hãy buông tha Việt Nam!) hay \"U.S. out of S.E. Asia now\".",
+      "Trong các tủ kính là tài liệu và hiện vật do bạn bè quốc tế gửi tặng: các hiệp định viện trợ kinh tế, tài chính, thương mại của Liên Xô, Trung Quốc, Ba Lan, Cộng hòa Dân chủ Đức, Pháp, Nhật Bản…; tuyên bố của Liên Xô ủng hộ Việt Nam năm 1965; cờ của đoàn thể thao quân đội Cộng hòa Dân chủ Đức tặng Việt Nam năm 1965; phù hiệu của lực lượng công an biên phòng Miskolc (Hungary) tặng phái đoàn Mặt trận Dân tộc giải phóng miền Nam Việt Nam ngày 23/8/1973; huy hiệu do Đảng Cộng sản Ý phát hành nhân ngày đoàn kết với Việt Nam."
+    ],
+    "cau_hoi": ["tb-04", "dg-10"]
+  },
+  {
+    "id": "hoi-niem",
+    "ten": "Hồi niệm",
+    "ten_en": "Requiem",
+    "vi_tri": "Lầu 2 · khu số 2",
+    "tom_tat": "Bộ sưu tập ảnh của các phóng viên chiến trường đã hy sinh trong chiến tranh Đông Dương.",
+    "anh_bia": "assets/img/phong-vien-hy-sinh.jpg",
+    "noi_dung": [
+      "\"Hồi niệm\" (Requiem) là bộ sưu tập ảnh của các phóng viên chiến trường đã chết trong chiến tranh Đông Dương. Những bức ảnh do chính họ chụp lại cho thấy hiện thực khốc liệt của chiến tranh qua ống kính của những người đã trả giá bằng sinh mạng để ghi lại sự thật.",
+      "Chuyên đề nằm ở lầu 2, cùng tầng với các phòng \"Những sự thật lịch sử\" và \"Chất độc da cam trong chiến tranh ở Việt Nam\"."
+    ],
+    "anh_them": [
+      { "file": "assets/img/phong-vien-hy-sinh.jpg", "chu_thich": "Phòng trưng bày \"Hồi niệm\" (ảnh năm 2005)" }
+    ],
+    "cau_hoi": ["tb-02", "tb-01"]
+  },
+  {
+    "id": "chien-tranh-hoa-binh",
+    "ten": "Việt Nam – Chiến tranh và Hòa bình",
+    "ten_en": "Vietnam – War and Peace",
+    "vi_tri": "Lầu 2 · khu số 4",
+    "tom_tat": "Bộ sưu tập ảnh tư liệu của nhà nhiếp ảnh Nhật Bản Ishikawa Bunyo.",
+    "anh_bia": "assets/img/chien-tranh-hoa-binh.jpg",
+    "noi_dung": [
+      "Chuyên đề trưng bày bộ sưu tập ảnh tư liệu của nhà nhiếp ảnh Nhật Bản Ishikawa Bunyo về chiến tranh và cuộc sống của người dân Việt Nam.",
+      "Đây là một trong các chuyên đề trưng bày thường xuyên của bảo tàng; nội dung \"Việt Nam – Chiến tranh và Hòa bình\" cũng từng được đưa đi trưng bày lưu động."
+    ],
+    "anh_them": [
+      { "file": "assets/img/chien-tranh-hoa-binh.jpg", "chu_thich": "Máy ảnh Nikon F của nhà nhiếp ảnh Ishikawa Bunyo trưng bày tại bảo tàng (ảnh năm 2011)" }
+    ],
+    "cau_hoi": ["tb-03", "tb-07"]
+  },
+  {
+    "id": "chat-doc-da-cam",
+    "ten": "Hậu quả chất độc da cam",
+    "ten_en": "Agent Orange Effects",
+    "vi_tri": "Lầu 1 · khu số 7 và lầu 2 · khu số 3",
+    "tom_tat": "Hậu quả lâu dài của chất độc da cam/dioxin đối với con người qua nhiều thế hệ.",
+    "anh_bia": "assets/img/da-cam.jpg",
+    "luu_y": "Khu trưng bày có hình ảnh thương tật nặng nề và mẫu vật. Phụ huynh nên cân nhắc, đi cùng và giải thích khi cho trẻ nhỏ tham quan.",
+    "noi_dung": [
+      "Bảo tàng có hai không gian về chất độc da cam. Ở lầu 1 là chuyên đề \"Hậu quả chất độc da cam trong chiến tranh xâm lược của Mỹ ở Việt Nam\"; ở lầu 2 là phòng \"Chất độc da cam trong chiến tranh ở Việt Nam\" với bộ sưu tập ảnh tư liệu của nhà nhiếp ảnh Nhật Bản Goro Nakamura.",
+      "Hình ảnh, tư liệu và mẫu vật cho thấy cái giá của chiến tranh không dừng lại khi tiếng súng kết thúc: hậu quả của chất độc da cam/dioxin vẫn kéo dài với nhiều thế hệ. Từ giai đoạn 2014–2015, cách trưng bày về chất độc da cam chuyển sang giọng điệu hướng tới hòa giải nhiều hơn.",
+      "Đây là không gian về nỗi đau của các nạn nhân, nên người xem cần giữ trật tự, thái độ tôn trọng và hạn chế chụp cận hình ảnh nạn nhân, mẫu vật."
+    ],
+    "cau_hoi": ["dc-01", "dc-02", "dc-05"]
+  },
+  {
+    "id": "toi-ac-chien-tranh",
+    "ten": "Tội ác chiến tranh xâm lược",
+    "ten_en": "War Crimes",
+    "vi_tri": "Lầu 1 · khu số 6",
+    "tom_tat": "Hình ảnh, tư liệu, hiện vật về tội ác chiến tranh và những mất mát của người dân.",
+    "anh_bia": "assets/img/chung-tich-toi-ac.jpg",
+    "luu_y": "Chuyên đề có nhiều hình ảnh thương vong, cần cân nhắc khi đi cùng trẻ nhỏ.",
+    "noi_dung": [
+      "Chuyên đề trưng bày hình ảnh, tư liệu, hiện vật về tội ác chiến tranh xâm lược và những mất mát của người dân Việt Nam, trong đó có tư liệu về vụ thảm sát Mỹ Lai và việc sử dụng bom napan.",
+      "Chuyên đề nằm ở lầu 1, cạnh khu \"Hậu quả chất độc da cam\"."
+    ],
+    "cau_hoi": ["tb-05", "ls-05"]
+  },
+  {
+    "id": "che-do-lao-tu",
+    "ten": "Chế độ lao tù trong chiến tranh xâm lược Việt Nam (1954–1975)",
+    "ten_en": "Imprisonment System during the Vietnam War",
+    "vi_tri": "Khu số 11 · dãy nhà bên trái sân, tách khỏi tòa nhà chính",
+    "tom_tat": "Mô hình \"chuồng cọp\" Côn Đảo, máy chém và tư liệu về các nhà tù thời chiến.",
+    "anh_bia": "assets/img/nha-tu-tong-the.jpg",
+    "noi_dung": [
+      "Chuyên đề tái hiện chế độ lao tù đối với tù chính trị trong chiến tranh, với mô hình \"chuồng cọp\" – loại phòng giam ở nhà tù Côn Đảo – cùng nhiều hiện vật, tư liệu về điều kiện giam giữ, tra tấn.",
+      "Chiếc máy chém trưng bày tại đây từng được chính quyền thực dân Pháp và sau đó là chính quyền Sài Gòn sử dụng; lần sử dụng cuối cùng là năm 1960.",
+      "Bảng thống kê trong khu trưng bày cho biết, tính đến ngày 19/02/1972, sáu trại giam Đà Nẵng, Pleiku, Quy Nhơn, Biên Hòa, Cần Thơ và Phú Quốc giam giữ 35.832 tù binh, riêng trại Phú Quốc là 26.439 người.",
+      "Nhiều người bị giam giữ là cán bộ, chiến sĩ cách mạng và quần chúng yêu nước. Chuyên đề giúp người học thấy rõ sự khốc liệt của cuộc đấu tranh cách mạng ở miền Nam và tinh thần bất khuất của những người cộng sản."
+    ],
+    "anh_them": [
+      { "file": "assets/img/chuong-cop.jpg", "chu_thich": "Mô hình \"chuồng cọp\" (ảnh năm 2013)" },
+      { "file": "assets/img/may-chem.jpg", "chu_thich": "Máy chém trưng bày tại bảo tàng (ảnh năm 2011)" }
+    ],
+    "cau_hoi": ["nt-01", "nt-02", "nt-03", "nt-05"]
+  },
+  {
+    "id": "ngoai-troi",
+    "ten": "Trưng bày ngoài trời",
+    "ten_en": "Open-air exhibition",
+    "vi_tri": "Khu số 12 · sân bảo tàng",
+    "tom_tat": "Máy bay, xe tăng, pháo, bom và khí tài quân sự thời chiến.",
+    "anh_bia": "assets/img/ngoai-troi-xe-tang.jpg",
+    "noi_dung": [
+      "Sân bảo tàng trưng bày khí tài quân sự thời chiến: trực thăng UH-1 \"Huey\", máy bay F-5A, A-1 Skyraider, A-37, xe tăng M48 Patton, bom BLU-82 cùng một số loại pháo và xe quân sự.",
+      "Bom địa chấn (phát quang) BLU-82B dài 3,35 m, đường kính 1,37 m, chứa 5.700 kg chất nổ. Bom được thả từ máy bay vận tải C-130; khi nổ phá hủy một phạm vi đường kính 100 m và gây sức chấn động mạnh trong phạm vi đường kính 3,2 km. Loại bom này được sử dụng ở Việt Nam từ năm 1970.",
+      "Mỗi hiện vật đều có bảng chú thích song ngữ Việt – Anh, kèm mã số để nghe thuyết minh tự động."
+    ],
+    "cau_hoi": ["tb-06", "dg-05", "dg-13"]
+  },
+  {
+    "id": "khong-gian-khac",
+    "ten": "Các không gian và chuyên đề khác",
+    "ten_en": "Other spaces and temporary exhibitions",
+    "vi_tri": "Nhiều vị trí trong bảo tàng",
+    "tom_tat": "Không gian tái hiện cuộc sống thời chiến, chuyên đề ngắn hạn, tượng \"Bà Mẹ\".",
+    "anh_bia": "assets/img/su-kien-khang-chien.jpg",
+    "noi_dung": [
+      "Ngoài các chuyên đề chính, bảo tàng còn có khu \"Những sự thật lịch sử\" (lầu 2, khu số 1), phòng giáo dục thiếu nhi \"Bồ câu trắng\" (lầu 2, khu số 5) và phòng trưng bày ngắn hạn (tầng trệt, khu số 10). Bảo tàng thường tổ chức các chuyên đề như \"Trẻ em thời chiến\", \"Ẩm thực Nam bộ thời kháng chiến\", \"Điện Biên Phủ trên không – Nhìn lại 50 năm\", \"Hiệp định Paris về Việt Nam – Cánh cửa dẫn đến hòa bình\".",
+      "Trong buổi tham quan, nhóm ghi lại các không gian tái hiện \"Cuộc sống và chiến đấu\" và \"Trong vòng vây lửa đạn\" với ảnh tư liệu, mô hình lán trại, bếp nấu và hiện vật thời chiến; chuyên đề \"Madame Bình – Trí tuệ, bản lĩnh ngoại giao Việt Nam\"; bản Tuyên ngôn độc lập.",
+      "Bảo tàng còn trưng bày tượng \"Bà Mẹ\" ghép từ mảnh bom của tác giả Nguyễn Hoàng Huy (Tây Ninh), tác phẩm đoạt giải khuyến khích Triển lãm 10 năm điêu khắc toàn quốc (1983–1993)."
+    ],
+    "cau_hoi": ["tb-08", "tb-10", "dg-08"]
+  }
+]

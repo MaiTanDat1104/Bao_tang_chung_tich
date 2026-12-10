@@ -338,15 +338,6 @@ img { max-width: 100%; height: auto; }
 }
 .notice strong { color: var(--c-text); }
 
-/* Ghi chú TODO cho nhóm (dễ nhận biết khi rà soát) */
-.todo {
-  border: 1px dashed var(--c-accent);
-  color: var(--c-text-muted);
-  padding: .5rem .8rem;
-  border-radius: var(--radius-sm);
-  font-size: .9rem;
-}
-
 /* Khung ảnh trống (chờ ảnh nhóm tự chụp) */
 .img-placeholder {
   display: grid;
@@ -401,7 +392,7 @@ img { max-width: 100%; height: auto; }
 .ask-form input:focus { border-color: var(--c-accent); outline: none; }
 
 /* ---------- 8. Responsive ---------- */
-/* Menu 8 mục không đủ chỗ trên 1 dòng ở màn hình nhỏ hơn ~1080px → thu gọn thành nút ☰ */
+/* Menu 7 mục không đủ chỗ trên 1 dòng ở màn hình nhỏ hơn ~1080px → thu gọn thành nút ☰ */
 @media (max-width: 1080px) {
   .menu-toggle { display: inline-grid; }
 
@@ -663,6 +654,8 @@ img { max-width: 100%; height: auto; }
   background: var(--c-surface);
 }
 .tl-detail p { margin-bottom: .5rem; }
+.tl-figure { max-width: 520px; margin-bottom: .8rem; }
+.tl-figure img { aspect-ratio: 16 / 10; }
 
 /* =========================================================
    13. Trắc nghiệm
@@ -734,7 +727,7 @@ img { max-width: 100%; height: auto; }
 .text-bad { color: var(--c-danger); }
 
 /* =========================================================
-   14. Tham quan, Nguồn, Nhóm, Góp ý
+   14. Tham quan, Nguồn, Nhóm
    ========================================================= */
 .map-frame {
   width: 100%;
@@ -773,12 +766,86 @@ img { max-width: 100%; height: auto; }
   color: var(--c-accent);
 }
 
-.form-frame {
-  width: 100%;
-  min-height: 900px;
-  border: 1px solid var(--c-border);
-  border-radius: var(--radius);
-  background: #fff;
+/* =========================================================
+   16. Thẻ chuyên đề, trang chuyên đề, album ảnh, lightbox
+   ========================================================= */
+.topic-card {
+  display: flex;
+  flex-direction: column;
+  color: inherit;
+  text-decoration: none;
+  transition: border-color .15s, transform .15s;
+}
+.topic-card:hover, .topic-card:focus-visible { border-color: var(--c-accent); transform: translateY(-2px); }
+.topic-card h3 { color: var(--c-text); }
+.topic-card .topic-loc { font-size: .82rem; color: var(--c-accent); font-weight: 600; margin-bottom: .3rem; }
+.topic-card p { color: var(--c-text-muted); font-size: .93rem; }
+.topic-card .topic-more { margin-top: auto; padding-top: .5rem; font-weight: 600; color: var(--c-primary); font-size: .9rem; }
+
+.breadcrumb { font-size: .88rem; color: var(--c-text-muted); padding-top: 1.2rem; margin-bottom: -.4rem; }
+.breadcrumb a { color: inherit; }
+.topic-en { font-style: italic; color: var(--c-text-muted); margin-top: -.2rem; }
+.topic-hero img { aspect-ratio: 16 / 9; }
+.topic-body p { margin-bottom: .9rem; }
+.topic-nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .6rem; margin-top: 2rem; }
+.q-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .4rem; }
+.q-list a { display: block; padding: .55rem .8rem; border: 1px solid var(--c-border); border-radius: var(--radius-sm); background: var(--c-surface); text-decoration: none; }
+.q-list a:hover { border-color: var(--c-accent); }
+
+.gallery {
+  display: grid;
+  gap: .8rem;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+}
+.gallery-single { grid-template-columns: 1fr; }
+.gallery .figure img { cursor: zoom-in; transition: opacity .15s; }
+.gallery .figure img:hover { opacity: .88; }
+.gallery figcaption { font-size: .8rem; }
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  background: rgba(0, 0, 0, .88);
+}
+.lightbox[hidden] { display: none; }
+.lightbox figure { margin: 0; max-width: min(1200px, 100%); text-align: center; }
+.lightbox img { max-width: 100%; max-height: calc(100svh - 7rem); border-radius: 4px; }
+.lightbox figcaption { color: #eee; font-size: .92rem; margin-top: .6rem; }
+.lb-btn {
+  position: absolute;
+  width: 44px; height: 44px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .15);
+  color: #fff;
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+.lb-btn:hover { background: rgba(255, 255, 255, .3); }
+.lb-close { top: 1rem; right: 1rem; }
+.lb-prev { left: 1rem; top: 50%; transform: translateY(-50%); }
+.lb-next { right: 1rem; top: 50%; transform: translateY(-50%); }
+
+.split-bar { display: flex; height: 12px; border-radius: 999px; overflow: hidden; margin: .4rem 0 1rem; }
+.split-bar span:first-child { background: var(--c-primary); }
+.split-bar span:last-child { background: var(--c-accent); }
+.task-table { width: 100%; border-collapse: collapse; }
+.task-table th, .task-table td { padding: .6rem .7rem; border-bottom: 1px solid var(--c-border); text-align: left; vertical-align: top; }
+.task-table th { font-size: .85rem; color: var(--c-text-muted); }
+.task-table td:last-child { white-space: nowrap; }
+.task-table caption { text-align: left; font-weight: 600; margin-bottom: .5rem; }
+.free-badge {
+  display: inline-block;
+  padding: .15rem .6rem;
+  border-radius: 999px;
+  background: var(--c-success);
+  color: var(--c-surface);
+  font-weight: 700;
+  font-size: .85rem;
 }
 
 /* =========================================================
@@ -804,6 +871,8 @@ img { max-width: 100%; height: auto; }
   .tl-date { min-width: 0; }
   .tl-title { flex-basis: 100%; order: 3; }
   .hero-topics { display: none; }
+  .lb-prev, .lb-next { top: auto; bottom: 1rem; transform: none; }
+  .task-table td:last-child { white-space: normal; }
 }
 @media print {
   .site-header, .site-footer, .chat-form, .side-panel { display: none; }

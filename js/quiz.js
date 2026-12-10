@@ -10,7 +10,7 @@ const SO_CAU = 10;
 const KHOA_DIEM_CAO = "btct-diem-cao-nhat";
 const KY_TU = ["A", "B", "C", "D"];
 
-const quiz = { kho: [], cauHoi: [], viTri: 0, diem: 0, cauSai: [], bangNguon: new Map() };
+const quiz = { kho: [], cauHoi: [], viTri: 0, diem: 0, cauSai: [] };
 
 // Xáo trộn mảng (thuật toán Fisher–Yates), trả về mảng mới
 function xaoTron(mang) {
@@ -96,7 +96,6 @@ function chonDapAn(i) {
     <div class="feedback ${dung ? "ok" : "bad"}">
       <strong class="${dung ? "ok" : "bad"}">${dung ? "✔ Chính xác!" : `✘ Chưa đúng. Đáp án đúng: ${KY_TU[c.dungMoi]}`}</strong>
       <p style="margin:.3rem 0 0">${escapeHTML(c.giai_thich)}</p>
-      <div class="cite">Nguồn:${taoDanhSachNguon(c.nguon, quiz.bangNguon)}</div>
     </div>
     <div class="quiz-actions">
       <button type="button" class="btn" id="tiep">${laCuoi ? "Xem kết quả" : "Câu tiếp theo →"}</button>
@@ -149,9 +148,7 @@ function ketThuc() {
 
 document.addEventListener("DOMContentLoaded", async () => {
   try {
-    const [kho, bangNguon] = await Promise.all([taiJSON("data/quiz.json"), taiDanhMucNguon()]);
-    quiz.kho = kho;
-    quiz.bangNguon = bangNguon;
+    quiz.kho = await taiJSON("data/quiz.json");
     manHinhBatDau();
   } catch (loi) {
     hienLoiTaiDuLieu(khung(), loi);

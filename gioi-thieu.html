@@ -10,6 +10,28 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Noto+Serif:wght@600;700&display=swap">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/common.js"></script>
+  <script>
+    // Sinh thẻ chuyên đề: bấm vào thẻ mở trang chuyen-de.html?id=...
+    document.addEventListener("DOMContentLoaded", async () => {
+      const khung = document.getElementById("ds-chuyen-de");
+      try {
+        const ds = await taiJSON("data/chuyen-de.json");
+        khung.innerHTML = ds.map((cd) => `
+          <a class="card topic-card" href="chuyen-de.html?id=${encodeURIComponent(cd.id)}">
+            <figure class="figure">
+              <img class="anh-nhom" src="${escapeHTML(cd.anh_bia)}" alt="${escapeHTML(cd.ten)}" loading="lazy"
+                   data-ten="${escapeHTML(cd.ten)}" data-file="${escapeHTML(cd.anh_bia)}">
+            </figure>
+            <span class="topic-loc">${escapeHTML(cd.vi_tri)}</span>
+            <h3>${escapeHTML(cd.ten)}</h3>
+            <p>${escapeHTML(cd.tom_tat)}${cd.luu_y ? " <strong>Nội dung nhạy cảm.</strong>" : ""}</p>
+            <span class="topic-more">Xem giới thiệu →</span>
+          </a>`).join("");
+      } catch (loi) {
+        hienLoiTaiDuLieu(khung, loi);
+      }
+    });
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#noi-dung">Bỏ qua đến nội dung chính</a>
@@ -26,8 +48,6 @@
       <div class="notice" role="note">
         <strong>⚠ Cảnh báo nội dung nhạy cảm:</strong> Bảo tàng trưng bày nhiều hình ảnh thương vong, thương tật
         và hậu quả của chất độc da cam (có cả mẫu vật). Phụ huynh nên cân nhắc, đi cùng và giải thích khi cho trẻ nhỏ tham quan.
-        <span class="cite">(Nguồn: <a href="https://www.vietnamairlines.com/hk/vi/plan-book/travel/travel-guide/museum-in-ho-chi-minh" target="_blank" rel="noopener">Cẩm nang Vietnam Airlines</a>,
-        <a href="https://en.wikipedia.org/wiki/War_Remnants_Museum" target="_blank" rel="noopener">Wikipedia</a>)</span>
       </div>
 
       <!-- ===== Lịch sử hình thành ===== -->
@@ -48,22 +68,15 @@
               <em>"Bảo tàng vì Hòa bình"</em>, ra mắt bộ nhận diện thương hiệu với thông điệp
               <em>"Vì yêu thương là chiến thắng"</em>. Bảo tàng hiện lưu giữ <strong>hơn 20.000</strong> tài liệu,
               hiện vật, phim ảnh; riêng năm 2025 đón <strong>hơn 1,4 triệu</strong> lượt khách.</p>
-            <p class="cite">Nguồn:
-              <a href="https://nhandan.vn/ocop/bao-tang-vi-hoa-binh-post906525.html" target="_blank" rel="noopener">Nhân Dân</a>,
-              <a href="https://www.sggp.org.vn/bao-tang-chung-tich-chien-tranh-ky-niem-50-nam-thanh-lap-post811588.html" target="_blank" rel="noopener">SGGP (04/09/2025)</a>,
-              <a href="https://www.sggp.org.vn/bao-tang-chung-tich-chien-tranh-khong-gian-doi-thoai-va-hoa-giai-post811922.html" target="_blank" rel="noopener">SGGP (07/09/2025)</a>,
-              <a href="https://www.sggp.org.vn/bao-tang-chung-tich-chien-tranh-van-hanh-he-thong-ban-ve-truc-tuyen-post838106.html" target="_blank" rel="noopener">SGGP (10/02/2026)</a>,
-              <a href="https://www.vietnamairlines.com/hk/vi/plan-book/travel/travel-guide/museum-in-ho-chi-minh" target="_blank" rel="noopener">Vietnam Airlines</a>.
-            </p>
           </div>
           <div>
             <figure class="figure">
               <img class="anh-nhom" src="assets/img/mat-tien.jpg" alt="Nhóm trước mặt tiền Bảo tàng Chứng tích chiến tranh" data-ten="Mặt tiền bảo tàng" data-file="assets/img/mat-tien.jpg">
-              <figcaption>Mặt tiền bảo tàng hiện nay · Ảnh nhóm chụp</figcaption>
+              <figcaption>Nhóm trước mặt tiền bảo tàng</figcaption>
             </figure>
             <figure class="figure" style="margin-top:1rem">
               <img class="anh-nhom" src="assets/img/pano-lich-su.jpg" alt="Tòa nhà chính của bảo tàng năm 2012" loading="lazy" data-ten="Tòa nhà chính năm 2012" data-file="assets/img/pano-lich-su.jpg">
-              <figcaption>Tòa nhà chính năm 2012 · Ảnh: <a href="https://commons.wikimedia.org/wiki/File:Main_building_of_the_War_Remnants_Museum,_Ho_Chi_Minh_City,_Vietnam_-_20120810-01.jpg" target="_blank" rel="noopener">Smuconlaw</a> / Wikimedia Commons, CC BY-SA 3.0</figcaption>
+              <figcaption>Tòa nhà chính của bảo tàng (ảnh năm 2012)</figcaption>
             </figure>
           </div>
         </div>
@@ -80,80 +93,15 @@
           <p>Gắn với môn Lịch sử Đảng, bảo tàng là nơi lưu giữ chứng tích về cái giá mà dân tộc đã phải trả trong cuộc
             kháng chiến chống Mỹ, cứu nước (1954–1975) dưới sự lãnh đạo của Đảng; qua đó giáo dục truyền thống và khát vọng hòa bình.
             Xem thêm <a href="dong-thoi-gian.html">Dòng thời gian</a>.</p>
-          <p class="cite" style="margin:0">Nguồn:
-            <a href="https://nhandan.vn/ocop/bao-tang-vi-hoa-binh-post906525.html" target="_blank" rel="noopener">Nhân Dân</a>,
-            <a href="https://www.sggp.org.vn/bao-tang-chung-tich-chien-tranh-khong-gian-doi-thoai-va-hoa-giai-post811922.html" target="_blank" rel="noopener">SGGP</a>,
-            Giáo trình Lịch sử Đảng Cộng sản Việt Nam (2021).</p>
         </div>
       </section>
 
-      <!-- ===== Các chuyên đề ===== -->
+      <!-- ===== Các chuyên đề (sinh từ data/chuyen-de.json) ===== -->
       <section class="section" aria-labelledby="cd" style="padding-top:0">
-        <h2 id="cd">Các chuyên đề trưng bày</h2>
-        <p class="muted">Tên các chuyên đề theo nguồn tham khảo; vị trí tầng có thể thay đổi.
-          <span class="todo">TODO: nhóm đối chiếu tên và vị trí chuyên đề khi tham quan thực tế.</span></p>
-        <div class="grid">
-          <article class="card">
-            <figure class="figure"><img class="anh-nhom" src="assets/img/phong-vien-hy-sinh.jpg" alt="Chuyên đề Hồi niệm (Requiem), ảnh năm 2005" loading="lazy" data-ten="Chuyên đề ảnh của các phóng viên đã hy sinh" data-file="assets/img/phong-vien-hy-sinh.jpg"><figcaption>Ảnh năm 2005 · <a href="https://commons.wikimedia.org/wiki/File:HCMC_War_Remnant_Museum-Photo_Exhibit.jpg" target="_blank" rel="noopener">Lerdsuwa</a> / Wikimedia Commons, CC BY-SA 3.0</figcaption></figure>
-            <h3>Ảnh của các phóng viên đã hy sinh</h3>
-            <p>Những bức ảnh do các phóng viên, nhà nhiếp ảnh đã hy sinh trong chiến tranh ghi lại
-              (cẩm nang Vietnam Airlines gọi là chuyên đề "Tưởng niệm").</p>
-          </article>
-          <article class="card">
-            <figure class="figure"><img class="anh-nhom" src="assets/img/chien-tranh-hoa-binh.jpg" alt="Máy ảnh Nikon F của nhà nhiếp ảnh Ishikawa Bunyo" loading="lazy" data-ten="Chuyên đề Việt Nam: Chiến tranh và Hòa bình" data-file="assets/img/chien-tranh-hoa-binh.jpg"><figcaption>Máy ảnh Nikon F của Ishikawa Bunyo (2011) · <a href="https://commons.wikimedia.org/wiki/File:Nikon_F_of_Bunyo_Ishikawa_WAR_REMNANTS_MUSEUM_Bao_Tang_Chung_Tich_Chien_Tranh_%E6%88%A6%E4%BA%89%E8%A8%BC%E8%B7%A1%E5%8D%9A%E7%89%A9%E9%A4%A8%EF%BC%88%E3%83%9B%E3%83%BC%E3%83%81%E3%83%9F%E3%83%B3%EF%BC%89_DSCF9947.JPG" target="_blank" rel="noopener">松岡明芳</a> / Wikimedia Commons, CC BY-SA 3.0</figcaption></figure>
-            <h3>Việt Nam: Chiến tranh và Hòa bình</h3>
-            <p>Một trong các chuyên đề trưng bày thường xuyên; nội dung này cũng từng được đưa đi trưng bày lưu động.</p>
-            <p class="todo">TODO: nhóm bổ sung mô tả sau khi tham quan.</p>
-          </article>
-          <article class="card">
-            <figure class="figure"><img class="anh-nhom" src="assets/img/da-cam.jpg" alt="Lối vào chuyên đề Hậu quả chất độc da cam" loading="lazy" data-ten="Chuyên đề hậu quả chất độc da cam" data-file="assets/img/da-cam.jpg"></figure>
-            <h3>Hậu quả chất độc da cam trong chiến tranh Việt Nam</h3>
-            <p>Hình ảnh, tư liệu, mẫu vật về hậu quả lâu dài của chất độc da cam/dioxin đối với con người.
-              <strong>Nội dung nhạy cảm.</strong></p>
-          </article>
-          <article class="card">
-            <figure class="figure"><img class="anh-nhom" src="assets/img/chuong-cop.jpg" alt="Mô hình chuồng cọp tại bảo tàng" loading="lazy" data-ten="Mô hình chuồng cọp Côn Đảo" data-file="assets/img/chuong-cop.jpg"><figcaption>Mô hình "chuồng cọp" (2013) · <a href="https://commons.wikimedia.org/wiki/File:%27TIGER_CAGES%27,solitary_confinrment_for_prisoners..JPG" target="_blank" rel="noopener">Rudolph.A.Furtado</a> / Wikimedia Commons, CC0</figcaption></figure>
-            <h3>Chế độ nhà tù</h3>
-            <p>Tái hiện chế độ lao tù đối với tù chính trị, với mô hình "chuồng cọp" Côn Đảo và máy chém.</p>
-          </article>
-          <article class="card">
-            <figure class="figure"><img class="anh-nhom" src="assets/img/the-gioi-ung-ho.jpg" alt="Thành viên nhóm tại khu trưng bày Thế giới ủng hộ Việt Nam kháng chiến chống Mỹ" loading="lazy" data-ten="Chuyên đề thế giới ủng hộ Việt Nam kháng chiến" data-file="assets/img/the-gioi-ung-ho.jpg"></figure>
-            <h3>Thế giới ủng hộ Việt Nam kháng chiến</h3>
-            <p>Phong trào của nhân dân tiến bộ khắp năm châu ủng hộ Việt Nam, phản đối chiến tranh (1954–1975).</p>
-          </article>
-          <article class="card">
-            <figure class="figure"><img class="anh-nhom" src="assets/img/chung-tich-toi-ac.jpg" alt="Lối vào chuyên đề Tội ác chiến tranh xâm lược" loading="lazy" data-ten="Chuyên đề chứng tích tội ác chiến tranh" data-file="assets/img/chung-tich-toi-ac.jpg"></figure>
-            <h3>Chứng tích tội ác chiến tranh xâm lược</h3>
-            <p>Hình ảnh, tư liệu, hiện vật về tội ác chiến tranh và mất mát của người dân, trong đó có tư liệu về vụ thảm sát Mỹ Lai.
-              <strong>Nội dung nhạy cảm.</strong></p>
-          </article>
-        </div>
-        <p class="cite" style="margin-top:1rem">Nguồn:
-          <a href="https://www.vietnamairlines.com/hk/vi/plan-book/travel/travel-guide/museum-in-ho-chi-minh" target="_blank" rel="noopener">Vietnam Airlines</a>,
-          <a href="https://nhandan.vn/ocop/bao-tang-vi-hoa-binh-post906525.html" target="_blank" rel="noopener">Nhân Dân</a>,
-          <a href="https://en.wikipedia.org/wiki/War_Remnants_Museum" target="_blank" rel="noopener">Wikipedia</a>.</p>
-      </section>
-
-      <!-- ===== Ngoài trời ===== -->
-      <section class="section" aria-labelledby="nt" style="padding-top:0">
-        <h2 id="nt">Khu trưng bày ngoài trời</h2>
-        <div class="two-col">
-          <div>
-            <p>Sân bảo tàng trưng bày khí tài quân sự thời chiến. Theo Wikipedia, hiện vật gồm:</p>
-            <ul>
-              <li>Trực thăng UH-1 "Huey";</li>
-              <li>Máy bay F-5A, A-1 Skyraider, A-37;</li>
-              <li>Xe tăng M48 Patton;</li>
-              <li>Bom BLU-82 và một số loại pháo.</li>
-            </ul>
-            <p>Mô hình "chuồng cọp" và máy chém thuộc chuyên đề Chế độ nhà tù.</p>
-            <p class="todo">TODO: nhóm đối chiếu danh sách hiện vật ngoài trời khi tham quan.</p>
-            <p class="cite">Nguồn: <a href="https://en.wikipedia.org/wiki/War_Remnants_Museum" target="_blank" rel="noopener">Wikipedia – War Remnants Museum</a>.</p>
-          </div>
-          <div class="grid" style="grid-template-columns:1fr 1fr">
-            <figure class="figure"><img class="anh-nhom" src="assets/img/ngoai-troi-may-bay.jpg" alt="Máy bay chiến đấu F-5 trưng bày ngoài trời" loading="lazy" data-ten="Máy bay trưng bày ngoài trời" data-file="assets/img/ngoai-troi-may-bay.jpg"><figcaption>Máy bay F-5 · Ảnh nhóm chụp</figcaption></figure>
-            <figure class="figure"><img class="anh-nhom" src="assets/img/ngoai-troi-xe-tang.jpg" alt="Thành viên nhóm bên khẩu pháo trưng bày ngoài trời" loading="lazy" data-ten="Xe tăng, pháo trưng bày ngoài trời" data-file="assets/img/ngoai-troi-xe-tang.jpg"><figcaption>Pháo · Ảnh nhóm chụp</figcaption></figure>
-          </div>
+        <h2 id="cd">Các chuyên đề và khu trưng bày</h2>
+        <p class="muted">Tên và vị trí theo bảng lộ trình tham quan đặt tại bảo tàng. Bấm vào từng chuyên đề để xem giới thiệu chi tiết và ảnh nhóm chụp.</p>
+        <div class="grid" id="ds-chuyen-de">
+          <p class="muted">Đang tải danh sách chuyên đề…</p>
         </div>
       </section>
 

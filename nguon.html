@@ -19,11 +19,10 @@
     <div class="container">
       <div class="page-header">
         <h1>Nguồn tham khảo</h1>
-        <p>Toàn bộ nội dung trên website được tổng hợp từ các nguồn dưới đây. Mỗi câu trả lời, mốc thời gian
-          và câu trắc nghiệm đều ghi rõ nguồn tương ứng.</p>
+        <p>Toàn bộ nội dung trên website (hỏi đáp, giới thiệu, chuyên đề, dòng thời gian, trắc nghiệm, tham quan)
+          được tổng hợp từ các tài liệu dưới đây. Đây là nơi duy nhất trên website ghi nguồn.</p>
       </div>
       <div id="sources"></div>
-      <p class="todo">TODO: nhóm bổ sung ghi chép, ảnh tư liệu khi tham quan thực tế và các nguồn đã đối chiếu thêm.</p>
     </div>
   </main>
 
@@ -32,7 +31,7 @@
   <script>
     /* Hiển thị danh sách nguồn từ data/sources.json, nhóm theo loại, trình bày kiểu trích dẫn:
        Tác giả (năm). Tên tài liệu. Nơi đăng. Ngày. Link. */
-    const THU_TU_LOAI = ["Giáo trình", "Trang chính thức", "Báo chí", "Khác"];
+    const THU_TU_LOAI = ["Giáo trình", "Trang chính thức", "Báo chí", "Tư liệu tại bảo tàng", "Khác"];
 
     document.addEventListener("DOMContentLoaded", async () => {
       const viTri = document.getElementById("sources");
@@ -58,23 +57,22 @@
             </section>`;
         }).join("");
 
-        // Nguồn ảnh: ảnh không do nhóm chụp (lấy từ data/anh.json, trường nguon_anh)
-        const anhMang = (await taiJSON("data/anh.json")).filter((a) => a.nguon_anh);
-        if (anhMang.length) {
-          viTri.insertAdjacentHTML("beforeend", `
-            <section class="source-group" aria-labelledby="nguon-anh">
-              <h2 id="nguon-anh">Nguồn ảnh</h2>
-              <p class="muted">Phần lớn ảnh trên website do nhóm chụp khi tham quan. Các ảnh dưới đây lấy từ Wikimedia Commons, dùng theo giấy phép tự do ghi bên cạnh.</p>
-              <ol class="source-list">
-                ${anhMang.map((a) => `
-                  <li>
-                    <span class="src-title">${escapeHTML(a.chu_thich || a.tieu_de)}</span>.
-                    Tác giả: ${escapeHTML(a.nguon_anh.tac_gia)}. ${escapeHTML(a.nguon_anh.noi_dang || "")}, giấy phép ${escapeHTML(a.nguon_anh.giay_phep)}.
-                    <div class="src-url"><a href="${escapeHTML(a.nguon_anh.url)}" target="_blank" rel="noopener">${escapeHTML(a.nguon_anh.url)}</a></div>
-                  </li>`).join("")}
-              </ol>
-            </section>`);
-        }
+        // Nguồn ảnh: ảnh không do nhóm chụp (data/nguon-anh.json)
+        const anhMang = await taiJSON("data/nguon-anh.json");
+        viTri.insertAdjacentHTML("beforeend", `
+          <section class="source-group" aria-labelledby="nguon-anh">
+            <h2 id="nguon-anh">Nguồn ảnh</h2>
+            <p class="muted">Phần lớn ảnh trên website (toàn bộ album ở trang Tham quan, ảnh các chuyên đề) do nhóm tự chụp khi tham quan bảo tàng.
+              ${anhMang.length} ảnh dưới đây lấy từ Wikimedia Commons, dùng theo giấy phép tự do ghi kèm.</p>
+            <ol class="source-list">
+              ${anhMang.map((a) => `
+                <li>
+                  <span class="src-title">${escapeHTML(a.mo_ta)}</span>.
+                  Tác giả: ${escapeHTML(a.tac_gia)}. Wikimedia Commons, giấy phép ${escapeHTML(a.giay_phep)}.
+                  <div class="src-url"><a href="${escapeHTML(a.url)}" target="_blank" rel="noopener">${escapeHTML(a.url)}</a></div>
+                </li>`).join("")}
+            </ol>
+          </section>`);
       } catch (loi) {
         hienLoiTaiDuLieu(viTri, loi);
       }

@@ -3,6 +3,7 @@
      node tools/kiem-tra-du-lieu.js
    - Kiểm tra mọi mã nguồn, mã ảnh, câu liên quan đều tồn tại
    - Kiểm tra đáp án trắc nghiệm hợp lệ
+   - Kiểm tra file ảnh của album, chuyên đề, dòng thời gian, nguồn ảnh có tồn tại
    - Sinh lại file assets/img/DANH-SACH-ANH.md (danh sách ảnh cần chụp)
    ========================================================= */
 const fs = require("fs");
@@ -16,6 +17,10 @@ const anh = doc("data/anh.json");
 const qa = doc("data/qa.json");
 const quiz = doc("data/quiz.json");
 const timeline = doc("data/timeline.json");
+const album = doc("data/album.json");
+const chuyenDe = doc("data/chuyen-de.json");
+const nguonAnh = doc("data/nguon-anh.json");
+const coFile = (f) => fs.existsSync(path.join(goc, f));
 
 const maNguon = new Set(nguon.map((n) => n.id));
 const maAnh = new Set(anh.map((a) => a.id));
@@ -48,14 +53,29 @@ timeline.forEach((t) => {
   if (!["dang", "bao-tang"].includes(t.loai)) loi.push(`Mốc ${t.ngay}: loai không hợp lệ`);
   if (t.anh && !maAnh.has(t.anh)) loi.push(`Mốc ${t.ngay}: ảnh không tồn tại "${t.anh}"`);
   (t.nguon || []).forEach((n) => { if (!maNguon.has(n)) loi.push(`Mốc ${t.ngay}: nguồn không tồn tại "${n}"`); });
+  if (t.hinh && !coFile(t.hinh)) loi.push(`Mốc ${t.ngay}: thiếu file ảnh ${t.hinh}`);
 });
+
+// Album ảnh nhóm chụp và chuyên đề
+const maCD = new Set(chuyenDe.map((c) => c.id));
+album.forEach((a) => {
+  if (!coFile(a.file)) loi.push(`Album: thiếu file ${a.file}`);
+  if (a.chuyen_de && !maCD.has(a.chuyen_de)) loi.push(`Album ${a.file}: chuyên đề không tồn tại "${a.chuyen_de}"`);
+});
+chuyenDe.forEach((c) => {
+  [c.anh_bia, ...(c.anh_them || []).map((a) => a.file)].forEach((f) => {
+    if (!coFile(f)) loi.push(`Chuyên đề ${c.id}: thiếu file ${f}`);
+  });
+  (c.cau_hoi || []).forEach((q) => { if (!maQA.has(q)) loi.push(`Chuyên đề ${c.id}: câu hỏi không tồn tại "${q}"`); });
+});
+nguonAnh.forEach((a) => { if (!coFile(a.file)) loi.push(`Nguồn ảnh: thiếu file ${a.file}`); });
 
 // Thống kê
 const theoChuDe = {};
 qa.forEach((q) => { theoChuDe[q.chu_de] = (theoChuDe[q.chu_de] || 0) + 1; });
 console.log(`Q&A: ${qa.length} câu`, theoChuDe);
 console.log(`Trắc nghiệm: ${quiz.length} câu · Dòng thời gian: ${timeline.length} mốc · Nguồn: ${nguon.length} · Ảnh: ${anh.length}`);
-console.log(`Câu Q&A còn TODO: ${qa.filter((q) => q.ghi_chu).length}`);
+console.log(`Album: ${album.length} ảnh · Chuyên đề: ${chuyenDe.length} · Ảnh lấy từ mạng: ${nguonAnh.length}`);
 
 // ---------- Sinh danh sách ảnh cần chụp ----------
 // Ảnh dùng ở trang Giới thiệu / Nhóm / Tham quan (khai báo cố định tại đây)

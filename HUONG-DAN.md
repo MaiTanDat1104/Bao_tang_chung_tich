@@ -8,18 +8,19 @@
 
 > Không mở file bằng cách bấm đúp (`file://...`). Trình duyệt sẽ chặn việc đọc file JSON và web báo "Không tải được dữ liệu".
 
-## 2. Việc nhóm cần làm trước khi nộp
+## 2. Sửa nội dung thường gặp
 
-| Việc | Sửa ở đâu |
+| Muốn sửa | Sửa ở đâu |
 |---|---|
-| Chụp ảnh khi tham quan | Xem danh sách ở [assets/img/DANH-SACH-ANH.md](assets/img/DANH-SACH-ANH.md). Đổi tên ảnh đúng như danh sách rồi chép vào `assets/img/`, web sẽ tự hiện ảnh |
-| Dán link Google Form | `gop-y.html`, biến `GOOGLE_FORM_URL` ở đầu file |
-| Phân công thành viên, lý do chọn đề tài, ngày tham quan | `nhom.html` (tìm chữ `TODO`) |
-| Kiểm tra giá vé, giờ mở cửa | `tham-quan.html` và các câu `tq-02`, `tq-03`, `tq-04` trong `data/qa.json` |
-| Rà soát các câu có `"ghi_chu": "TODO..."` | `data/qa.json`. Kiểm tra xong thì xóa dòng `ghi_chu`, khi đó ghi chú cũng biến mất trên web |
-| Đối chiếu phần Lịch sử Đảng với giáo trình | Các câu `dg-01` … `dg-13`, `data/timeline.json`, `data/quiz.json` |
+| Chuyên đề (trang Giới thiệu và trang chi tiết `chuyen-de.html?id=...`) | `data/chuyen-de.json` |
+| Album ảnh nhóm chụp (trang Tham quan, ảnh trong từng chuyên đề) | `data/album.json`, ảnh nằm ở `assets/img/album/`. Trường `chuyen_de` cho biết ảnh thuộc chuyên đề nào, để trống nếu là ảnh chung |
+| Các mốc dòng thời gian và ảnh minh họa | `data/timeline.json` (trường `hinh`, `hinh_chu_thich`), ảnh nằm ở `assets/img/dong-thoi-gian/` |
+| Danh sách nguồn tham khảo | `data/sources.json` |
+| Ghi công ảnh lấy từ mạng | `data/nguon-anh.json` (chỉ hiển thị ở trang Nguồn) |
+| Phân công thành viên | `nhom.html` |
+| Giờ mở cửa, lưu ý tham quan | `tham-quan.html` và các câu `tq-02` … `tq-07` trong `data/qa.json` |
 
-Mẹo: trong VSCode, bấm `Ctrl+Shift+F` và tìm `TODO` để thấy mọi chỗ cần bổ sung.
+Nguồn chỉ hiển thị ở trang **Nguồn**. Các trang khác không ghi nguồn, nhưng mỗi câu hỏi đáp, mốc thời gian và câu trắc nghiệm vẫn giữ trường `nguon` trong dữ liệu để dễ đối chiếu.
 
 ## 3. Thêm hoặc sửa câu hỏi – trả lời
 
@@ -34,7 +35,7 @@ Mỗi câu trong `data/qa.json` có các trường sau:
 Sau khi sửa dữ liệu, nếu máy có cài Node.js thì chạy hai lệnh sau:
 
 ```bash
-node tools/kiem-tra-du-lieu.js     # kiểm tra mã nguồn, mã ảnh, câu liên quan và sinh lại danh sách ảnh
+node tools/kiem-tra-du-lieu.js     # kiểm tra mã nguồn, mã ảnh, câu liên quan, file ảnh album/chuyên đề/dòng thời gian
 node tools/kiem-thu-hoi-dap.js     # thử 37 câu hỏi mẫu (có dấu, không dấu, viết tắt, sai chính tả)
 ```
 

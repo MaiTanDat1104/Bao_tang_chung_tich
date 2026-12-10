@@ -16,8 +16,7 @@
     "ten": "Website chính thức Bảo tàng Chứng tích chiến tranh",
     "noi_dang": "baotangchungtichchientranh.vn",
     "nam": "",
-    "url": "https://baotangchungtichchientranh.vn",
-    "ghi_chu": "TODO: nhóm truy cập, đối chiếu giờ mở cửa, giá vé, tên chuyên đề."
+    "url": "https://baotangchungtichchientranh.vn"
   },
   {
     "id": "ve-truc-tuyen",
@@ -88,5 +87,42 @@
     "nam": "",
     "url": "https://en.wikipedia.org/wiki/War_Remnants_Museum",
     "ghi_chu": "Bách khoa mở, chỉ dùng để đối chiếu; ưu tiên nguồn báo chí và giáo trình."
+  },
+  {
+    "id": "tuoitre-mien-ve",
+    "loai": "Báo chí",
+    "tac_gia": "Báo Tuổi Trẻ",
+    "ten": "TP.HCM miễn vé tham quan bảo tàng cho học sinh, sinh viên từ 1-10",
+    "noi_dang": "Báo Tuổi Trẻ (tuoitre.vn)",
+    "nam": "2026",
+    "url": "https://tuoitre.vn/tphcm-mien-ve-tham-quan-bao-tang-cho-hoc-sinh-sinh-vien-tu-1-10-10026092923520327.htm"
+  },
+  {
+    "id": "qdnd-mien-ve",
+    "loai": "Báo chí",
+    "tac_gia": "Báo Quân đội nhân dân",
+    "ten": "TP Hồ Chí Minh miễn phí vé tham quan bảo tàng cho học sinh, sinh viên",
+    "noi_dang": "Báo Quân đội nhân dân (qdnd.vn)",
+    "nam": "2026",
+    "url": "https://www.qdnd.vn/van-hoa/doi-song/tp-ho-chi-minh-mien-phi-ve-tham-quan-bao-tang-cho-hoc-sinh-sinh-vien-1058966"
+  },
+  {
+    "id": "voh-mien-ve",
+    "loai": "Báo chí",
+    "tac_gia": "Đài Tiếng nói Nhân dân TP.HCM (VOH)",
+    "ten": "TP.HCM miễn phí vé bảo tàng cho học sinh, sinh viên từ ngày 1/10",
+    "noi_dang": "VOH (voh.com.vn)",
+    "nam": "2026",
+    "url": "https://voh.com.vn/giao-duc/tphcm-mien-phi-ve-bao-tang-cho-hoc-sinh-sinh-vien-tu-ngay-1-10-671113.html"
+  },
+  {
+    "id": "tham-quan-thuc-te",
+    "loai": "Tư liệu tại bảo tàng",
+    "tac_gia": "Nhóm thực hiện",
+    "ten": "Bảng lộ trình tham quan, sơ đồ các tầng và bảng giới thiệu chuyên đề tại bảo tàng",
+    "noi_dang": "Nhóm chụp lại khi tham quan Bảo tàng Chứng tích chiến tranh",
+    "nam": "2026",
+    "url": "",
+    "ghi_chu": "Dùng để đối chiếu tên, vị trí các chuyên đề và nội dung trang Giới thiệu."
   }
 ]

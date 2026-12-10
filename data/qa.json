@@ -218,8 +218,7 @@
       "ls-07",
       "ls-10"
     ],
-    "anh": "mat-tien",
-    "ghi_chu": "TODO: nhóm kiểm tra thông điệp gắn với dịp 50 năm thành lập bảo tàng hay 50 năm Giải phóng miền Nam."
+    "anh": "mat-tien"
   },
   {
     "id": "ls-09",
@@ -316,15 +315,14 @@
       "travellers choice",
       "best of the best"
     ],
-    "tra_loi": "Theo Báo SGGP, bảo tàng được Tripadvisor trao danh hiệu \"Travellers' Choice Best of the Best\" năm 2024, thuộc nhóm 1% điểm đến tốt nhất toàn cầu và là đại diện duy nhất của Việt Nam.",
+    "tra_loi": "Theo Báo SGGP, bảo tàng được Tripadvisor trao danh hiệu \"Travellers' Choice Best of the Best\", thuộc nhóm 1% điểm đến tốt nhất toàn cầu và là đại diện duy nhất của Việt Nam.",
     "nguon": [
       "sggp-50nam"
     ],
     "lien_quan": [
       "ls-11"
     ],
-    "anh": "khach-tham-quan",
-    "ghi_chu": "TODO: hai bài SGGP ghi năm khác nhau (2023/2024) cho danh hiệu top 1%; nhóm kiểm tra lại."
+    "anh": "khach-tham-quan"
   },
   {
     "id": "tb-01",
@@ -343,8 +341,9 @@
       "những gì",
       "tầng"
     ],
-    "tra_loi": "Các chuyên đề trưng bày thường xuyên gồm:\n• Ảnh của các phóng viên đã hy sinh trong chiến tranh;\n• \"Việt Nam: Chiến tranh và Hòa bình\";\n• Hậu quả chất độc da cam trong chiến tranh Việt Nam;\n• Chế độ nhà tù (có mô hình \"chuồng cọp\" Côn Đảo);\n• Phong trào thế giới ủng hộ Việt Nam kháng chiến;\n• Chứng tích tội ác chiến tranh xâm lược.\nNgoài ra còn khu trưng bày khí tài quân sự ngoài trời và các chuyên đề tạm thời.",
+    "tra_loi": "Theo bảng lộ trình tham quan tại bảo tàng, các chuyên đề và khu trưng bày chính gồm:\n• Tầng trệt: \"Thế giới ủng hộ Việt Nam kháng chiến chống Mỹ (1954–1975)\";\n• Lầu 1: \"Tội ác chiến tranh xâm lược\" và \"Hậu quả chất độc da cam trong chiến tranh xâm lược của Mỹ ở Việt Nam\";\n• Lầu 2: \"Hồi niệm\" (ảnh của các phóng viên chiến trường đã hy sinh), \"Chất độc da cam trong chiến tranh ở Việt Nam\" (ảnh của Goro Nakamura), \"Việt Nam – Chiến tranh và Hòa bình\" (ảnh của Ishikawa Bunyo) và \"Những sự thật lịch sử\";\n• Khu 11: \"Chế độ lao tù trong chiến tranh xâm lược Việt Nam (1954–1975)\", có mô hình \"chuồng cọp\" Côn Đảo và máy chém;\n• Khu 12: trưng bày khí tài quân sự ngoài trời.\nNgoài ra còn các chuyên đề trưng bày ngắn hạn, tạm thời.",
     "nguon": [
+      "tham-quan-thuc-te",
       "vna-cam-nang",
       "nhandan-hoa-binh"
     ],
@@ -353,8 +352,7 @@
       "tb-06",
       "dc-01"
     ],
-    "anh": "so-do-tang",
-    "ghi_chu": "TODO: nhóm đối chiếu tên chính xác của từng chuyên đề khi tham quan."
+    "anh": "so-do-tang"
   },
   {
     "id": "tb-02",
@@ -373,16 +371,16 @@
       "hy sinh",
       "ảnh"
     ],
-    "tra_loi": "Đây là chuyên đề trưng bày những bức ảnh do các phóng viên, nhà nhiếp ảnh đã hy sinh trong chiến tranh chụp lại. Cẩm nang của Vietnam Airlines gọi chuyên đề này là \"Tưởng niệm\".",
+    "tra_loi": "Chuyên đề \"Hồi niệm\" (Requiem) ở lầu 2 trưng bày bộ sưu tập ảnh của các phóng viên chiến trường đã hy sinh trong chiến tranh Đông Dương. Những bức ảnh do chính họ chụp cho thấy hiện thực khốc liệt của chiến tranh qua ống kính của những người đã trả giá bằng sinh mạng để ghi lại sự thật.",
     "nguon": [
+      "tham-quan-thuc-te",
       "vna-cam-nang"
     ],
     "lien_quan": [
       "tb-01",
       "tb-03"
     ],
-    "anh": "phong-vien-hy-sinh",
-    "ghi_chu": "TODO: đặc tả ghi \"Hồi niệm\", nguồn VNA ghi \"Tưởng niệm\"; nhóm ghi lại tên đúng khi tham quan."
+    "anh": "phong-vien-hy-sinh"
   },
   {
     "id": "tb-03",
@@ -397,16 +395,16 @@
       "việt nam",
       "chuyên đề"
     ],
-    "tra_loi": "\"Việt Nam: Chiến tranh và Hòa bình\" là một trong các chuyên đề trưng bày thường xuyên của bảo tàng. Bảo tàng cũng từng đưa nội dung \"Việt Nam – Chiến tranh và Hòa bình\" đi trưng bày lưu động.",
+    "tra_loi": "\"Việt Nam – Chiến tranh và Hòa bình\" là chuyên đề ở lầu 2, trưng bày bộ sưu tập ảnh tư liệu của nhà nhiếp ảnh Nhật Bản Ishikawa Bunyo về chiến tranh và cuộc sống của người dân Việt Nam. Bảo tàng cũng từng đưa nội dung này đi trưng bày lưu động.",
     "nguon": [
+      "tham-quan-thuc-te",
       "vna-cam-nang"
     ],
     "lien_quan": [
       "tb-01",
       "dg-12"
     ],
-    "anh": "chien-tranh-hoa-binh",
-    "ghi_chu": "TODO: nhóm bổ sung mô tả nội dung chi tiết sau khi tham quan."
+    "anh": "chien-tranh-hoa-binh"
   },
   {
     "id": "tb-04",
@@ -479,8 +477,9 @@
       "khí tài",
       "sân"
     ],
-    "tra_loi": "Sân bảo tàng trưng bày khí tài quân sự thời chiến, theo Wikipedia gồm: trực thăng UH-1 \"Huey\", máy bay F-5A, A-1 Skyraider, A-37, xe tăng M48 Patton và bom BLU-82, cùng một số loại pháo.",
+    "tra_loi": "Sân bảo tàng (khu 12) trưng bày khí tài quân sự thời chiến: trực thăng UH-1 \"Huey\", máy bay F-5A, A-1 Skyraider, A-37, xe tăng M48 Patton, bom địa chấn BLU-82B, cùng một số loại pháo và xe quân sự. Mỗi hiện vật có bảng chú thích song ngữ Việt – Anh.",
     "nguon": [
+      "tham-quan-thuc-te",
       "wiki-wrm",
       "nhandan-hoa-binh"
     ],
@@ -488,8 +487,7 @@
       "tb-01",
       "tb-07"
     ],
-    "anh": "ngoai-troi-may-bay",
-    "ghi_chu": "TODO: nhóm đối chiếu danh sách hiện vật ngoài trời khi tham quan."
+    "anh": "ngoai-troi-may-bay"
   },
   {
     "id": "tb-07",
@@ -711,8 +709,7 @@
       "dc-02",
       "tq-07"
     ],
-    "anh": "da-cam",
-    "ghi_chu": "TODO: nhóm hỏi quy định chụp ảnh của bảo tàng khi tham quan."
+    "anh": "da-cam"
   },
   {
     "id": "dc-05",
@@ -809,14 +806,14 @@
     ],
     "tra_loi": "Theo Wikipedia, chiếc máy chém trưng bày tại bảo tàng từng được chính quyền thực dân Pháp và sau đó là chính quyền Sài Gòn sử dụng; lần sử dụng cuối cùng là năm 1960.",
     "nguon": [
+      "tham-quan-thuc-te",
       "wiki-wrm"
     ],
     "lien_quan": [
       "nt-01",
       "dg-03"
     ],
-    "anh": "may-chem",
-    "ghi_chu": "TODO: nhóm chụp bảng chú thích tại bảo tàng để đối chiếu."
+    "anh": "may-chem"
   },
   {
     "id": "nt-04",
@@ -829,19 +826,18 @@
     "tu_khoa": [
       "vị trí khu nhà tù",
       "tầng mấy",
-      "tầng 1",
+      "khu 11",
       "nhà tù nằm"
     ],
-    "tra_loi": "Theo cẩm nang Vietnam Airlines, mô hình nhà tù được trưng bày ở tầng 1 của bảo tàng.",
+    "tra_loi": "Theo sơ đồ tại bảo tàng, khu \"Chế độ lao tù trong chiến tranh xâm lược Việt Nam (1954–1975)\" là khu số 11, nằm ở dãy nhà bên trái sân, tách khỏi tòa nhà chính. Tại đây có mô hình \"chuồng cọp\" Côn Đảo, máy chém và nhiều tư liệu về điều kiện giam giữ, tra tấn.",
     "nguon": [
-      "vna-cam-nang"
+      "tham-quan-thuc-te"
     ],
     "lien_quan": [
       "nt-01",
       "tb-01"
     ],
-    "anh": "so-do-tang",
-    "ghi_chu": "TODO: nhóm xác nhận vị trí thực tế khi tham quan."
+    "anh": "so-do-tang"
   },
   {
     "id": "nt-05",
@@ -869,8 +865,7 @@
       "dg-03",
       "nt-02"
     ],
-    "anh": "chuong-cop",
-    "ghi_chu": "TODO: nhóm đối chiếu với giáo trình trước khi nộp."
+    "anh": "chuong-cop"
   },
   {
     "id": "tq-01",
@@ -919,7 +914,7 @@
       "cuối tuần",
       "hằng ngày"
     ],
-    "tra_loi": "Bảo tàng mở cửa từ 7:30 đến 17:30 hằng ngày; quầy vé đóng lúc 17:00. Thông tin giờ mở cửa có thể thay đổi, vui lòng kiểm tra trang chính thức của bảo tàng.",
+    "tra_loi": "Bảo tàng mở cửa từ 7:30 đến 17:30 tất cả các ngày trong tuần; quầy vé đóng lúc 17:00.",
     "nguon": [
       "sggp-ve-online",
       "vna-cam-nang",
@@ -929,8 +924,7 @@
       "tq-03",
       "tq-05"
     ],
-    "anh": "bien-so-nha",
-    "ghi_chu": "TODO: nhóm kiểm tra giờ mở cửa hiện hành."
+    "anh": "bien-so-nha"
   },
   {
     "id": "tq-03",
@@ -946,19 +940,19 @@
       "vé",
       "bao nhiêu tiền",
       "phí",
-      "40.000"
+      "60.000"
     ],
-    "tra_loi": "Theo các nguồn đầu năm 2026, giá vé là 40.000 đồng/người/lượt. Tháng 8/2026 TP.HCM ban hành nghị quyết phí mới nên giá vé có thể đã thay đổi — vui lòng kiểm tra trang chính thức của bảo tàng.",
+    "tra_loi": "Giá vé phổ thông là 60.000 đồng/người/lượt. Từ ngày 1/10/2026, học sinh, sinh viên được miễn vé (mang theo căn cước công dân và thẻ học sinh, sinh viên); có thể mua hoặc đăng ký vé trực tuyến tại ticket.baotangchungtichchientranh.vn.",
     "nguon": [
-      "sggp-ve-online",
-      "vna-cam-nang",
-      "trang-chinh-thuc"
+      "tuoitre-mien-ve",
+      "qdnd-mien-ve",
+      "voh-mien-ve",
+      "sggp-ve-online"
     ],
     "lien_quan": [
       "tq-04",
       "tq-05"
-    ],
-    "ghi_chu": "TODO: nhóm kiểm tra giá vé hiện hành."
+    ]
   },
   {
     "id": "tq-04",
@@ -976,18 +970,20 @@
       "học sinh",
       "trẻ em",
       "khuyết tật",
-      "ưu đãi"
+      "ưu đãi",
+      "miễn phí",
+      "miễn vé"
     ],
-    "tra_loi": "Theo các nguồn đầu năm 2026: miễn vé cho trẻ em dưới 6 tuổi, người khuyết tật, người có hoàn cảnh khó khăn; giảm 50% cho học sinh, sinh viên và một số đối tượng ưu tiên khác. Chính sách có thể thay đổi, vui lòng kiểm tra trang chính thức.",
+    "tra_loi": "Từ ngày 1/10/2026, học sinh, sinh viên được miễn vé tham quan các bảo tàng công lập của TP.HCM, trong đó có Bảo tàng Chứng tích chiến tranh; khi đến cần mang căn cước công dân và thẻ học sinh, sinh viên, có thể đăng ký vé miễn phí trực tuyến trước. Ngoài ra, trẻ em, người khuyết tật đặc biệt nặng, người thuộc hộ nghèo, hộ cận nghèo được miễn vé; người cao tuổi, người có công với cách mạng và một số đối tượng ưu tiên khác được giảm 50%.",
     "nguon": [
-      "sggp-ve-online",
-      "vna-cam-nang"
+      "tuoitre-mien-ve",
+      "qdnd-mien-ve",
+      "voh-mien-ve"
     ],
     "lien_quan": [
       "tq-03",
       "tq-05"
-    ],
-    "ghi_chu": "TODO: nhóm kiểm tra chính sách miễn giảm hiện hành."
+    ]
   },
   {
     "id": "tq-05",
@@ -1038,8 +1034,7 @@
     "lien_quan": [
       "tq-01"
     ],
-    "anh": "mat-tien",
-    "ghi_chu": "TODO: nhóm bổ sung thời gian đi bộ và các điểm lân cận khác (có nguồn)."
+    "anh": "mat-tien"
   },
   {
     "id": "tq-07",
@@ -1057,17 +1052,19 @@
       "chuẩn bị",
       "nội quy"
     ],
-    "tra_loi": "Khi tham quan nên: mặc trang phục lịch sự; giữ trật tự, nói nhỏ; tôn trọng các khu trưng bày về nạn nhân chiến tranh; lưu ý các khu có hình ảnh nhạy cảm (chất độc da cam, tội ác chiến tranh) nếu đi cùng trẻ nhỏ; nên mua vé trực tuyến để tránh xếp hàng.",
+    "tra_loi": "Khi tham quan nên: mặc trang phục lịch sự; giữ trật tự, nói nhỏ; tôn trọng các khu trưng bày về nạn nhân chiến tranh, hạn chế chụp cận hình ảnh nạn nhân và mẫu vật; lưu ý các khu có hình ảnh nhạy cảm (chất độc da cam, tội ác chiến tranh) nếu đi cùng trẻ nhỏ; không chạm vào hiện vật. Học sinh, sinh viên nhớ mang căn cước công dân và thẻ học sinh, sinh viên để được miễn vé.",
     "nguon": [
       "vna-cam-nang",
-      "sggp-ve-online"
+      "sggp-ve-online",
+      "tuoitre-mien-ve",
+      "qdnd-mien-ve",
+      "voh-mien-ve"
     ],
     "lien_quan": [
       "dc-02",
       "tq-05"
     ],
-    "anh": "khach-tham-quan",
-    "ghi_chu": "TODO: nhóm chụp nội quy bảo tàng để bổ sung."
+    "anh": "khach-tham-quan"
   },
   {
     "id": "dg-01",
@@ -1330,8 +1327,7 @@
       "dg-09",
       "tb-04"
     ],
-    "anh": "chien-tranh-hoa-binh",
-    "ghi_chu": "TODO: nhóm đối chiếu nguyên văn giáo trình."
+    "anh": "chien-tranh-hoa-binh"
   },
   {
     "id": "dg-11",
@@ -1355,8 +1351,7 @@
       "dg-10",
       "dg-12"
     ],
-    "anh": "chien-tranh-hoa-binh",
-    "ghi_chu": "TODO: nhóm đối chiếu nguyên văn giáo trình (cách diễn đạt các bài học)."
+    "anh": "chien-tranh-hoa-binh"
   },
   {
     "id": "dg-12",

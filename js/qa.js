@@ -229,7 +229,7 @@ if (typeof document !== "undefined") {
   const SO_LICH_SU_TOI_DA = 20;
   const THU_TU_CHU_DE = ["Lịch sử hình thành", "Trưng bày", "Chất độc da cam", "Nhà tù", "Tham quan", "Lịch sử Đảng"];
 
-  const trangThai = { dsQA: [], bangQA: new Map(), chiMuc: null, bangAnh: new Map(), bangNguon: new Map() };
+  const trangThai = { dsQA: [], bangQA: new Map(), chiMuc: null, bangAnh: new Map() };
 
   const $ = (id) => document.getElementById(id);
 
@@ -249,7 +249,7 @@ if (typeof document !== "undefined") {
     return `<button type="button" class="${lop}" data-hoi-id="${qa.id}">${escapeHTML(qa.cau_hoi)}</button>`;
   }
 
-  // Hiển thị một câu trả lời đầy đủ: chủ đề, nội dung, ảnh, nguồn, câu liên quan
+  // Hiển thị một câu trả lời đầy đủ: chủ đề, nội dung, ảnh, câu liên quan (nguồn xem ở trang Nguồn)
   function hienCauTraLoi(qa) {
     const lienQuan = (qa.lien_quan || [])
       .map((id) => trangThai.bangQA.get(id)).filter(Boolean).slice(0, 3);
@@ -259,8 +259,6 @@ if (typeof document !== "undefined") {
       <p class="msg-q">${escapeHTML(qa.cau_hoi)}</p>
       <p class="msg-text">${escapeHTML(qa.tra_loi)}</p>
       ${anh ? taoHTMLAnh(anh) : ""}
-      <div class="msg-meta"><strong>Nguồn:</strong>${taoDanhSachNguon(qa.nguon, trangThai.bangNguon)}</div>
-      ${qa.ghi_chu ? `<p class="msg-note">${escapeHTML(qa.ghi_chu)}</p>` : ""}
       ${lienQuan.length ? `<div class="msg-meta"><strong>Câu hỏi liên quan:</strong></div>
         <div class="msg-related">${lienQuan.map((q) => nutCauHoi(q)).join("")}</div>` : ""}`;
     themTinNhan(html, false);
@@ -271,10 +269,10 @@ if (typeof document !== "undefined") {
     const ganNhat = ketQua.filter((k) => k.diem > 0.05).slice(0, 3);
     const html = `
       <p class="msg-text">Xin lỗi, hiện chưa có thông tin cho câu hỏi này trong kho dữ liệu của nhóm.
-Website chỉ trả lời dựa trên các nguồn đã được kiểm chứng.</p>
+Website chỉ trả lời dựa trên các tài liệu đã được nhóm kiểm chứng.</p>
       ${ganNhat.length ? `<div class="msg-meta"><strong>Có thể bạn muốn hỏi:</strong></div>
         <div class="msg-related">${ganNhat.map((k) => nutCauHoi(k.qa)).join("")}</div>` : ""}
-      <div class="msg-meta">Bạn có thể <a href="gop-y.html?q=${encodeURIComponent(cauHoi)}">gửi câu hỏi này cho nhóm</a> để được bổ sung.</div>`;
+      <div class="msg-meta">Bạn có thể thử diễn đạt lại câu hỏi, hoặc xem thêm trang <a href="gioi-thieu.html">Giới thiệu</a>.</div>`;
     themTinNhan(html, false);
   }
 
@@ -331,14 +329,11 @@ Website chỉ trả lời dựa trên các nguồn đã được kiểm chứng.
   async function khoiTao() {
     const log = $("chat-log");
     try {
-      const [dsQA, bangAnh, bangNguon] = await Promise.all([
-        taiJSON("data/qa.json"), taiDanhMucAnh(), taiDanhMucNguon()
-      ]);
+      const [dsQA, bangAnh] = await Promise.all([taiJSON("data/qa.json"), taiDanhMucAnh()]);
       trangThai.dsQA = dsQA;
       trangThai.bangQA = new Map(dsQA.map((q) => [q.id, q]));
       trangThai.chiMuc = taoChiMuc(dsQA);
       trangThai.bangAnh = bangAnh;
-      trangThai.bangNguon = bangNguon;
     } catch (loi) {
       hienLoiTaiDuLieu(log, loi);
       return;
@@ -349,7 +344,7 @@ Website chỉ trả lời dựa trên các nguồn đã được kiểm chứng.
       .forEach((el) => { el.disabled = false; });
 
     themTinNhan(`<p class="msg-text">Xin chào! Hãy đặt câu hỏi về Bảo tàng Chứng tích chiến tranh: lịch sử hình thành, các chuyên đề trưng bày, thông tin tham quan hoặc bối cảnh cuộc kháng chiến chống Mỹ, cứu nước.
-Kho dữ liệu hiện có ${trangThai.dsQA.length} câu hỏi – trả lời, mỗi câu đều ghi nguồn.</p>`, false);
+Kho dữ liệu hiện có ${trangThai.dsQA.length} câu hỏi – trả lời.</p>`, false);
 
     veChuDe();
     chonChuDe(THU_TU_CHU_DE[0]);

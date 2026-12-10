@@ -10,6 +10,22 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Noto+Serif:wght@600;700&display=swap">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/common.js"></script>
+  <script>
+    // Album toàn bộ ảnh nhóm chụp (data/album.json), xếp theo thứ tự chuyên đề
+    document.addEventListener("DOMContentLoaded", async () => {
+      const khung = document.getElementById("album");
+      try {
+        const [album, dsCD] = await Promise.all([taiJSON("data/album.json"), taiJSON("data/chuyen-de.json")]);
+        const thuTu = ["", ...dsCD.map((c) => c.id)];
+        const ds = [...album].sort((a, b) => thuTu.indexOf(a.chuyen_de) - thuTu.indexOf(b.chuyen_de));
+        khung.innerHTML = taoHTMLLuoiAnh(ds);
+        document.getElementById("so-anh").textContent =
+          `${ds.length} ảnh do nhóm tự chụp khi tham quan. Bấm vào ảnh để phóng to, dùng phím ← → để xem ảnh tiếp theo.`;
+      } catch (loi) {
+        hienLoiTaiDuLieu(khung, loi);
+      }
+    });
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#noi-dung">Bỏ qua đến nội dung chính</a>
@@ -18,79 +34,56 @@
   <main id="noi-dung" tabindex="-1">
     <div class="container">
       <div class="page-header">
-        <h1>Bản đồ &amp; thông tin tham quan</h1>
-        <p>Địa chỉ, giờ mở cửa, giá vé, cách di chuyển và những lưu ý khi đến bảo tàng.</p>
+        <h1>Thông tin tham quan</h1>
+        <p>Giờ mở cửa, địa chỉ và những lưu ý khi đến Bảo tàng Chứng tích chiến tranh.</p>
       </div>
 
-      <div class="notice" role="note">
-        <strong>Thông tin giá vé/giờ mở cửa có thể thay đổi, vui lòng kiểm tra trang chính thức của bảo tàng</strong>
-        (<a href="https://baotangchungtichchientranh.vn" target="_blank" rel="noopener">baotangchungtichchientranh.vn</a>).
-      </div>
-
-      <div class="two-col section" style="padding-top:1rem">
+      <div class="two-col section" style="padding-top:.5rem">
         <div>
           <iframe class="map-frame" title="Bản đồ vị trí Bảo tàng Chứng tích chiến tranh"
             src="https://maps.google.com/maps?q=War%20Remnants%20Museum%2C%2028%20V%C3%B5%20V%C4%83n%20T%E1%BA%A7n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh&z=16&output=embed"
             loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-          <p class="cite"><a href="https://www.google.com/maps/search/?api=1&query=B%E1%BA%A3o%20t%C3%A0ng%20Ch%E1%BB%A9ng%20t%C3%ADch%20chi%E1%BA%BFn%20tranh%2028%20V%C3%B5%20V%C4%83n%20T%E1%BA%A7n" target="_blank" rel="noopener">Mở trong Google Maps ↗</a></p>
+          <p class="muted" style="font-size:.85rem"><a href="https://www.google.com/maps/search/?api=1&query=B%E1%BA%A3o%20t%C3%A0ng%20Ch%E1%BB%A9ng%20t%C3%ADch%20chi%E1%BA%BFn%20tranh%2028%20V%C3%B5%20V%C4%83n%20T%E1%BA%A7n" target="_blank" rel="noopener">Mở trong Google Maps ↗</a></p>
         </div>
-        <div class="card">
-          <h2>Thông tin cơ bản</h2>
-          <ul class="info-list">
-            <li><strong>Địa chỉ:</strong> 28 Võ Văn Tần, phường Xuân Hòa, TP. Hồ Chí Minh
-              <span class="muted">(trước sắp xếp đơn vị hành chính năm 2025 thuộc Quận 3)</span></li>
-            <li><strong>Giờ mở cửa:</strong> 7:30 – 17:30 hằng ngày; quầy vé đóng lúc 17:00
-              <span class="todo">TODO: nhóm kiểm tra lại</span></li>
-            <li><strong>Giá vé:</strong> 40.000 đồng/người/lượt (theo nguồn đầu năm 2026). TP.HCM ban hành nghị quyết phí mới tháng 8/2026
-              nên giá vé có thể đã thay đổi.
-              <span class="todo">TODO: nhóm kiểm tra giá vé hiện hành</span></li>
-            <li><strong>Miễn vé:</strong> trẻ em dưới 6 tuổi, người khuyết tật, người có hoàn cảnh khó khăn.</li>
-            <li><strong>Giảm 50%:</strong> học sinh, sinh viên và một số đối tượng ưu tiên khác.</li>
-            <li><strong>Vé trực tuyến:</strong> từ 10/2/2026 tại
-              <a href="https://ticket.baotangchungtichchientranh.vn" target="_blank" rel="noopener">ticket.baotangchungtichchientranh.vn</a>;
-              nhận mã QR qua email, vào cửa không cần xếp hàng.</li>
-            <li><strong>Thuyết minh:</strong> chú thích song ngữ Việt – Anh, có thuyết minh tự động.</li>
-          </ul>
-          <p class="cite" style="margin:.6rem 0 0">Nguồn:
-            <a href="https://www.sggp.org.vn/bao-tang-chung-tich-chien-tranh-van-hanh-he-thong-ban-ve-truc-tuyen-post838106.html" target="_blank" rel="noopener">SGGP (10/02/2026)</a>,
-            <a href="https://www.vietnamairlines.com/hk/vi/plan-book/travel/travel-guide/museum-in-ho-chi-minh" target="_blank" rel="noopener">Vietnam Airlines</a>,
-            <a href="https://en.wikipedia.org/wiki/War_Remnants_Museum" target="_blank" rel="noopener">Wikipedia</a>.</p>
+        <div>
+          <div class="card">
+            <h2>Thông tin cơ bản</h2>
+            <ul class="info-list">
+              <li><strong>Giờ mở cửa:</strong> 7:30 – 17:30 tất cả các ngày trong tuần; quầy vé đóng lúc 17:00.</li>
+              <li><strong>Địa chỉ:</strong> 28 Võ Văn Tần, phường Xuân Hòa, TP. Hồ Chí Minh.</li>
+            </ul>
+          </div>
+          <div class="card" style="margin-top:1rem;border-left:4px solid var(--c-success)">
+            <h2><span class="free-badge">Miễn phí</span> cho học sinh, sinh viên</h2>
+            <p>Từ ngày <strong>1/10/2026</strong>, học sinh, sinh viên được <strong>miễn vé</strong> tham quan các bảo tàng
+              công lập của TP. Hồ Chí Minh, trong đó có Bảo tàng Chứng tích chiến tranh.</p>
+            <ul>
+              <li>Mang theo <strong>căn cước công dân</strong> và <strong>thẻ học sinh, sinh viên</strong> để xuất trình tại quầy.</li>
+              <li>Có thể đăng ký vé miễn phí trực tuyến trước tại
+                <a href="https://ticket.baotangchungtichchientranh.vn" target="_blank" rel="noopener">ticket.baotangchungtichchientranh.vn</a>
+                để không phải xếp hàng.</li>
+            </ul>
+          </div>
         </div>
       </div>
 
-      <div class="grid">
-        <section class="card" aria-labelledby="di-chuyen">
-          <h2 id="di-chuyen">Cách di chuyển</h2>
-          <p>Bảo tàng nằm ở khu trung tâm TP. Hồ Chí Minh, có thể đến bằng xe máy, taxi/xe công nghệ hoặc xe buýt.</p>
-          <p class="todo">TODO: nhóm bổ sung chỗ gửi xe, tuyến xe buýt (nếu có nguồn).</p>
-        </section>
-        <section class="card" aria-labelledby="lan-can">
-          <h2 id="lan-can">Điểm tham quan gần đó</h2>
-          <ul>
-            <li><strong>Dinh Độc Lập</strong> – nằm gần bảo tàng, có thể kết hợp tham quan trong một buổi.
-              <span class="cite">(Nguồn: Vietnam Airlines)</span></li>
-          </ul>
-          <p class="todo">TODO: nhóm bổ sung thời gian đi bộ và các điểm khác (Nhà thờ Đức Bà…) kèm nguồn.</p>
-        </section>
-        <section class="card" aria-labelledby="luu-y">
-          <h2 id="luu-y">Lưu ý khi tham quan</h2>
-          <ul>
-            <li>Mặc trang phục lịch sự.</li>
-            <li>Giữ trật tự, nói nhỏ; tôn trọng các khu trưng bày về nạn nhân chiến tranh.</li>
-            <li>Khu chất độc da cam và tội ác chiến tranh có hình ảnh nhạy cảm – cân nhắc khi đi cùng trẻ nhỏ.</li>
-            <li>Hạn chế chụp cận hình ảnh nạn nhân, mẫu vật.</li>
-            <li>Nên mua vé trực tuyến để tránh xếp hàng.</li>
-          </ul>
-        </section>
-      </div>
+      <section class="card" aria-labelledby="luu-y">
+        <h2 id="luu-y">Lưu ý khi đến bảo tàng</h2>
+        <ul>
+          <li>Đến sớm, dành khoảng 2–3 giờ để xem hết các tầng; quầy vé đóng lúc 17:00.</li>
+          <li>Mặc trang phục lịch sự; giữ trật tự, nói nhỏ trong các phòng trưng bày.</li>
+          <li>Tôn trọng các khu trưng bày về nạn nhân chiến tranh; hạn chế chụp cận hình ảnh nạn nhân và mẫu vật.</li>
+          <li>Khu chất độc da cam và tội ác chiến tranh có hình ảnh nhạy cảm, cần cân nhắc khi đi cùng trẻ nhỏ.</li>
+          <li>Không chạm vào hiện vật, không leo trèo lên khí tài trưng bày ngoài trời.</li>
+          <li>Xem bảng lộ trình và sơ đồ các tầng tại bảo tàng để đi theo đúng thứ tự các chuyên đề.</li>
+          <li>Học sinh, sinh viên nhớ mang căn cước công dân và thẻ học sinh, sinh viên để được miễn vé.</li>
+        </ul>
+      </section>
 
-      <section class="section">
-        <h2>Ảnh thực tế</h2>
-        <div class="grid">
-          <figure class="figure"><img class="anh-nhom" src="assets/img/mat-tien.jpg" alt="Nhóm trước mặt tiền bảo tàng" loading="lazy" data-ten="Mặt tiền bảo tàng" data-file="assets/img/mat-tien.jpg"><figcaption>Mặt tiền bảo tàng · Ảnh nhóm chụp</figcaption></figure>
-          <figure class="figure"><img class="anh-nhom" src="assets/img/bien-so-nha.jpg" alt="Lối vào bảo tàng trên đường Võ Văn Tần" loading="lazy" data-ten="Cổng vào bảo tàng" data-file="assets/img/bien-so-nha.jpg"><figcaption>Lối vào trên đường Võ Văn Tần (2011) · Ảnh: <a href="https://commons.wikimedia.org/wiki/File:B%E1%BA%A3o_t%C3%A0ng_CTCT.JPG" target="_blank" rel="noopener">Ngô Trung</a> / Wikimedia Commons, CC BY-SA 3.0</figcaption></figure>
-          <figure class="figure"><img class="anh-nhom" src="assets/img/so-do-tang.jpg" alt="Bảng lộ trình tham quan và sơ đồ các tầng" loading="lazy" data-ten="Sơ đồ các tầng trưng bày" data-file="assets/img/so-do-tang.jpg"><figcaption>Bảng lộ trình tham quan · Ảnh nhóm chụp</figcaption></figure>
-        </div>
+      <section class="section" aria-labelledby="anh-thuc-te">
+        <h2 id="anh-thuc-te">Ảnh thực tế nhóm chụp tại bảo tàng</h2>
+        <p class="muted" id="so-anh">Bấm vào ảnh để phóng to, dùng phím ← → để xem ảnh tiếp theo.</p>
+        <div id="album"><p class="muted">Đang tải ảnh…</p></div>
       </section>
     </div>
   </main>

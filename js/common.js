@@ -26,8 +26,7 @@ const MENU = [
   { href: "trac-nghiem.html", ten: "Trắc nghiệm" },
   { href: "tham-quan.html", ten: "Tham quan" },
   { href: "nguon.html", ten: "Nguồn" },
-  { href: "nhom.html", ten: "Nhóm" },
-  { href: "gop-y.html", ten: "Góp ý" }
+  { href: "nhom.html", ten: "Nhóm" }
 ];
 
 /* ---------- Lưu trữ an toàn ----------
@@ -115,16 +114,9 @@ function hienLoiTaiDuLieu(phanTu, loi) {
 }
 
 /* ---------- Ảnh minh họa ----------
-   Ảnh do nhóm tự chụp, đặt trong assets/img/ theo tên ở data/anh.json.
+   Ảnh đặt trong assets/img/ theo tên ở data/anh.json.
+   Nguồn của ảnh lấy từ mạng chỉ ghi ở trang Nguồn (data/nguon-anh.json).
    Nếu file ảnh chưa có, ảnh tự được thay bằng khung trống có chú thích. */
-
-// Dòng ghi nguồn ảnh: ảnh nhóm chụp, hoặc ảnh lấy từ mạng (ghi tác giả, giấy phép, link)
-function taoHTMLNguonAnh(anh) {
-  const n = anh && anh.nguon_anh;
-  if (!n) return "Ảnh nhóm chụp tại bảo tàng";
-  return `Ảnh: <a href="${escapeHTML(n.url)}" target="_blank" rel="noopener">${escapeHTML(n.tac_gia)}</a>` +
-    ` / ${escapeHTML(n.noi_dang || "")}, ${escapeHTML(n.giay_phep || "")}`;
-}
 
 // Tạo HTML cho một ảnh từ một mục trong anh.json
 function taoHTMLAnh(anh, chuThich) {
@@ -134,7 +126,7 @@ function taoHTMLAnh(anh, chuThich) {
     <figure class="figure">
       <img class="anh-nhom" src="${escapeHTML(anh.file)}" alt="${escapeHTML(moTa)}" loading="lazy"
            data-ten="${escapeHTML(anh.tieu_de)}" data-file="${escapeHTML(anh.file)}">
-      <figcaption>${escapeHTML(moTa)} · ${taoHTMLNguonAnh(anh)}</figcaption>
+      <figcaption>${escapeHTML(moTa)}</figcaption>
     </figure>`;
 }
 
@@ -151,6 +143,97 @@ document.addEventListener("error", (e) => {
     Chưa có ảnh – nhóm bổ sung<br><code>${escapeHTML(img.dataset.file || "")}</code></div>`;
   img.replaceWith(khung);
 }, true);
+
+/* ---------- Xem ảnh phóng to (lightbox) ----------
+   Mọi ảnh nằm trong khối có class "gallery" đều bấm được để phóng to.
+   Dùng phím ← → để chuyển ảnh, Esc để đóng. */
+const Lightbox = (() => {
+  let hop = null, dsAnh = [], viTri = 0, nutMoTruoc = null;
+
+  function taoHop() {
+    hop = document.createElement("div");
+    hop.className = "lightbox";
+    hop.hidden = true;
+    hop.setAttribute("role", "dialog");
+    hop.setAttribute("aria-modal", "true");
+    hop.setAttribute("aria-label", "Xem ảnh phóng to");
+    hop.innerHTML = `
+      <figure><img alt=""><figcaption></figcaption></figure>
+      <button type="button" class="lb-btn lb-close" aria-label="Đóng">✕</button>
+      <button type="button" class="lb-btn lb-prev" aria-label="Ảnh trước">‹</button>
+      <button type="button" class="lb-btn lb-next" aria-label="Ảnh sau">›</button>`;
+    document.body.appendChild(hop);
+    hop.querySelector(".lb-close").addEventListener("click", dong);
+    hop.querySelector(".lb-prev").addEventListener("click", () => chuyen(-1));
+    hop.querySelector(".lb-next").addEventListener("click", () => chuyen(1));
+    hop.addEventListener("click", (e) => { if (e.target === hop) dong(); });
+    document.addEventListener("keydown", (e) => {
+      if (hop.hidden) return;
+      if (e.key === "Escape") dong();
+      else if (e.key === "ArrowLeft") chuyen(-1);
+      else if (e.key === "ArrowRight") chuyen(1);
+    });
+  }
+
+  function hien() {
+    const img = dsAnh[viTri];
+    const anhLon = hop.querySelector("img");
+    anhLon.src = img.currentSrc || img.src;
+    anhLon.alt = img.alt;
+    const chuThich = img.closest("figure")?.querySelector("figcaption");
+    hop.querySelector("figcaption").textContent =
+      `${chuThich ? chuThich.textContent : img.alt} (${viTri + 1}/${dsAnh.length})`;
+    const nhieu = dsAnh.length > 1;
+    hop.querySelector(".lb-prev").hidden = !nhieu;
+    hop.querySelector(".lb-next").hidden = !nhieu;
+  }
+
+  function mo(img) {
+    if (!hop) taoHop();
+    const khoi = img.closest(".gallery");
+    dsAnh = [...khoi.querySelectorAll("img")];
+    viTri = Math.max(0, dsAnh.indexOf(img));
+    nutMoTruoc = document.activeElement;
+    hien();
+    hop.hidden = false;
+    document.body.style.overflow = "hidden";
+    hop.querySelector(".lb-close").focus();
+  }
+
+  function dong() {
+    hop.hidden = true;
+    document.body.style.overflow = "";
+    if (nutMoTruoc) nutMoTruoc.focus();
+  }
+
+  function chuyen(buoc) {
+    viTri = (viTri + buoc + dsAnh.length) % dsAnh.length;
+    hien();
+  }
+
+  // Bấm (hoặc Enter) vào ảnh trong .gallery để mở
+  document.addEventListener("click", (e) => {
+    const img = e.target.closest(".gallery img");
+    if (img) mo(img);
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key !== "Enter") return;
+    const img = e.target.closest && e.target.closest(".gallery img");
+    if (img) mo(img);
+  });
+
+  return { mo };
+})();
+
+// Tạo HTML lưới ảnh có thể phóng to: ds = [{ file, chu_thich }]
+function taoHTMLLuoiAnh(ds) {
+  return `<div class="gallery">${ds.map((a) => `
+    <figure class="figure">
+      <img class="anh-nhom" src="${escapeHTML(a.file)}" alt="${escapeHTML(a.chu_thich)}" loading="lazy" tabindex="0"
+           data-ten="${escapeHTML(a.chu_thich)}" data-file="${escapeHTML(a.file)}">
+      <figcaption>${escapeHTML(a.chu_thich)}</figcaption>
+    </figure>`).join("")}</div>`;
+}
 
 // Đọc danh mục ảnh 1 lần, trả về Map id → ảnh
 let _boNhoAnh = null;
@@ -198,6 +281,7 @@ function taoHeader() {
   // Xác định trang hiện tại để đánh dấu mục menu đang mở
   let trangHienTai = location.pathname.split("/").pop() || "index.html";
   if (!trangHienTai.includes(".")) trangHienTai = "index.html";
+  if (trangHienTai === "chuyen-de.html") trangHienTai = "gioi-thieu.html"; // trang con của Giới thiệu
 
   const mucMenu = MENU.map((m) => {
     const dangMo = m.href === trangHienTai ? ' aria-current="page"' : "";
@@ -278,8 +362,8 @@ function taoFooter() {
       </div>
     </div>
     <div class="footer-bottom">
-      Nội dung chỉ phục vụ học tập. Thông tin được tổng hợp từ các nguồn có ghi rõ tại trang
-      <a href="nguon.html">Nguồn tham khảo</a>.
+      Nội dung chỉ phục vụ học tập. Thông tin và ảnh được tổng hợp từ các tài liệu liệt kê tại trang
+      <a href="nguon.html">Nguồn</a>.
     </div>`;
 }
 

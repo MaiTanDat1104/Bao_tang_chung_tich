@@ -2,7 +2,8 @@
    timeline.js – Hiển thị dòng thời gian từ data/timeline.json
    - 2 loại mốc: "dang" (Lịch sử Đảng & kháng chiến) và "bao-tang" (Lịch sử bảo tàng)
    - Bộ lọc: Tất cả / Lịch sử Đảng / Bảo tàng
-   - Bấm vào mốc để mở rộng mô tả chi tiết + nguồn
+   - Bấm vào mốc để mở rộng mô tả chi tiết kèm ảnh minh họa
+   - Nguồn của từng mốc chỉ hiển thị ở trang Nguồn
    ========================================================= */
 
 const TEN_LOAI = { "dang": "Lịch sử Đảng & kháng chiến", "bao-tang": "Lịch sử bảo tàng" };
@@ -16,7 +17,7 @@ function khoaSapXep(moc) {
 }
 
 // Vẽ toàn bộ danh sách mốc
-function veDongThoiGian(dsMoc, bangNguon) {
+function veDongThoiGian(dsMoc) {
   const ul = document.getElementById("timeline");
   ul.innerHTML = dsMoc.map((moc, i) => `
     <li class="tl-item ${moc.loai}" data-loai="${moc.loai}">
@@ -26,9 +27,14 @@ function veDongThoiGian(dsMoc, bangNguon) {
         <span class="tl-icon" aria-hidden="true">▾</span>
       </button>
       <div class="tl-detail" id="tl-chi-tiet-${i}" hidden>
+        ${moc.hinh ? `
+        <figure class="figure tl-figure">
+          <img class="anh-nhom" src="${escapeHTML(moc.hinh)}" alt="${escapeHTML(moc.hinh_chu_thich || moc.tieu_de)}"
+               loading="lazy" data-ten="${escapeHTML(moc.tieu_de)}" data-file="${escapeHTML(moc.hinh)}">
+          ${moc.hinh_chu_thich ? `<figcaption>${escapeHTML(moc.hinh_chu_thich)}</figcaption>` : ""}
+        </figure>` : ""}
         <span class="tag">${TEN_LOAI[moc.loai] || ""}</span>
         <p style="margin-top:.5rem">${escapeHTML(moc.mo_ta)}</p>
-        <div class="cite"><strong>Nguồn:</strong>${taoDanhSachNguon(moc.nguon, bangNguon)}</div>
       </div>
     </li>`).join("");
 
@@ -59,9 +65,9 @@ function ganBoLoc() {
 document.addEventListener("DOMContentLoaded", async () => {
   const ul = document.getElementById("timeline");
   try {
-    const [dsMoc, bangNguon] = await Promise.all([taiJSON("data/timeline.json"), taiDanhMucNguon()]);
+    const dsMoc = await taiJSON("data/timeline.json");
     dsMoc.sort((a, b) => khoaSapXep(a) - khoaSapXep(b));
-    veDongThoiGian(dsMoc, bangNguon);
+    veDongThoiGian(dsMoc);
     ganBoLoc();
     document.getElementById("tl-count").textContent = `Đang hiển thị ${dsMoc.length} mốc`;
   } catch (loi) {
